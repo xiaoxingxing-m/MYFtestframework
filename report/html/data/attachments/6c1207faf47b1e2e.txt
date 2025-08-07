@@ -1,0 +1,63 @@
+INFO     root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+INFO     root:BaseUser.py:56 sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '分公司设备管理员' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='040S'
+
+INFO     root:log.py:45 当前登录用户为:刘源
+INFO     root:main_fit.py:77 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:91 当前页面的menu_style为bt-left
+INFO     root:decorator.py:13 Function：find_user took 0.0050 seconds to execute
+INFO     root:main_fit.py:77 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:91 当前页面的menu_style为bt-left
+INFO     root:Base_page_operation.py:94 已经切换回主iframe
+INFO     root:Base_page_operation.py:96 当前输入的模块名称为：设备基础管理
+INFO     root:main_fit.py:35 成功获取到 menu_element 元素
+INFO     root:main_fit.py:56 成功获取到 menu_element 元素
+INFO     root:main_fit.py:68 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:96 当前输入的模块名称为：设备台账
+INFO     root:main_fit.py:35 成功获取到 menu_element 元素
+INFO     root:main_fit.py:56 成功获取到 menu_element 元素
+INFO     root:main_fit.py:68 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:96 当前输入的模块名称为：生产设备总台账
+INFO     root:main_fit.py:35 成功获取到 menu_element 元素
+INFO     root:main_fit.py:56 成功获取到 menu_element 元素
+INFO     root:main_fit.py:68 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:100 已经切换回主iframe
+INFO     root:main_fit.py:46 成功获取到 menu_element 元素
+INFO     root:tabstable.py:50 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:62 成功获取到iframe_element元素
+INFO     root:tabstable.py:63 list_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=ptaiAstAll&_t=449196&_winid=w631
+INFO     root:tabstable.py:64 list_iframe_element属性：mini-iframe-10
+INFO     root:Base_page_operation.py:105 已经切换到('设备基础管理', '设备台账', '生产设备总台账')pane_iframe
+INFO     root:decorator.py:13 Function：switch_to_module_iframe took 6.7672 seconds to execute
+INFO     root:iframe.py:120 成功获取到list_form_element元素
+INFO     root:iframe.py:121 list_form_element属性：list-form
+INFO     root:iframe.py:122 list_form_element属性：post
+INFO     root:listform.py:56 成功获取到datagrid_element元素
+INFO     root:listform.py:57 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:58 datagrid_element属性：datagrid
+INFO     root:listform.py:59 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:68 成功获取到grid_border元素
+INFO     root:listform.py:69 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:78 成功获取到grid_viewport元素
+INFO     root:listform.py:79 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:80 grid_viewport_element属性：height: 761px;
+INFO     root:listform.py:240 成功获取到panel_toolbar元素
+INFO     root:listform.py:241 panel_toolbar_element属性：mini-panel-toolbar
+INFO     root:listform.py:242 panel_toolbar_element属性：
+INFO     root:listform.py:253 成功获取到list_toolbar_element元素
+INFO     root:listform.py:254 list_toolbar_element属性：mini-toolbar
+INFO     root:listform.py:255 list_toolbar_element属性：list-toolbar
+INFO     root:listform.py:314 成功获取到 menu_element 元素

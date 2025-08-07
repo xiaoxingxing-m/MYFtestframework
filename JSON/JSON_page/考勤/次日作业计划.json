@@ -1,0 +1,43 @@
+{
+  "次日工作计划编号": {
+    "ID": "certificateNum"
+  },
+  "作业日期": {
+    "ID": "jobData"
+  },
+  "编制单位": {
+    "ID": "weaveStation"
+  },
+  "编制车间": {
+    "ID": "weaveDept"
+  },
+  "编制人": {
+    "ID": "weavePeople",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\郑州房产人员弹出框.json"
+  },
+  "编制日期": {
+    "ID": "weaveDate"
+  },
+  "状态": {
+    "ID": "status"
+  },
+  "车间审核人": {
+    "ID": "deptAuditPerson"
+  },
+  "车间审核日期": {
+    "ID": "deptAuditDate"
+  },
+  "车间审核意见": {
+    "ID": "deptAuditOpinion"
+  },
+  "下发部门": {
+    "ID": "schedulingStation"
+  },
+  "下发日期": {
+    "ID": "schedulingDate"
+  },
+  "下发人": {
+    "ID": "schedulingPerson"
+  }
+}
+

@@ -1,0 +1,32 @@
+{
+  "年度": {
+    "ID": "planYear"
+  },
+  "计划名称": {
+    "ID": "planName"
+  },
+  "申请公司": {
+    "ID": "applyCompany"
+  },
+  "计划类型": {
+    "ID": "planType"
+  },
+  "计划状态": {
+    "ID": "planStatus"
+  },
+  "需求数": {
+    "ID": "eq20"
+  },
+  "计划总预算": {
+    "ID": "totalPrice"
+  },
+  "编制人": {
+    "ID": "createUserId"
+  },
+  "备注": {
+    "ID": "memo"
+  },
+  "": {
+    "ID": "eq19"
+  }
+}

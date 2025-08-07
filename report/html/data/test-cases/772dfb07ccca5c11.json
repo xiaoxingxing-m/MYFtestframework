@@ -1,0 +1,115 @@
+{
+  "uid" : "772dfb07ccca5c11",
+  "name" : "test_year_plan_list_query[case0-case20]",
+  "fullName" : "test_case.test_astasset#test_year_plan_list_query",
+  "historyId" : "6adbaf667428306834c1ca896c42a88f",
+  "time" : {
+    "start" : 1750581535612,
+    "stop" : 1750581539229,
+    "duration" : 3617
+  },
+  "description" : "\n    功能：列表页查询条件\n    ",
+  "descriptionHtml" : "<pre><code>功能：列表页查询条件\n</code></pre>\n",
+  "status" : "broken",
+  "statusMessage" : "KeyError: '设备编号'",
+  "statusTrace" : "login_driver = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"b32d41f3a6984ab0661b51bd82c1043d\")>\ncase = {'RFID编码': '00 00 60 48', '使用分公司': '包头分公司', '制造厂家': '铁道科学研究院', '制造年月': '2012-08-01', ...}\ncase2 = {'RFID编码': '', '使用分公司': '', '制造厂家': '', '制造年月': '', ...}\n\n    @pytest.mark.parametrize(\"case,case2\",\n                             load_json(r'D:\\pycharm\\MYFtestframework\\JSON\\JSON_case\\年计划\\年计划列表页查询条件用例.json'))\n    def test_year_plan_list_query(login_driver, case, case2):\n        \"\"\"\n        功能：列表页查询条件\n        \"\"\"\n        # find = Find(login_driver)\n        login = LoginPage(login_driver)\n        login.json_login('060S', '维修分公司设备管理员', 'zhangwei')\n        time.sleep(1)\n        page = YearPlan(login_driver)\n        page.change_page()\n        list_field = page.year_plan_field.list_field()\n>       actual_results = page.list_process(list_field, **case)\n\ntest_case\\test_astasset.py:76: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nPOM_NEW\\Base_new\\Base_field_operation_new.py:310: in list_process\n    self.list_input(field_attributes, tab_name, choose, **single_dict)\nPOM_NEW\\Base_new\\Base_field_operation_new.py:259: in list_input\n    field_page()\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\n    def field_page():\n>       slider = self.list_form.slider(field_attributes[i][3])\nE       KeyError: '设备编号'\n\nPOM_NEW\\Base_new\\Base_field_operation_new.py:250: KeyError",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver",
+    "time" : {
+      "start" : 1750581532508,
+      "stop" : 1750581535610,
+      "duration" : 3102
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n    功能：列表页查询条件\n    ",
+    "status" : "broken",
+    "statusMessage" : "KeyError: '设备编号'",
+    "statusTrace" : "login_driver = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"b32d41f3a6984ab0661b51bd82c1043d\")>\ncase = {'RFID编码': '00 00 60 48', '使用分公司': '包头分公司', '制造厂家': '铁道科学研究院', '制造年月': '2012-08-01', ...}\ncase2 = {'RFID编码': '', '使用分公司': '', '制造厂家': '', '制造年月': '', ...}\n\n    @pytest.mark.parametrize(\"case,case2\",\n                             load_json(r'D:\\pycharm\\MYFtestframework\\JSON\\JSON_case\\年计划\\年计划列表页查询条件用例.json'))\n    def test_year_plan_list_query(login_driver, case, case2):\n        \"\"\"\n        功能：列表页查询条件\n        \"\"\"\n        # find = Find(login_driver)\n        login = LoginPage(login_driver)\n        login.json_login('060S', '维修分公司设备管理员', 'zhangwei')\n        time.sleep(1)\n        page = YearPlan(login_driver)\n        page.change_page()\n        list_field = page.year_plan_field.list_field()\n>       actual_results = page.list_process(list_field, **case)\n\ntest_case\\test_astasset.py:76: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nPOM_NEW\\Base_new\\Base_field_operation_new.py:310: in list_process\n    self.list_input(field_attributes, tab_name, choose, **single_dict)\nPOM_NEW\\Base_new\\Base_field_operation_new.py:259: in list_input\n    field_page()\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\n    def field_page():\n>       slider = self.list_form.slider(field_attributes[i][3])\nE       KeyError: '设备编号'\n\nPOM_NEW\\Base_new\\Base_field_operation_new.py:250: KeyError",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "94faeafebffe2df8",
+      "name" : "log",
+      "source" : "94faeafebffe2df8.txt",
+      "type" : "text/plain",
+      "size" : 1915
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : true
+  },
+  "afterStages" : [ {
+    "name" : "login_driver::0",
+    "time" : {
+      "start" : 1750581539287,
+      "stop" : 1750581541485,
+      "duration" : 2198
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_astasset"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "9124-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_astasset"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'设备编号': '195500001BT', '设备名称': '电控试风双执行器', '规格型号': 'TWL-01', '设备类型': 'C', '管理类型': '运用设备（含多T）', '是否状态修': '否', '单位': {'内容': '台'}, '复杂系数JF': '3', '复杂系数DF': '10', '固资编号': '20091156', '固资原值（万元）': '11.500000', '固资净值（万元）': '5.000000', '设备状态': '在用', '制造厂家': '铁道科学研究院', '制造年月': '2012-08-01', '始用年月': '2012-12-01', '所属分公司': '包头分公司', '使用分公司': '包头分公司', '所处具体位置': 'K28+270', '操作工': '邹永平', '维修工': '甄建强', 'RFID编码': '00 00 60 48'}"
+  }, {
+    "name" : "case2",
+    "value" : "{'设备编号': '', '设备名称': '', '规格型号': '', '设备类型': '', '管理类型': '', '是否状态修': '', '单位': '', '复杂系数JF': '', '复杂系数DF': '', '固资编号': '', '固资原值（万元）': '', '固资净值（万元）': '', '设备状态': '', '制造厂家': '', '制造年月': '', '始用年月': '', '所属分公司': '', '使用分公司': '', '所处车间': '', '所处班组': '', '所处具体位置': '', '操作工': '', '维修工': '', 'RFID编码': ''}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ {
+      "name" : "Test defects",
+      "matchedStatuses" : [ ],
+      "flaky" : false
+    } ],
+    "tags" : [ ]
+  },
+  "source" : "772dfb07ccca5c11.json",
+  "parameterValues" : [ "{'设备编号': '195500001BT', '设备名称': '电控试风双执行器', '规格型号': 'TWL-01', '设备类型': 'C', '管理类型': '运用设备（含多T）', '是否状态修': '否', '单位': {'内容': '台'}, '复杂系数JF': '3', '复杂系数DF': '10', '固资编号': '20091156', '固资原值（万元）': '11.500000', '固资净值（万元）': '5.000000', '设备状态': '在用', '制造厂家': '铁道科学研究院', '制造年月': '2012-08-01', '始用年月': '2012-12-01', '所属分公司': '包头分公司', '使用分公司': '包头分公司', '所处具体位置': 'K28+270', '操作工': '邹永平', '维修工': '甄建强', 'RFID编码': '00 00 60 48'}", "{'设备编号': '', '设备名称': '', '规格型号': '', '设备类型': '', '管理类型': '', '是否状态修': '', '单位': '', '复杂系数JF': '', '复杂系数DF': '', '固资编号': '', '固资原值（万元）': '', '固资净值（万元）': '', '设备状态': '', '制造厂家': '', '制造年月': '', '始用年月': '', '所属分公司': '', '使用分公司': '', '所处车间': '', '所处班组': '', '所处具体位置': '', '操作工': '', '维修工': '', 'RFID编码': ''}" ]
+}

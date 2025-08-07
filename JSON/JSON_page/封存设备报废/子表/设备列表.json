@@ -1,0 +1,59 @@
+{
+  "设备编号": {
+    "ID": "assetUid",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\设备基础管理\\生产设备总账.json"
+  },
+  "设备名称": {
+    "ID": "assetName"
+  },
+  "规格型号": {
+    "ID": "assetModel"
+  },
+  "设备类型": {
+    "ID": "assetType"
+  },
+  "设备状态": {
+    "ID": "status"
+  },
+  "使用状态": {
+    "ID": "usageStatus"
+  },
+  "固资编号": {
+    "ID": "fixedAssetNum"
+  },
+  "固资原值": {
+    "ID": "fixedAssetValue"
+  },
+  "使用年月": {
+    "ID": "useDate"
+  },
+  "报废日期": {
+    "ID": "moveDate"
+  },
+  "所属分公司": {
+    "ID": "assetBelongsStationId"
+  },
+  "使用分公司": {
+    "ID": "assetUseStationId"
+  },
+  "所处车间": {
+    "ID": "assetWorkShopId"
+  },
+  "所处班组": {
+    "ID": "assetWorkGroupId"
+  },
+  "所处具体位置": {
+    "ID": "assetLocation"
+  },
+  "操作工": {
+    "ID": "operator",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+  },
+  "维修工": {
+    "ID": "repairer",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+  },
+  "备注": {
+    "ID": "memo"
+  }
+}

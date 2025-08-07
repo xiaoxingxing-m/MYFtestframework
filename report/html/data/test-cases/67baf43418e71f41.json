@@ -1,0 +1,118 @@
+{
+  "uid" : "67baf43418e71f41",
+  "name" : "test_scrap_list_button_permission[00101-\\u88c5\\u5907\\u516c\\u53f8\\u8bbe\\u5907\\u5de5\\u7a0b\\u90e8-expected_results0]",
+  "fullName" : "test_case.test_asset_sealed_scrap#test_scrap_list_button_permission",
+  "historyId" : "9b15bc80acfb0cfd4a3691a86e77526b",
+  "time" : {
+    "start" : 1750582457558,
+    "stop" : 1750582463655,
+    "duration" : 6097
+  },
+  "description" : "\n    不同角色登录显示不同功能按钮权限\n    ",
+  "descriptionHtml" : "<pre><code>不同角色登录显示不同功能按钮权限\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_new",
+    "time" : {
+      "start" : 1750582454430,
+      "stop" : 1750582457557,
+      "duration" : 3127
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n    不同角色登录显示不同功能按钮权限\n    ",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "a934a4a87212169c",
+      "name" : "log",
+      "source" : "a934a4a87212169c.txt",
+      "type" : "text/plain",
+      "size" : 4078
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_new::0",
+    "time" : {
+      "start" : 1750582463658,
+      "stop" : 1750582467043,
+      "duration" : 3385
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_asset_sealed_scrap"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "2172-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_asset_sealed_scrap"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "dept_id",
+    "value" : "'00101'"
+  }, {
+    "name" : "expected_results",
+    "value" : "['查询', '查看']"
+  }, {
+    "name" : "role",
+    "value" : "'装备公司设备工程部'"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "b80e72f179fa1d94",
+      "status" : "passed",
+      "time" : {
+        "start" : 1750582394496,
+        "stop" : 1750582401209,
+        "duration" : 6713
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "67baf43418e71f41.json",
+  "parameterValues" : [ "'00101'", "['查询', '查看']", "'装备公司设备工程部'" ]
+}

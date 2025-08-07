@@ -1,0 +1,82 @@
+{
+  "uid" : "64902bf5fe6950dd",
+  "name" : "test_year_plan_list_data_permission[00101-\\u88c5\\u5907\\u516c\\u53f8\\u8bbe\\u5907\\u5de5\\u7a0b\\u90e8-expected_results_sql0]",
+  "fullName" : "test_case.test_asset_sealed_scrap#test_year_plan_list_data_permission",
+  "historyId" : "34bbf1ae82528b6f20e6dbdeb31ea520",
+  "time" : {
+    "start" : 1750582406162,
+    "stop" : 1750582411729,
+    "duration" : 5567
+  },
+  "description" : "\n    功能：不同角色登录显示不同的列表数据\n    ",
+  "descriptionHtml" : "<pre><code>功能：不同角色登录显示不同的列表数据\n</code></pre>\n",
+  "status" : "broken",
+  "statusMessage" : "TypeError: expected str, bytes or os.PathLike object, not dict",
+  "statusTrace" : "login_driver_m = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"f621064f2cc5c6c93d5f6996e45b19b0\")>\ndept_id = '00101', role = '装备公司设备工程部'\nexpected_results_sql = {'装备公司设备工程部': 'and 1=1'}\n\n    @pytest.mark.parametrize(\"dept_id, role,expected_results_sql\",\n                             load_json(r'D:\\pycharm\\MYFtestframework\\JSON\\JSON_case\\封存设备报废\\登录列表数据权限.json'))\n    def test_year_plan_list_data_permission(login_driver_m, dept_id, role, expected_results_sql):\n        \"\"\"\n        功能：不同角色登录显示不同的列表数据\n        \"\"\"\n        # find = Find(login_driver_m)\n        login = LoginPage(login_driver_m)\n        login.json_login(dept_id, role)\n        time.sleep(1)\n        page = AssetSealedScrap(login_driver_m)\n        page.change_page()\n        page.list_form.load_data()\n        actual_results = page.list_form.get_list_data()\n        data_new = [i[2:] for i in actual_results]\n        print(f\"当前角色：{role}，实际结果：{data_new}\")\n        list_field = page.main_field.list_field()\n        sql  = r'D:\\pycharm\\MYFtestframework\\assertion_sql\\封存设备报废\\封存设备报废sql.txt'\n>       expected_result = Assertion.query_assertion_new(list_field,  sql,**expected_results_sql)\n\ntest_case\\test_asset_sealed_scrap.py:53: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nsql_file = {'审批状态': ['eq04', 'combobox', None, 5, None], '报废原因': ['eq01', 'combobox', None, 6, None], '报废日期': ['asofDate', 'datepicker', 'yyyy-MM-dd HH:mm', 2, None], '报废类型': ['eq02', 'combobox', None, 1, None], ...}\nlist_field = 'D:\\\\pycharm\\\\MYFtestframework\\\\assertion_sql\\\\封存设备报废\\\\封存设备报废sql.txt'\ncase = {'装备公司设备工程部': 'and 1=1'}\n\n    @staticmethod\n    #用于断言列表页数据权限，只需要一个结果\n    def query_assertion_new(sql_file,list_field=None, **case):\n>       with open(sql_file, encoding='utf-8') as text:\nE       TypeError: expected str, bytes or os.PathLike object, not dict\n\nPOM_NEW\\Base\\Base_assertion.py:55: TypeError",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "\n    功能：不同角色登录显示不同的列表数据\n    ",
+    "status" : "broken",
+    "statusMessage" : "TypeError: expected str, bytes or os.PathLike object, not dict",
+    "statusTrace" : "login_driver_m = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"f621064f2cc5c6c93d5f6996e45b19b0\")>\ndept_id = '00101', role = '装备公司设备工程部'\nexpected_results_sql = {'装备公司设备工程部': 'and 1=1'}\n\n    @pytest.mark.parametrize(\"dept_id, role,expected_results_sql\",\n                             load_json(r'D:\\pycharm\\MYFtestframework\\JSON\\JSON_case\\封存设备报废\\登录列表数据权限.json'))\n    def test_year_plan_list_data_permission(login_driver_m, dept_id, role, expected_results_sql):\n        \"\"\"\n        功能：不同角色登录显示不同的列表数据\n        \"\"\"\n        # find = Find(login_driver_m)\n        login = LoginPage(login_driver_m)\n        login.json_login(dept_id, role)\n        time.sleep(1)\n        page = AssetSealedScrap(login_driver_m)\n        page.change_page()\n        page.list_form.load_data()\n        actual_results = page.list_form.get_list_data()\n        data_new = [i[2:] for i in actual_results]\n        print(f\"当前角色：{role}，实际结果：{data_new}\")\n        list_field = page.main_field.list_field()\n        sql  = r'D:\\pycharm\\MYFtestframework\\assertion_sql\\封存设备报废\\封存设备报废sql.txt'\n>       expected_result = Assertion.query_assertion_new(list_field,  sql,**expected_results_sql)\n\ntest_case\\test_asset_sealed_scrap.py:53: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nsql_file = {'审批状态': ['eq04', 'combobox', None, 5, None], '报废原因': ['eq01', 'combobox', None, 6, None], '报废日期': ['asofDate', 'datepicker', 'yyyy-MM-dd HH:mm', 2, None], '报废类型': ['eq02', 'combobox', None, 1, None], ...}\nlist_field = 'D:\\\\pycharm\\\\MYFtestframework\\\\assertion_sql\\\\封存设备报废\\\\封存设备报废sql.txt'\ncase = {'装备公司设备工程部': 'and 1=1'}\n\n    @staticmethod\n    #用于断言列表页数据权限，只需要一个结果\n    def query_assertion_new(sql_file,list_field=None, **case):\n>       with open(sql_file, encoding='utf-8') as text:\nE       TypeError: expected str, bytes or os.PathLike object, not dict\n\nPOM_NEW\\Base\\Base_assertion.py:55: TypeError",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "58f199484d0ec2bc",
+      "name" : "log",
+      "source" : "58f199484d0ec2bc.txt",
+      "type" : "text/plain",
+      "size" : 10885
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_asset_sealed_scrap"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "13172-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_asset_sealed_scrap"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "dept_id",
+    "value" : "'00101'"
+  }, {
+    "name" : "expected_results_sql",
+    "value" : "{'装备公司设备工程部': 'and 1=1'}"
+  }, {
+    "name" : "role",
+    "value" : "'装备公司设备工程部'"
+  } ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "64902bf5fe6950dd.json",
+  "parameterValues" : [ "'00101'", "{'装备公司设备工程部': 'and 1=1'}", "'装备公司设备工程部'" ]
+}

@@ -1,0 +1,81 @@
+{
+  "工单编号": {
+    "ID": "dormerNum"
+  },
+  "工单类型": {
+    "ID": "worktype"
+  },
+  "工单状态": {
+    "ID": "status"
+  },
+  "操作方式": {
+    "ID": "eq19"
+  },
+  "实际巡检人": {
+    "ID": "workLeader",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page\\基础弹框字典\\人员弹出框.json"
+  },
+  "实际巡检时间": {
+    "ID": "askTime"
+  },
+  "临修类型": {
+    "ID": "taiBie"
+  },
+  "实际签字时间": {
+    "ID": "woDate"
+  },
+  "实际签字人": {
+    "ID": "leader"
+  },
+  "备注": {
+    "ID": "memo"
+  },
+  "设备编号": {
+    "ID": "eq8"
+  },
+  "设备名称": {
+    "ID": "eq2"
+  },
+  "规格型号": {
+    "ID": "eq3"
+  },
+  "设备类型": {
+    "ID": "eq5"
+  },
+  "管理类型": {
+    "ID": "eq6"
+  },
+  "设备状态": {
+    "ID": "teamWork"
+  },
+  "设备使用分公司": {
+    "ID": "buildUnit"
+  },
+  "设备所处车间": {
+    "ID": "workDeptId"
+  },
+  "设备所处班组": {
+    "ID": "travelType"
+  },
+  "设备所处具体位置": {
+    "ID": "workLocation"
+  },
+  "维修分公司": {
+    "ID": "planPersonDept"
+  },
+  "维修车间": {
+    "ID": "outsourcingUnit"
+  },
+  "维修班组": {
+    "ID": "transOrg"
+  },
+  "操作工": {
+    "ID": "unitPerson"
+  },
+  "维修工": {
+    "ID": "outsourcingStaff"
+  },
+  "检修标准": {
+    "ID": "classstructureId"
+  }
+}

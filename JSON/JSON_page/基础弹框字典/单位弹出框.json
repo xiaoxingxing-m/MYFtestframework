@@ -1,0 +1,29 @@
+{
+  "单位ID": {
+    "ID": "stationId"
+  },
+  "编码": {
+    "ID": "stationCode"
+  },
+  "单位名称": {
+    "ID": "stationName"
+  },
+  "简称": {
+    "ID": "stationShortName"
+  },
+  "单位类型": {
+    "ID": "stationTypeId"
+  },
+  "启用": {
+    "ID": "isEnable"
+  },
+  "同级排序": {
+    "ID": "sortNum"
+  },
+  "国际化标识": {
+    "ID": "i18nId"
+  },
+  "备注": {
+    "ID": "memo"
+  }
+}

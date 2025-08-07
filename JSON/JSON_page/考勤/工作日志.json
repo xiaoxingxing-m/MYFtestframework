@@ -1,0 +1,50 @@
+{
+  "填写人": {
+    "ID": "createUserId"
+  },
+    "项目": {
+    "ID": "projectId"
+  },
+  "部门": {
+    "ID": "deptId"
+  },
+  "日期": {
+    "ID": "recordTime"
+  },
+  "列支群": {
+    "ID": "eq2"
+  },
+  "所属群": {
+    "ID": "teamId"
+  },
+  "工作分类": {
+    "ID": "workType"
+  },
+  "添加方式": {
+    "ID": "xitong"
+  },
+  "工作内容": {
+    "ID": "workContent"
+  },
+  "重要情报客户要求存在问题急需帮助个人建议": {
+    "ID": "workDifficult"
+  },
+  "工作时长": {
+    "ID": "workHour"
+  },
+  "工作地点": {
+    "ID": "workAddress"
+  },
+  "项目经理": {
+    "ID": "pojectManager",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\考勤\\人员弹出框.json"
+  },
+  "技术经理": {
+    "ID": "technologyManager",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\考勤\\人员弹出框.json"
+  },
+  "总负责人": {
+    "ID": "leader",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\考勤\\人员弹出框.json"
+  }
+}

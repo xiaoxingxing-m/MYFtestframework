@@ -1,0 +1,44 @@
+SELECT
+    a.asset_id,
+    a.description AS asset_name,
+    a.eq1 AS asset_model,
+    a.asset_type,
+    a.status,
+    f_get_asset_usage_status(a.asset_uid) AS usage_status,
+    a.eq2 AS fixed_asset_num,
+    a.eq19 AS fixed_asset_value,
+    a.eq4 AS use_date,
+    TO_CHAR(a.move_date, 'YYYY-MM-DD')as move_date,
+    t1.station_name,
+    t2.station_name,
+    t3.station_name,
+    t4.station_name,
+    a.location AS asset_location,
+    (SELECT REPLACE(wm_concat(mu.user_name), ',', ', ')
+     FROM mf_user mu
+     WHERE mu.user_id IN (
+         SELECT column_value
+         FROM table(f_get_str_split(a.move_user_id, ','))
+     )) AS operator,
+    (SELECT REPLACE(wm_concat(mu.user_name), ',', ', ')
+     FROM mf_user mu
+     WHERE mu.user_id IN (
+         SELECT column_value
+         FROM table(f_get_str_split(a.incharge, ','))
+     )) AS repairer,
+    s.memo
+FROM
+    sys_pub_record_asset s
+LEFT JOIN
+    ast_asset a ON a.asset_uid = s.asset_uid
+LEFT JOIN
+    mf_station t1 ON a.belongs_station_id = t1.station_id
+LEFT JOIN
+    mf_station t2 ON a.use_station_id = t2.station_id
+LEFT JOIN
+    mf_station t3 ON a.belongs_dept_id = t3.station_id
+LEFT JOIN
+    mf_station t4 ON a.manger_station_id = t4.station_id
+WHERE
+    a.eq44 = 0
+    AND s.record_id = 'wMFie4qpKAWTyfYp'

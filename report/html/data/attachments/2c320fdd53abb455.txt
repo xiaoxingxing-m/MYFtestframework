@@ -1,0 +1,7 @@
+INFO     root:decorator.py:13 Function：find_user took 0.0070 seconds to execute
+INFO     root:log.py:57 当前登录用户为:白应德
+ERROR    root:Base_find_element.py:41 🚀🚀❌❌超时，无法定位到 //*[@id="j_username$text"] 元素
+ERROR    root:Base_find_element.py:64 由于通过xpath方式无法定位到//*[@id="j_username$text"]元素,无法输入内容"白应德"
+ERROR    root:Base_find_element.py:41 🚀🚀❌❌超时，无法定位到 //*[@id="j_password$text"] 元素
+ERROR    root:Base_find_element.py:64 由于通过xpath方式无法定位到//*[@id="j_password$text"]元素,无法输入内容"Sbgl.2023"
+ERROR    root:Base_find_element.py:41 🚀🚀❌❌超时，无法定位到 //*[@id="btnLogin"] 元素

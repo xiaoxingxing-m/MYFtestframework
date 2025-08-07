@@ -1,0 +1,1 @@
+{"name": "test_asset_edit_subtable_WoPtool_permission", "status": "passed", "description": "\n    子表【更换配件记录】 数据权限问题\n    ", "start": 1752832533452, "stop": 1752832539443, "uuid": "03f89c06-b383-4900-8d78-e658dbb50b7c", "testCaseId": "b6e73b0001ebb32b6bc2ea423278b914", "fullName": "test001#test_asset_edit_subtable_WoPtool_permission"}

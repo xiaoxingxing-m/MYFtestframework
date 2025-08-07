@@ -1,0 +1,86 @@
+INFO     root:decorator.py:13 Function：find_user took 0.0030 seconds to execute
+INFO     root:log.py:57 当前登录用户为:zhangwei
+INFO     root:main_fit.py:77 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:91 当前页面的menu_style为bt-left
+INFO     root:main_fit.py:77 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:91 当前页面的menu_style为bt-left
+INFO     root:Base_page_operation.py:94 已经切换回主iframe
+INFO     root:Base_page_operation.py:96 当前输入的模块名称为：设备基础管理
+INFO     root:main_fit.py:35 成功获取到 menu_element 元素
+INFO     root:main_fit.py:56 成功获取到 menu_element 元素
+INFO     root:main_fit.py:68 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:96 当前输入的模块名称为：设备台账
+INFO     root:main_fit.py:35 成功获取到 menu_element 元素
+INFO     root:main_fit.py:56 成功获取到 menu_element 元素
+INFO     root:main_fit.py:68 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:96 当前输入的模块名称为：生产设备总台账
+INFO     root:main_fit.py:35 成功获取到 menu_element 元素
+INFO     root:main_fit.py:56 成功获取到 menu_element 元素
+INFO     root:main_fit.py:68 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:100 已经切换回主iframe
+INFO     root:main_fit.py:46 成功获取到 menu_element 元素
+INFO     root:tabstable.py:50 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:62 成功获取到iframe_element元素
+INFO     root:tabstable.py:63 list_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=ptaiAstAll&_t=656640&_winid=w2584
+INFO     root:tabstable.py:64 list_iframe_element属性：mini-iframe-10
+INFO     root:Base_page_operation.py:105 已经切换到('设备基础管理', '设备台账', '生产设备总台账')pane_iframe
+INFO     root:decorator.py:13 Function：switch_to_module_iframe took 2.3514 seconds to execute
+INFO     root:iframe.py:120 成功获取到list_form_element元素
+INFO     root:iframe.py:121 list_form_element属性：list-form
+INFO     root:iframe.py:122 list_form_element属性：post
+INFO     root:listform.py:56 成功获取到datagrid_element元素
+INFO     root:listform.py:57 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:58 datagrid_element属性：datagrid
+INFO     root:listform.py:59 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:68 成功获取到grid_border元素
+INFO     root:listform.py:69 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:78 成功获取到grid_viewport元素
+INFO     root:listform.py:79 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:80 grid_viewport_element属性：height: 913px;
+INFO     root:listform.py:116 成功获取到 menu_element 元素
+INFO     root:listform.py:126 成功获取到mini_refresh_element元素
+INFO     root:listform.py:127 mini_refresh_element属性 class属性：mini-grid-rows-view minirefresh-wrap minirefresh-theme-default
+INFO     root:listform.py:128 mini_refresh_element属性 id属性：minirefresh
+INFO     root:listform.py:169 成功获取到rows_content_element元素
+INFO     root:listform.py:170 rows_content_element_element属性 class属性：mini-grid-rows-content
+INFO     root:listform.py:179 成功获取到table元素
+INFO     root:listform.py:180 table_element属性：mini-grid-table mini-grid-rowstable
+INFO     root:iframe.py:120 成功获取到list_form_element元素
+INFO     root:iframe.py:121 list_form_element属性：list-form
+INFO     root:iframe.py:122 list_form_element属性：post
+INFO     root:listform.py:56 成功获取到datagrid_element元素
+INFO     root:listform.py:57 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:58 datagrid_element属性：datagrid
+INFO     root:listform.py:59 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:68 成功获取到grid_border元素
+INFO     root:listform.py:69 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:78 成功获取到grid_viewport元素
+INFO     root:listform.py:79 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:80 grid_viewport_element属性：height: 913px;
+INFO     root:listform.py:116 成功获取到 menu_element 元素
+INFO     root:listform.py:126 成功获取到mini_refresh_element元素
+INFO     root:listform.py:127 mini_refresh_element属性 class属性：mini-grid-rows-view minirefresh-wrap minirefresh-theme-default
+INFO     root:listform.py:128 mini_refresh_element属性 id属性：minirefresh
+INFO     root:listform.py:169 成功获取到rows_content_element元素
+INFO     root:listform.py:170 rows_content_element_element属性 class属性：mini-grid-rows-content
+INFO     root:listform.py:179 成功获取到table元素
+INFO     root:listform.py:180 table_element属性：mini-grid-table mini-grid-rowstable
+INFO     root:drag_window.py:62 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:91 成功获取到panel_body_element元素
+INFO     root:drag_window.py:140 成功获取到body_frame_element元素
+INFO     root:drag_window.py:141 message_box_element 属性 name: mini-iframe-12
+INFO     root:drag_window.py:142 message_box_element 属性 src: http://172.16.80.101:8090/ptai/ptaiasset.do?method=edit&themeId=ptaiAstLocomotive&assetUid=3B2CCC1C57084CD19F3D35D732E185C4&mfQueryOnly=true&_winid=w9047&_t=326539
+INFO     root:decorator.py:13 Function：switch_to_drag_iframe took 0.8073 seconds to execute
+INFO     root:iframe.py:52 成功获取到mini_fit_element元素
+INFO     root:iframe.py:53 mini_fit_element属性：mini-fit
+INFO     root:iframe.py:153 edit_layout_element属性：mini-layout-2
+INFO     root:iframe.py:154 edit_layout_element属性：edit-layout
+INFO     root:editform.py:35 成功获取到edit_form元素
+INFO     root:editform.py:36 edit_form属性：align-right  readonly-underline required-left-star
+INFO     root:editform.py:37 edit_form属性：edit-form
+INFO     root:editform.py:59 成功获取到form_body元素
+INFO     root:editform.py:60 form_body属性：mini-fit mini-toolbar
+INFO     root:editform.py:61 form_body属性：form-body
+INFO     root:editform.py:75 成功获取到fields_wrapper元素
+INFO     root:editform.py:76 fields_wrapper属性：fields-wrapper
+INFO     root:editform.py:123 成功获取到field_li_elements元素

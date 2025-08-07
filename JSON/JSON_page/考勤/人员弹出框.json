@@ -1,0 +1,10 @@
+{
+  "用户名": {
+    "ID": "userName"
+  },
+  "部门": {
+    "ID": "deptId",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\考勤\\部门.json"
+  }
+}
+

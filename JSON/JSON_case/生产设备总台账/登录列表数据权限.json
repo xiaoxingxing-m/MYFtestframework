@@ -1,0 +1,48 @@
+[
+  [
+    "00101",
+    "装备公司设备工程部",
+    "and 1=1"
+  ],
+  [
+    "060S",
+    "维修分公司设备管理员",
+    "and a.belongs_station_id ='000J6' or a.use_station_id ='000J6' or a.eq11 ='000J6'"
+  ],
+  [
+    "040S",
+    "分公司设备管理员",
+    "and a.belongs_station_id ='000J4' or a.use_station_id ='000J4' or a.eq11 ='000J4'"
+  ],
+  [
+    "0404",
+    "车间领导",
+    "and a.belongs_dept_id=0404 or a.eq12=0404"
+  ],
+  [
+    "0403",
+    "车间设备专职",
+    "and a.belongs_dept_id=0403 or a.eq12=0403"
+  ],
+  [
+    "0600",
+    "维修车间设备专职",
+    " and (a.belongs_dept_id=0600 or a.eq12=0600)"
+  ],
+  [
+    "0502017",
+    "操作工长",
+    "and a.manger_station_id =0502017"
+  ],
+
+    [
+    "0403004",
+    "操作工",
+    "and a.move_user_id like '%00flfVNCrylS3rUF%'"
+  ],
+    [
+    "0605004",
+    "维修工",
+    "and a.incharge like '%E94F22BC0545718BE055C735AE381A3E%'"
+  ]
+]

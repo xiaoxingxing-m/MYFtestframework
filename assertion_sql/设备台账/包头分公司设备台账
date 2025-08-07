@@ -1,0 +1,4 @@
+SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4')

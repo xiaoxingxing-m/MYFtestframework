@@ -1,0 +1,92 @@
+{
+  "工单编号": {
+    "ID": "dormerNum"
+  },
+  "工单类型": {
+    "ID": "worktype"
+  },
+  "工单状态": {
+    "ID": "status"
+  },
+  "操作方式": {
+    "ID": "eq19"
+  },
+  "计划保养日期": {
+    "ID": "planDate"
+  },
+  "实际保养人": {
+    "ID": "workLeader",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+  },
+  "实际保养时间": {
+    "ID": "askTime"
+  },
+  "单据类型": {
+    "ID": "electricType"
+  },
+  "设备编号": {
+    "ID": "eq8"
+  },
+  "设备名称": {
+    "ID": "eq2"
+  },
+  "规格型号": {
+    "ID": "eq3"
+  },
+  "设备类型": {
+    "ID": "eq5"
+  },
+  "设备使用分公司": {
+    "ID": "buildUnit"
+  },
+  "设备所处车间": {
+    "ID": "workDeptId"
+  },
+  "设备所处班组": {
+    "ID": "travelType"
+  },
+  "管理类型": {
+    "ID": "eq6"
+  },
+  "设备所处具体位置": {
+    "ID": "workLocation"
+  },
+  "维修工": {
+    "ID": "outsourcingStaff",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+  },
+  "操作工": {
+    "ID": "unitPerson",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+  },
+  "检修标准": {
+    "ID": "classstructureId"
+  },
+  "设备状态": {
+    "ID": "teamWork"
+  },
+  "维修分公司": {
+    "ID": "planPersonDept"
+  },
+  "维修车间": {
+    "ID": "outsourcingUnit"
+  },
+  "固资编号": {
+    "ID": "eq13"
+  },
+  "维修班组": {
+    "ID": "transOrg"
+  },
+  "固资原值": {
+    "ID": "eq40"
+  },
+  "制造厂家": {
+    "ID": "eq4"
+  },
+  "制造年月": {
+    "ID": "eq27"
+  },
+  "始用年月": {
+    "ID": "eq28"
+  }
+}

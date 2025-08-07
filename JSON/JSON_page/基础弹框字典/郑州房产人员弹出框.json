@@ -1,0 +1,76 @@
+{
+  "用户名": {
+    "ID": "userName"
+  },
+  "生日": {
+    "ID": "birthDate"
+  },
+  "性别": {
+    "ID": "genderId"
+  },
+  "登录名": {
+    "ID": "loginName"
+  },
+  "登录口令": {
+    "ID": "loginPassword"
+  },
+  "允许登录": {
+    "ID": "isEnable"
+  },
+  "单位": {
+    "ID": "stationId"
+  },
+  "部门": {
+    "ID": "deptId",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\单位弹出框.json"
+  },
+  "在职状态": {
+    "ID": "statusId"
+  },
+  "班组": {
+    "ID": "workgroupId"
+  },
+  "班次": {
+    "ID": "workScheduleId"
+  },
+  "技能等级": {
+    "ID": "skillLevelId"
+  },
+  "职务": {
+    "ID": "dutyId"
+  },
+  "职称": {
+    "ID": "titleId"
+  },
+  "文化程度": {
+    "ID": "eduLevelId"
+  },
+  "卡号": {
+    "ID": "cardId"
+  },
+  "工号": {
+    "ID": "workId"
+  },
+  "主管领导": {
+    "ID": "managerId"
+  },
+  "手机": {
+    "ID": "handset"
+  },
+  "电话": {
+    "ID": "telephone"
+  },
+  "传真": {
+    "ID": "fax"
+  },
+  "电子邮件": {
+    "ID": "email"
+  },
+  "通信地址": {
+    "ID": "address"
+  },
+  "备注": {
+    "ID": "memo"
+  }
+}
+

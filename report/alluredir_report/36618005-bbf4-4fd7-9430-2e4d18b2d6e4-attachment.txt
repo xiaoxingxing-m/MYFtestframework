@@ -1,0 +1,35 @@
+INFO     root:decorator.py:13 Function：find_user took 0.0070 seconds to execute
+INFO     root:log.py:65 当前登录用户为:白应德
+INFO     root:main_fit.py:120 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:134 当前页面的menu_style为bt-left
+INFO     root:drag_window.py:45 drag_window的xpath：((//div[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[@class='mini-panel mini-window mini-window-drag'])[last()]
+INFO     root:drag_window.py:46 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'win-upwd-tab', 'style': 'border-width: 0px; width: 500px; height: 300px; z-index: 1000; position: absolute; left: 774px; top: 333px;', 'tabindex': '0'}
+INFO     root:drag_window.py:56 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:57 panel_viewport_element 属性: {'class': 'mini-panel-viewport', 'style': 'height: 264px;'}
+INFO     root:drag_window.py:101 成功获取到panel_body_element元素
+INFO     root:drag_window.py:102 panel_body_element 属性: {'class': 'mini-panel-body', 'style': 'padding: 0px; overflow: hidden; height: 264px;'}
+INFO     root:drag_window.py:110 成功获取到body_frame_element元素
+INFO     root:drag_window.py:111 body_frame_element 属性: {'frameborder': '0', 'name': 'mini-iframe-11', 'src': 'http://172.16.80.101:8090/ptai/mf/user/password.do?_winid=w9549&_t=292831', 'style': 'width:100%;height:100%;'}
+INFO     root:ChangePasswordPage.py:28 已经切换到修改口令弹出框
+INFO     root:table.py:26 成功获取到 table_element 元素
+INFO     root:table.py:27 table_element 属性：{'id': 'edit-form', 'style': 'width: 100%; height: 80%'}
+INFO     root:table.py:245 textbox_element 属性: {'autocomplete': 'off', 'class': 'mini-textbox-input', 'id': 'oldPwd$text', 'name': 'oldPwd', 'placeholder': '', 'type': 'password'}
+INFO     root:table.py:26 成功获取到 table_element 元素
+INFO     root:table.py:27 table_element 属性：{'id': 'edit-form', 'style': 'width: 100%; height: 80%'}
+INFO     root:table.py:245 textbox_element 属性: {'autocomplete': 'off', 'class': 'mini-textbox-input', 'id': 'newPwd$text', 'name': 'newPwd', 'placeholder': '', 'type': 'password'}
+INFO     root:table.py:26 成功获取到 table_element 元素
+INFO     root:table.py:27 table_element 属性：{'id': 'edit-form', 'style': 'width: 100%; height: 80%'}
+INFO     root:table.py:245 textbox_element 属性: {'autocomplete': 'off', 'class': 'mini-textbox-input', 'id': 'newRePwd$text', 'name': 'newRePwd', 'placeholder': '', 'type': 'password'}
+INFO     root:table.py:26 成功获取到 table_element 元素
+INFO     root:table.py:27 table_element 属性：{'id': 'edit-form', 'style': 'width: 100%; height: 80%'}
+INFO     root:table.py:37 成功获取到 tbody_element 元素
+INFO     root:table.py:38 tbody_element 属性：{}
+INFO     root:table.py:316 成功获取到edit_form元素
+INFO     root:table.py:317 edit_form属性：mini-button mini-button-success
+INFO     root:table.py:318 edit_form属性：update-pwd
+INFO     root:mini_tips.py:26 成功获取到mini-tips_element元素
+INFO     root:mini_tips.py:27 mini-tips_element属性：mini-tips mini-tips-danger
+INFO     root:mini_tips.py:28 返回switch_to.default_content
+INFO     root:mini_tips.py:29 开始页面解析
+INFO     root:mini_tips.py:31 完成页面解析
+INFO     root:decorator.py:13 Function：get_reminder_msg took 0.0344 seconds to execute

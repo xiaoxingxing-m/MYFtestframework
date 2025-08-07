@@ -1,0 +1,110 @@
+{
+  "uid" : "18717928021058bf",
+  "name" : "test_login_wrong",
+  "fullName" : "test_case.test_login#test_login_wrong",
+  "historyId" : "52cc4b61bb7084aa40ca5af72403f632",
+  "time" : {
+    "start" : 1750579159634,
+    "stop" : 1750579160143,
+    "duration" : 509
+  },
+  "status" : "passed",
+  "flaky" : true,
+  "beforeStages" : [ {
+    "name" : "login_driver_m",
+    "time" : {
+      "start" : 1750579156818,
+      "stop" : 1750579159634,
+      "duration" : 2816
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "9944fb374399d1d",
+      "name" : "log",
+      "source" : "9944fb374399d1d.txt",
+      "type" : "text/plain",
+      "size" : 488
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_m::0",
+    "time" : {
+      "start" : 1750579211637,
+      "stop" : 1750579213960,
+      "duration" : 2323
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "test"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_login"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "11396-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_login"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "c5f3af39103ab2bb",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: move_to requires a WebElement",
+      "time" : {
+        "start" : 1750578916097,
+        "stop" : 1750578927004,
+        "duration" : 10907
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "test" ]
+  },
+  "source" : "18717928021058bf.json",
+  "parameterValues" : [ ]
+}

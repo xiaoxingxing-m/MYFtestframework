@@ -1,0 +1,8 @@
+SELECT 
+TO_CHAR(yp.plan_year, 'YYYY') AS formatted_date,
+yp.plan_name,st.station_name,yp.plan_type,
+yp.plan_status,yp.eq20,yp.total_price,yp.memo ，mu.user_name
+FROM aot_year_plan yp 
+LEFT JOIN mf_user mu ON yp.create_user_id = mu.user_id 
+LEFT JOIN mf_station st ON yp.apply_company = st.station_id 
+WHERE 1=1

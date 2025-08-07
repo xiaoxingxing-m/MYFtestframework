@@ -1,0 +1,32 @@
+{
+  "报废类型": {
+    "ID": "eq02"
+  },
+  "申请类型": {
+    "ID": "eq4"
+  },
+  "报废日期": {
+    "ID": "asofDate"
+  },
+  "申请时间": {
+    "ID": "createDate"
+  },
+  "申请人": {
+    "ID": "createUserId",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+
+  },
+  "审批状态": {
+    "ID": "eq04"
+  },
+  "报废原因": {
+    "ID": "eq01"
+  },
+  "申请部门": {
+    "ID": "createDeptId",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\单位弹出框.json"
+  },
+  "申请分公司": {
+    "ID": "createStationId"
+  }
+}

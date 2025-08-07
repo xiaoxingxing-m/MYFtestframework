@@ -1,0 +1,61 @@
+select a.asset_id as 设备编号,
+a.description as 设备名称,
+a.eq1 as 规格型号,
+a.asset_type as 设备类型 ,
+a.major_type as 管理类型,
+cl.classstructure_name as 检修标准,
+c2.classstructure_name  as 状态修标准,
+CASE
+WHEN a.eq6 = 0 THEN '否'
+WHEN a.eq6 = 1 THEN '是'
+ELSE '未知' -- 可选，用于处理其他值
+END AS 是否状态修,
+    a.group_name as 单位,
+    a.eq18 as  复杂系数JF,
+    a.eq17 as 复杂系数DF,
+    a.eq2 as 固资编号 ,
+    a.eq19 as 固资原值,
+    a.eq22 as  固资净值,
+    a.eq20 as 累计折旧,
+    a.status as 设备状态 ,
+    to_char(a.status_date,'yyyy-mm-dd HH24:MI' )as 设备状态变更时间,
+    to_char(a.move_date,'yyyy-mm-dd' ) as 报废日期,
+    a.manufacturer as 制造厂家,
+    a.eq3 as 制造年月 ,
+    a.eq4 as 始用年月 ,
+    st.station_name as 维修分公司,
+    st1.station_name as 维修车间 ,
+    st2.station_name as 维修班组,
+    st3.station_name as  所属分公司,
+    st4.station_name as 使用分公司,
+    st5.station_name as 所处车间,
+    st6.station_name as 所处班组,
+    a.eq8 as 安装部位,
+    to_char(a.install_date,'yyyy-mm-dd' ) as 安装日期,
+    a.location as 所处具体位置,
+    a.move_user_id as 操作工,
+    a.incharge as 维修工,
+       (case
+         when a.major_type in ('特种设备', '货车检修设备', '机车检修设备', '运用设备（含多T）') and (a.classstructure_id is null or (a.eq6 = 1 and a.condition_code is null)) then
+          0
+         when a.major_type in ('特种设备', '货车检修设备', '机车检修设备', '运用设备（含多T）') and (a.classstructure_id is not null or (a.eq6 = 1 and a.condition_code is not null)) then
+          1
+         when a.major_type in ('大机', '轨道车', '总成部件', '高价件') then
+          (select case when count(1) > 0 then 1 else 0 end from dj_standard_insp where insp_type <> '验收' and device_class = a.description and device_model = a.eq1)
+         else
+          0
+       end) as is_bound_standard, --是否绑定标准
+       (select c.classstructure_name from ast_classstructure c where c.use_class_indesc = '1' and substr(c.classstructure_name, 0, 2) = (case when substr(a.asset_id, 0, 1) in ('0', '1', '2', '3', '4', '5', '6', '7', '8', '9') then substr(a.asset_id, 0, 1) else '9' end) || '类') as ast_class_type ,--0~9类
+       /*(case when not exists (select 1 from ast_rfid where asset_uid = a.asset_uid and eq9 = 1) then 1 else 0 end) as UN_BIND_RFID*/
+       (select to_char(wm_concat(rfid_code)) from ast_rfid where asset_uid = a.asset_uid and eq9 = 1) as rfid_code
+from ast_asset a
+LEFT JOIN ast_classstructure cl ON a.classstructure_id = cl.classstructure_id
+LEFT JOIN ast_classstructure c2 ON a.condition_code = c2.classstructure_id
+LEFT JOIN mf_station st ON a.eq11 = st.station_id
+LEFT JOIN mf_station st1 ON a.eq12 = st1.station_id
+LEFT JOIN mf_station st2 ON a.bin_num = st2.station_id
+LEFT JOIN mf_station st3 ON a.belongs_station_id = st3.station_id
+LEFT JOIN mf_station st4 ON a.use_station_id = st4.station_id
+LEFT JOIN mf_station st5 ON a.belongs_dept_id = st5.station_id
+LEFT JOIN mf_station st6 ON a.manger_station_id = st6.station_id
+ where a.eq44 = 0 and  a.belongs_station_id <>'000J1'

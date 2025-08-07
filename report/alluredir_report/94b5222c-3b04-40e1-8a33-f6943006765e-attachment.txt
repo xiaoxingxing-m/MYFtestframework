@@ -1,0 +1,27 @@
+INFO     root:decorator.py:13 Function：find_user took 0.0070 seconds to execute
+INFO     root:log.py:65 当前登录用户为:白应德
+INFO     root:main_fit.py:120 当前 mf.menuStyle 的值: None
+ERROR    root:Base_find_element.py:47 🚀🚀❌❌WebDriver异常，无法定位到 //*[@id="user-text"] 元素: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=137.0.7151.120)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff61ad5fea5+79173]
+	GetHandleVerifier [0x0x7ff61ad5ff00+79264]
+	(No symbol) [0x0x7ff61ab19e5a]
+	(No symbol) [0x0x7ff61ab05c25]
+	(No symbol) [0x0x7ff61ab2ac44]
+	(No symbol) [0x0x7ff61aba03c5]
+	(No symbol) [0x0x7ff61abc0922]
+	(No symbol) [0x0x7ff61ab98743]
+	(No symbol) [0x0x7ff61ab614c1]
+	(No symbol) [0x0x7ff61ab62253]
+	GetHandleVerifier [0x0x7ff61b02a2dd+3004797]
+	GetHandleVerifier [0x0x7ff61b02472d+2981325]
+	GetHandleVerifier [0x0x7ff61b043380+3107360]
+	GetHandleVerifier [0x0x7ff61ad7aa2e+188622]
+	GetHandleVerifier [0x0x7ff61ad822bf+219487]
+	GetHandleVerifier [0x0x7ff61ad68df4+115860]
+	GetHandleVerifier [0x0x7ff61ad68fa9+116297]
+	GetHandleVerifier [0x0x7ff61ad4f558+11256]
+	BaseThreadInitThunk [0x0x7ffc40abe8d7+23]
+	RtlUserThreadStart [0x0x7ffc424bc34c+44]

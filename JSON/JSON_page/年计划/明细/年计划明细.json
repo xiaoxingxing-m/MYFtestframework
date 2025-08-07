@@ -1,0 +1,60 @@
+{
+  "使用分公司": {
+    "ID": "applyCompany"
+  },
+  "设备编号": {
+    "ID": "assetNum",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\设备基础管理\\生产设备总账.json"
+  },
+  "设备名称": {
+    "ID": "assetName"
+  },
+  "所属分公司": {
+    "ID": "belongsCompany"
+  },
+  "规格型号": {
+    "ID": "assetModel"
+  },
+  "生产厂家": {
+    "ID": "manufacturer"
+  },
+  "始用日期": {
+    "ID": "useDate"
+  },
+  "上次修程": {
+    "ID": "lastProcedure"
+  },
+  "设备处所": {
+    "ID": "assetLocation"
+  },
+  "维修原因": {
+    "ID": "repairReason"
+  },
+  "设备原值（万元）": {
+    "ID": "originalValue"
+  },
+  "预算": {
+    "ID": "sumPrice"
+  },
+  "占原设备原值比例": {
+    "ID": "originalPrecent"
+  },
+  "现市场价": {
+    "ID": "marketValue"
+  },
+  "占现市场价比例": {
+    "ID": "marketPrecent"
+  },
+  "计划维修车间": {
+    "ID": "planRepairDept"
+  },
+  "计划实施时间": {
+    "ID": "eq9"
+  },
+  "计划实施次数": {
+    "ID": "planImpleNum"
+  },
+  "备注": {
+    "ID": "memo"
+  }
+}

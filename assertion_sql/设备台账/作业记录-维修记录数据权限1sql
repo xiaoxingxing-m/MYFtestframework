@@ -1,0 +1,17 @@
+select w.dormer_num,
+w.worktype,
+(SELECT REPLACE(wm_concat(mu.user_name), ',', ', ')
+     FROM mf_user mu
+     WHERE mu.user_id IN (
+         SELECT column_value
+         FROM table(f_get_str_split(w.outsourcing_staff, ','))
+     )) AS repairer,
+w.lead_dept_id,
+st.station_name,
+w.delayin,w.delay_time,
+to_char(w.eq29,'YYYY-MM-DD HH24:MI')
+from wo_workorder w
+left join mf_station st on w.plan_person_dept = st.station_id
+ where w.istask = 0 and exists (select 1 from sys_dic_pub where status = '活动' and dic_type = 'PTAIWORKTYPE' and domain_val = '维修' and dic_code = w.worktype)
+ and w.asset_id = 'FF159C1835ED401584A2D900FDD4D6CE'
+ order by w.dormer_num desc

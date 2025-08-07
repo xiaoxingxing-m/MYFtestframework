@@ -1,0 +1,1 @@
+{"name": "test_year_plan_edit_sublist_add", "status": "passed", "description": "\n    功能：小修子表新增明细--编辑页所有字段是否符合需求\n    ", "start": 1751970752982, "stop": 1751970760058, "uuid": "98948ee6-1db9-42a3-a1f6-4be750666a75", "testCaseId": "2a0e87ef53ef339ff8cbc8fd27f87524", "fullName": "test001#test_year_plan_edit_sublist_add"}

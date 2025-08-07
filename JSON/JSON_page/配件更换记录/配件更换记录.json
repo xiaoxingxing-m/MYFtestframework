@@ -1,0 +1,51 @@
+{
+  "工单编号": {
+    "ID": "woNum",
+     "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\配件更换记录\\工单.json"
+  },
+  "配件编号": {
+    "ID": "itemNum"
+  },
+  "配件名称": {
+    "ID": "description"
+  },
+  "规格型号": {
+    "ID": "modelNum"
+  },
+  "仓库": {
+    "ID": "location",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\配件更换记录\\仓库.json"
+  },
+  "计量单位": {
+    "ID": "orderUnit",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\计量单位字典.json"
+  },
+  "使用数量": {
+    "ID": "itemQty"
+  },
+  "退库数量": {
+    "ID": "rate"
+  },
+  "单价": {
+    "ID": "unitCost"
+  },
+  "品牌厂家": {
+    "ID": "vendor"
+  },
+  "更换部位": {
+    "ID": "eq2"
+  },
+  "更换日期": {
+    "ID": "eq3"
+  },
+  "更换类型": {
+    "ID": "eq1"
+  },
+  "使用人": {
+    "ID": "issueto"
+  },
+  "领用人": {
+    "ID": "manufacturer"
+  }
+}
+

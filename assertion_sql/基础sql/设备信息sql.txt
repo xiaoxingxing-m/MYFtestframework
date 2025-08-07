@@ -1,0 +1,45 @@
+select
+a.asset_id,
+a.description,
+a.eq1 ,
+a.asset_type,
+a.major_type,
+a.group_name,
+cl.classstructure_name,
+c2.classstructure_name,
+a.eq2,a.eq19,a.eq22,a.eq20,
+a.status,a.status_date,
+st.station_name,
+st1.station_name,
+f_get_asset_usage_status(a.asset_uid) as usage_status,
+a.move_date,a.eq6,a.eq18,a.eq17,a.manufacturer,a.eq3,a.eq4,
+st3.station_name,st4.station_name,st5.station_name,st6.station_name,
+a.eq8,
+a.install_date,
+a.location,
+(SELECT REPLACE(wm_concat(mu.user_name), ',', ', ')
+     FROM mf_user mu
+     WHERE mu.user_id IN (
+         SELECT column_value
+         FROM table(f_get_str_split(a.move_user_id, ','))
+     )) AS operator,
+    (SELECT REPLACE(wm_concat(mu.user_name), ',', ', ')
+     FROM mf_user mu
+     WHERE mu.user_id IN (
+         SELECT column_value
+         FROM table(f_get_str_split(a.incharge, ','))
+     )) AS repairer,
+a.eq52,
+a.eq24,
+a.eq26
+from  ast_asset a
+LEFT JOIN ast_classstructure cl ON a.classstructure_id = cl.classstructure_id
+LEFT JOIN ast_classstructure c2 ON a.condition_code = c2.classstructure_id
+LEFT JOIN mf_station st ON a.eq11 = st.station_id
+LEFT JOIN mf_station st1 ON a.eq12 = st1.station_id
+LEFT JOIN mf_station st2 ON a.bin_num = st2.station_id
+LEFT JOIN mf_station st3 ON a.belongs_station_id = st3.station_id
+LEFT JOIN mf_station st4 ON a.use_station_id = st4.station_id
+LEFT JOIN mf_station st5 ON a.belongs_dept_id = st5.station_id
+LEFT JOIN mf_station st6 ON a.manger_station_id = st6.station_id
+where a.eq44 = 0

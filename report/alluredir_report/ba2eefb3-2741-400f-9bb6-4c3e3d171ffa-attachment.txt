@@ -1,0 +1,43 @@
+[32mINFO    [0m root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+[32mINFO    [0m root:decorator.py:13 Function：find_user took 0.0020 seconds to execute
+[32mINFO    [0m root:main_fit.py:120 当前 mf.menuStyle 的值: bt-left
+[32mINFO    [0m root:main_fit.py:134 当前页面的menu_style为bt-left
+[32mINFO    [0m root:Base_page_operation.py:193 已经切换回主iframe
+[32mINFO    [0m root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+[32mINFO    [0m root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+[32mINFO    [0m root:main_fit.py:69 成功获取到 menu_element 元素
+[32mINFO    [0m root:main_fit.py:92 成功获取到 menu_p_element 元素
+[32mINFO    [0m root:main_fit.py:93 menu_p_element 属性：{'class': 'menu-item has-children item-left'}
+[32mINFO    [0m root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+[32mINFO    [0m root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+[32mINFO    [0m root:main_fit.py:69 成功获取到 menu_element 元素
+[32mINFO    [0m root:main_fit.py:102 成功获取到 menu_c_element 元素
+[32mINFO    [0m root:main_fit.py:103 menu_c_element 属性：{'class': 'menu-item'}
+[32mINFO    [0m root:Base_page_operation.py:199 已经切换回主iframe
+[32mINFO    [0m root:main_fit.py:48 成功获取到 splitter_pane_element 元素
+[32mINFO    [0m root:main_fit.py:49 splitter_pane_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane2', 'id': '', 'style': 'width: 1665px; height: 953px; left: 255px; top: 0px;'}
+[32mINFO    [0m root:main_fit.py:58 成功获取到 main_tabs_element 元素
+[32mINFO    [0m root:main_fit.py:59 main_tabs_element 属性：{'class': 'mini-tabs mini-tabs-position-top', 'id': 'main-tabs', 'style': 'border-width: 0px; width: 100%; height: 100%; padding: 0px;'}
+[32mINFO    [0m root:tabstable.py:40 成功获取到tabs_scroll_element元素
+[32mINFO    [0m root:tabstable.py:41 tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}
+[32mINFO    [0m root:tabstable.py:64 成功获取到tabs_boys_element元素
+[32mINFO    [0m root:tabstable.py:65 tabs_boys_element 属性：{'class': 'mini-tabs-bodys mini-tabs-body-top', 'style': 'padding: 0px; width: 1663px; height: 915px;'}
+[32mINFO    [0m root:tabstable.py:77 成功获取到iframe_element元素
+[32mINFO    [0m root:tabstable.py:78 tab_iframe_element属性：http://172.16.80.101:8090/ptai/workorderxj.do?retrieve=true&themeId=ptaiWoXj&_t=915551&_winid=w7473
+[32mINFO    [0m root:tabstable.py:79 tab_iframe_element 属性：{'frameborder': '0', 'name': 'mini-iframe-10', 'src': 'http://172.16.80.101:8090/ptai/workorderxj.do?retrieve=true&themeId=ptaiWoXj&_t=915551&_winid=w7473', 'style': 'width:100%;height:100%;'}
+[32mINFO    [0m root:Base_page_operation.py:202 已经切换到('设备日常管理,设备巡检工单',)pane_iframe
+[32mINFO    [0m root:iframe.py:203 成功获取到list_form_element元素
+[32mINFO    [0m root:iframe.py:204 list_form_element属性：list-form
+[32mINFO    [0m root:iframe.py:205 list_form_element属性：post
+[32mINFO    [0m root:listform.py:62 成功获取到 datagrid_element 元素
+[32mINFO    [0m root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+[32mINFO    [0m root:listform.py:72 成功获取到 grid_border_element 元素
+[32mINFO    [0m root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+[32mINFO    [0m root:listform.py:82 成功获取到grid_viewport元素
+[32mINFO    [0m root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+[32mINFO    [0m root:listform.py:182 成功获取到panel_toolbar元素
+[32mINFO    [0m root:listform.py:183 panel_toolbar_element 属性: {'class': 'mini-panel-toolbar', 'style': ''}
+[32mINFO    [0m root:listform.py:194 成功获取到list_toolbar_element元素
+[32mINFO    [0m root:listform.py:195 list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
+[32mINFO    [0m root:listform.py:205 成功获取到toolbar_button_element元素
+[32mINFO    [0m root:listform.py:206 toolbar_button_element 属性: {'id': 'toolbar-items'}

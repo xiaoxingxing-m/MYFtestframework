@@ -1,0 +1,30 @@
+pytest --collect-only #统计测试用例总数（仅收集不执行）
+pytest test_case/ --collect-only 仅统计 test_case/ 目录下的测试用例。
+
+pytest -v --collect-only（更详细的收集信息）
+直接运行 pytest（默认执行所有用例）
+pytest -q（简洁模式）
+
+
+#使用webdriver-manager自动管理webdriver
+from selenium import webdriver
+from selenium.webdriver.chrome.service import Service
+from webdriver_manager.chrome import ChromeDriverManager
+
+# 自动下载匹配的驱动
+方式1
+service = Service(ChromeDriverManager().install())
+
+# 浏览器配置
+options = webdriver.ChromeOptions()
+options.add_argument('--headless=new')          # 无头模式
+options.add_argument('--disable-gpu')           # GPU禁用
+options.add_argument('--window-size=1920x1080') # 分辨率
+
+driver = webdriver.Chrome(service=service, options=options)
+
+方式2
+from selenium import webdriver
+from webdriver_manager.chrome import ChromeDriverManager
+
+driver = webdriver.Chrome(ChromeDriverManager().install())

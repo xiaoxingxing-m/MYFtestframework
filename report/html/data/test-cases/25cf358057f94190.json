@@ -1,0 +1,40 @@
+{
+  "uid" : "25cf358057f94190",
+  "name" : "test_year_plan_list_data_permission[040S-\\u5206\\u516c\\u53f8\\u8bbe\\u5907\\u7ba1\\u7406\\u5458-expected_results_sql1]",
+  "fullName" : "test_case.test_asset_sealed_scrap#test_year_plan_list_data_permission",
+  "time" : {
+    "start" : 1750582412198,
+    "stop" : 1750582429721,
+    "duration" : 17523
+  },
+  "description" : "\n    功能：不同角色登录显示不同的列表数据\n    ",
+  "descriptionHtml" : "<pre><code>功能：不同角色登录显示不同的列表数据\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "dept_id",
+    "value" : "'040S'"
+  }, {
+    "name" : "expected_results_sql",
+    "value" : "{'分公司设备管理员': 'and 1=1'}"
+  }, {
+    "name" : "role",
+    "value" : "'分公司设备管理员'"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "25cf358057f94190.json",
+  "parameterValues" : [ "'040S'", "{'分公司设备管理员': 'and 1=1'}", "'分公司设备管理员'" ]
+}

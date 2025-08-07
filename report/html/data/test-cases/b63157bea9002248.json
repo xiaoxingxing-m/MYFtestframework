@@ -1,0 +1,105 @@
+{
+  "uid" : "b63157bea9002248",
+  "name" : "test_login_right[0600-\\u7ef4\\u4fee\\u8f66\\u95f4\\u8d1f\\u8d23\\u4eba-\\u8bbe\\u5907\\u57fa\\u7840\\u7ba1\\u7406,\\u4eba\\u5458\\u8bc1\\u4e66\\u7ba1\\u7406,\\u8bbe\\u5907\\u7ef4\\u4fee\\u7ba1\\u7406,\\u8bbe\\u5907\\u5927\\u4fee,\\u5927\\u4fee\\u5de5\\u5355,\\u5927\\u4fee\\u521d\\u9a8c,\\u5927\\u4fee\\u7ec8\\u9a8c,\\u8bbe\\u5907\\u5c0f\\u4fee,\\u5c0f\\u4fee\\u5de5\\u5355,\\u5c0f\\u4fee\\u9a8c\\u6536,\\u8bbe\\u5907\\u9879\\u4fee,\\u9879\\u4fee\\u5de5\\u5355,\\u9879\\u4fee\\u521d\\u9a8c,\\u9879\\u4fee\\u7ec8\\u9a8c,\\u8bbe\\u5907\\u72b6\\u6001\\u4fee,\\u4e00\\u7ea7\\u72b6\\u6001\\u4fee,\\u4e00\\u7ea7\\u72b6\\u6001\\u4fee\\u9a8c\\u6536,\\u4e8c\\u7ea7\\u72b6\\u6001\\u4fee,\\u4e8c\\u7ea7\\u72b6\\u6001\\u4fee\\u9a8c\\u6536,\\u4e09\\u7ea7\\u72b6\\u6001\\u4fee,\\u4e09\\u7ea7\\u72b6\\u6001\\u4fee\\u9a8c\\u6536,\\u8bbe\\u5907\\u4e34\\u4fee,\\u5b63\\u8282\\u6027\\u6574\\u4fee,\\u5176\\u4ed6\\u4fee,\\u8bbe\\u5907\\u7efc\\u5408\\u7ba1\\u7406,\\u95ee\\u9898\\u6574\\u6539,\\u8bbe\\u5907\\u6807\\u51c6\\u5316\\u7ba1\\u7406,\\u8bbe\\u5907\\u6807\\u51c6\\u5316,\\u8bbe\\u5907\\u7c7b\\u578b,\\u68c0\\u4fee\\u9879\\u76ee,\\u68c0\\u4fee\\u6807\\u51c6\\u4e0e\\u8981\\u6c42,\\u57fa\\u7840\\u7ba1\\u7406,\\u6d41\\u7a0b\\u7ba1\\u7406,\\u5f85\\u529e\\u4e8b\\u5b9c,\\u5df2\\u529e\\u4e8b\\u5b9c,\\u6211\\u7684\\u8bf7\\u6c42,\\u4ee3\\u7406\\u7ba1\\u7406,\\u6d41\\u7a0b\\u7edf\\u8ba1,\\u7cfb\\u7edf\\u7ba1\\u7406,\\u5347\\u7ea7\\u65e5\\u5fd7,\\u7edf\\u8ba1\\u7ba1\\u7406,\\u7edf\\u8ba1\\u9875\\u9762]",
+  "fullName" : "test_case.test_login#test_login_right",
+  "historyId" : "ed779ed63431128c3170a1d51a08b65d",
+  "time" : {
+    "start" : 1750578958631,
+    "stop" : 1750578961992,
+    "duration" : 3361
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_m",
+    "time" : {
+      "start" : 1750578913219,
+      "stop" : 1750578916097,
+      "duration" : 2878
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "8d216ba1e97efb9a",
+      "name" : "log",
+      "source" : "8d216ba1e97efb9a.txt",
+      "type" : "text/plain",
+      "size" : 1000
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_m::0",
+    "time" : {
+      "start" : 1750578978963,
+      "stop" : 1750578981309,
+      "duration" : 2346
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_login"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "34480-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_login"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "dept_id",
+    "value" : "'0600'"
+  }, {
+    "name" : "expected_results",
+    "value" : "'设备基础管理,人员证书管理,设备维修管理,设备大修,大修工单,大修初验,大修终验,设备小修,小修工单,小修验收,设备项修,项修工单,项修初验,项修终验,设备状态修,一级状态修,一级状态修验收,二级状态修,二级状态修验收,三级状态修,三级状态修验收,设备临修,季节性整修,其他修,设备综合管理,问题整改,设备标准化管理,设备标准化,设备类型,检修项目,检修标准与要求,基础管理,流程管理,待办事宜,已办事宜,我的请求,代理管理,流程统计,系统管理,升级日志,统计管理,统计页面'"
+  }, {
+    "name" : "role",
+    "value" : "'维修车间负责人'"
+  } ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "b63157bea9002248.json",
+  "parameterValues" : [ "'0600'", "'设备基础管理,人员证书管理,设备维修管理,设备大修,大修工单,大修初验,大修终验,设备小修,小修工单,小修验收,设备项修,项修工单,项修初验,项修终验,设备状态修,一级状态修,一级状态修验收,二级状态修,二级状态修验收,三级状态修,三级状态修验收,设备临修,季节性整修,其他修,设备综合管理,问题整改,设备标准化管理,设备标准化,设备类型,检修项目,检修标准与要求,基础管理,流程管理,待办事宜,已办事宜,我的请求,代理管理,流程统计,系统管理,升级日志,统计管理,统计页面'", "'维修车间负责人'" ]
+}

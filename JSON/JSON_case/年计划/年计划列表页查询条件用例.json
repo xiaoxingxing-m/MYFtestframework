@@ -1,0 +1,18 @@
+[
+  [
+    {
+      "年度": "2025",
+      "计划名称": "测试数据2025-01-15",
+      "申请公司": "陕西分公司",
+      "计划类型": "小修",
+      "计划状态": "草稿"
+    },
+    {
+      "年度": "AND EXTRACT(YEAR FROM yp.plan_year) = 2025",
+      "计划名称": "and plan_name like '%测试数据2025-01-15%' AND EXTRACT(YEAR FROM yp.plan_year) = 2025",
+      "申请公司": "and st.station_name='陕西分公司' AND EXTRACT(YEAR FROM yp.plan_year) = 2025",
+      "计划类型": "and yp.plan_type = '小修' AND EXTRACT(YEAR FROM yp.plan_year) = 2025",
+      "计划状态": "and yp.plan_status = '草稿' AND EXTRACT(YEAR FROM yp.plan_year) = 2025"
+    }
+  ]
+]

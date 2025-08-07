@@ -1,0 +1,132 @@
+{
+  "设备编号": {
+    "ID": "assetId"
+  },
+  "设备名称": {
+    "ID": "description"
+  },
+  "规格型号": {
+    "ID": "eq1"
+  },
+  "设备类型": {
+    "ID": "assetType"
+  },
+  "管理类型": {
+    "ID": "majorType"
+  },
+  "单位": {
+    "ID": "groupName",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\计量单位字典.json"
+  },
+  "检修标准": {
+    "ID": "classstructureId"
+  },
+  "固资编号": {
+    "ID": "eq2"
+  },
+  "固资原值": {
+    "ID": "eq19"
+  },
+  "固资净值": {
+    "ID": "eq22"
+  },
+  "累计折旧": {
+    "ID": "eq20"
+  },
+  "设备状态": {
+    "ID": "status"
+  },
+  "设备状态\n变更时间": {
+    "ID": "statusDate"
+  },
+  "维修分公司": {
+    "ID": "eq11"
+  },
+  "维修车间": {
+    "ID": "eq12"
+  },
+  "维修班组": {
+    "ID": "binNum"
+  },
+  "使用状态": {
+    "ID": "usageStatus"
+  },
+  "报废日期": {
+    "ID": "moveDate"
+  },
+  "是否状态修": {
+    "ID": "eq6"
+  },
+  "父级设备": {
+    "ID": "assetParent"
+  },
+  "复杂系数JF": {
+    "ID": "eq18"
+  },
+  "复杂系数DF": {
+    "ID": "eq17"
+  },
+  "制造厂家": {
+    "ID": "manufacturer"
+  },
+  "制造年月": {
+    "ID": "eq3"
+  },
+  "始用年月": {
+    "ID": "eq4"
+  },
+  "所属分公司": {
+    "ID": "belongsStationId"
+  },
+  "使用分公司": {
+    "ID": "useStationId"
+  },
+  "所处车间": {
+    "ID": "belongsDeptId"
+  },
+  "所处班组": {
+    "ID": "mangerStationId"
+  },
+  "安装部位": {
+    "ID": "eq8"
+  },
+  "安装日期": {
+    "ID": "installDate"
+  },
+  "所处具体位置": {
+    "ID": "location"
+  },
+  "操作工": {
+    "ID": "moveUserId",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+  },
+  "维修工": {
+    "ID": "incharge",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+
+  },
+  "备注": {
+    "ID": "memo"
+  },
+  "大修验收日期": {
+    "ID": "eq23"
+  },
+  "项修验收日期": {
+    "ID": "eq25"
+  },
+  "状态修验收日期": {
+    "ID": "eq26"
+  },
+  "改造验收日期": {
+    "ID": "eq27"
+  },
+  "小修验收日期": {
+    "ID": "eq24"
+  },
+  "运转时长": {
+    "ID": "eq52"
+  },
+  "RFID编码": {
+    "ID": "rfidCode"
+  }
+}

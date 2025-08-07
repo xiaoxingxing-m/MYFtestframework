@@ -1,0 +1,67 @@
+SELECT
+    st1.station_name AS apply_station_name,
+    st2.station_name AS belongs_station_name,
+    a.asset_id,
+    r.asset_name,
+    r.asset_model,
+    r.manufacturer,
+    TO_CHAR(r.use_date, 'YYYY-MM-DD') AS use_date,
+    r.last_procedure,
+    r.asset_location,
+    r.sum_price,
+    r.original_value,
+    r.original_precent,
+    r.market_value,
+    r.market_precent,
+    eq9_converted.new_str AS eq9,
+    r.memo,
+    DECODE(r.eq4, 
+           0, '否',
+           1, '是'
+    ) AS eq4_status
+FROM
+    aot_repair_asset r
+LEFT JOIN
+    ast_asset a
+ON
+    a.asset_uid = r.asset_num
+LEFT JOIN
+    mf_station st1
+ON
+    r.apply_company = st1.station_id
+LEFT JOIN
+    mf_station st2
+ON
+    r.belongs_company = st2.station_id
+LEFT JOIN (
+    SELECT 
+        repair_asset_id,
+        LISTAGG(
+            CASE TRIM(regexp_substr(eq9, '[^,]+', 1, level))
+                WHEN '01' THEN '1月'
+                WHEN '02' THEN '2月'
+                WHEN '03' THEN '3月'
+                WHEN '04' THEN '4月'
+                WHEN '05' THEN '5月'
+                WHEN '06' THEN '6月'
+                WHEN '07' THEN '7月'
+                WHEN '08' THEN '8月'
+                WHEN '09' THEN '9月'
+                WHEN '10' THEN '10月'
+                WHEN '11' THEN '11月'
+                WHEN '12' THEN '12月'
+                ELSE TRIM(regexp_substr(eq9, '[^,]+', 1, level))
+            END, ', ') WITHIN GROUP (ORDER BY level) AS new_str
+    FROM
+        aot_repair_asset
+    CONNECT BY 
+        level <= regexp_count(eq9, ',') + 1
+        AND prior repair_asset_id = repair_asset_id
+        AND prior dbms_random.value is not null
+    GROUP BY 
+        repair_asset_id, eq9
+) eq9_converted
+ON
+    eq9_converted.repair_asset_id = r.repair_asset_id
+WHERE
+    r.plan_id = 'FO3oW88PQwqaAMBU'

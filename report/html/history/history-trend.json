@@ -1,0 +1,10 @@
+[ {
+  "data" : {
+    "failed" : 7,
+    "broken" : 25,
+    "skipped" : 1,
+    "passed" : 59,
+    "unknown" : 0,
+    "total" : 92
+  }
+} ]

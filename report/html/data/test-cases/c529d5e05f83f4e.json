@@ -1,0 +1,107 @@
+{
+  "uid" : "c529d5e05f83f4e",
+  "name" : "test_change_pwd[Sbgl.2023-query_data7-\\u4e0e\\u65b0\\u5bc6\\u7801\\u8f93\\u5165\\u4e0d\\u4e00\\u81f4]",
+  "fullName" : "test_case.test_change_psd#test_change_pwd",
+  "historyId" : "9e409fc1cb696d412d994fd82a6e74a7",
+  "time" : {
+    "start" : 1750580005468,
+    "stop" : 1750580009247,
+    "duration" : 3779
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver",
+    "time" : {
+      "start" : 1750580002918,
+      "stop" : 1750580005467,
+      "duration" : 2549
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "fe71dfe56b734015",
+      "name" : "log",
+      "source" : "fe71dfe56b734015.txt",
+      "type" : "text/plain",
+      "size" : 3702
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "login_driver::0",
+    "time" : {
+      "start" : 1750580009255,
+      "stop" : 1750580011461,
+      "duration" : 2206
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_change_psd"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "26228-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_change_psd"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "expected_results",
+    "value" : "'与新密码输入不一致'"
+  }, {
+    "name" : "psd",
+    "value" : "'Sbgl.2023'"
+  }, {
+    "name" : "query_data",
+    "value" : "{'原密码': 'Sbgl.2024', '新密码': 'Sbgl.2025', '密码确认': 'Sbgl.2026'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "c529d5e05f83f4e.json",
+  "parameterValues" : [ "'与新密码输入不一致'", "'Sbgl.2023'", "{'原密码': 'Sbgl.2024', '新密码': 'Sbgl.2025', '密码确认': 'Sbgl.2026'}" ]
+}

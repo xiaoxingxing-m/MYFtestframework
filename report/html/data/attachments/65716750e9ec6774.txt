@@ -1,0 +1,163 @@
+INFO     root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+INFO     root:decorator.py:13 Function：find_user took 0.0030 seconds to execute
+INFO     root:log.py:57 当前登录用户为:liujinxiu
+INFO     root:main_fit.py:77 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:91 当前页面的menu_style为bt-left
+INFO     root:main_fit.py:73 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:87 当前页面的menu_style为bt-left
+INFO     root:Base_page_operation.py:91 已经切换回主iframe
+INFO     root:Base_page_operation.py:93 当前输入的模块名称为：设备基础管理
+INFO     root:main_fit.py:31 成功获取到 menu_element 元素
+INFO     root:main_fit.py:52 成功获取到 menu_element 元素
+INFO     root:main_fit.py:64 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:93 当前输入的模块名称为：封存设备报废
+INFO     root:main_fit.py:31 成功获取到 menu_element 元素
+INFO     root:main_fit.py:52 成功获取到 menu_element 元素
+INFO     root:main_fit.py:64 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:97 已经切换回主iframe
+INFO     root:main_fit.py:42 成功获取到 menu_element 元素
+INFO     root:tabstable.py:47 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:59 成功获取到iframe_element元素
+INFO     root:tabstable.py:60 list_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiastchangestatus.do?themeId=ptaiAssetSealed&retrieve=true&_t=115393&_winid=w3017
+INFO     root:tabstable.py:61 list_iframe_element属性：mini-iframe-10
+INFO     root:Base_page_operation.py:102 已经切换到('设备基础管理', '封存设备报废')pane_iframe
+INFO     root:decorator.py:13 Function：switch_to_module_iframe took 1.5077 seconds to execute
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 913px;
+INFO     root:listform.py:238 成功获取到panel_toolbar元素
+INFO     root:listform.py:239 panel_toolbar_element属性：mini-panel-toolbar
+INFO     root:listform.py:240 panel_toolbar_element属性：
+INFO     root:listform.py:251 成功获取到list_toolbar_element元素
+INFO     root:listform.py:252 list_toolbar_element属性：mini-toolbar
+INFO     root:listform.py:253 list_toolbar_element属性：list-toolbar
+INFO     root:listform.py:268 成功获取到toolbar_button_element元素
+INFO     root:listform.py:269 toolbar_button_element属性：toolbar-items
+INFO     root:listform.py:372 成功获取到 menu_element 元素
+INFO     root:listform.py:373 list_button_element属性：mini-button-text  mini-button-icon-text 
+INFO     root:listform.py:374 list_button_element属性：
+INFO     root:drag_window.py:59 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:88 成功获取到panel_body_element元素
+INFO     root:drag_window.py:137 成功获取到body_frame_element元素
+INFO     root:drag_window.py:138 message_box_element 属性 name: mini-iframe-12
+INFO     root:drag_window.py:139 message_box_element 属性 src: http://172.16.80.101:8090/ptai/ptaiastchangestatus.do?method=edit&themeId=ptaiAssetSealed&_winid=w917&_t=755307
+INFO     root:Base_field_operation_new.py:279 【报废类型】字段的属性格式为：combobox
+INFO     root:Base_field_operation_new.py:280 i = 报废类型
+INFO     root:Base_field_operation_new.py:281 j = 正常报废设备
+INFO     root:iframe.py:50 成功获取到mini_fit_element元素
+INFO     root:iframe.py:51 mini_fit_element属性：mini-fit
+INFO     root:iframe.py:151 edit_layout_element属性：mini-layout-2
+INFO     root:iframe.py:152 edit_layout_element属性：edit-layout
+INFO     root:editform.py:33 成功获取到edit_form元素
+INFO     root:editform.py:34 edit_form属性：align-right  readonly-underline required-left-star
+INFO     root:editform.py:35 edit_form属性：edit-form
+INFO     root:editform.py:57 成功获取到form_body元素
+INFO     root:editform.py:58 form_body属性：mini-fit mini-toolbar
+INFO     root:editform.py:59 form_body属性：form-body
+INFO     root:editform.py:73 成功获取到fields_wrapper元素
+INFO     root:editform.py:74 fields_wrapper属性：fields-wrapper
+INFO     root:editform.py:201 成功获取到choose_data_element元素
+INFO     root:editform.py:202 choose_data_element属性：mini-buttonedit-buttons
+INFO     root:iframe.py:107 成功获取到mini_popup_element元素
+INFO     root:iframe.py:108 mini_popup_element属性：mini-popup
+INFO     root:iframe.py:109 mini_popup_element属性：min-width: 170px; max-width: 280px; position: absolute; left: 119px; top: 107px; z-index: 1002; width: auto; height: auto;
+INFO     root:Base_field_operation_new.py:279 【报废原因】字段的属性格式为：combobox
+INFO     root:Base_field_operation_new.py:280 i = 报废原因
+INFO     root:Base_field_operation_new.py:281 j = 主要结构和部件损坏严重无法修复或修复费用超过设备原值百分之八十
+INFO     root:iframe.py:50 成功获取到mini_fit_element元素
+INFO     root:iframe.py:51 mini_fit_element属性：mini-fit
+INFO     root:iframe.py:151 edit_layout_element属性：mini-layout-2
+INFO     root:iframe.py:152 edit_layout_element属性：edit-layout
+INFO     root:editform.py:33 成功获取到edit_form元素
+INFO     root:editform.py:34 edit_form属性：align-right  readonly-underline required-left-star
+INFO     root:editform.py:35 edit_form属性：edit-form
+INFO     root:editform.py:57 成功获取到form_body元素
+INFO     root:editform.py:58 form_body属性：mini-fit mini-toolbar
+INFO     root:editform.py:59 form_body属性：form-body
+INFO     root:editform.py:73 成功获取到fields_wrapper元素
+INFO     root:editform.py:74 fields_wrapper属性：fields-wrapper
+INFO     root:editform.py:201 成功获取到choose_data_element元素
+INFO     root:editform.py:202 choose_data_element属性：mini-buttonedit-buttons
+INFO     root:iframe.py:107 成功获取到mini_popup_element元素
+INFO     root:iframe.py:108 mini_popup_element属性：mini-popup
+INFO     root:iframe.py:109 mini_popup_element属性：min-width: 780px; max-width: 280px; position: absolute; left: 119px; top: 136px; z-index: 1004; width: auto; height: 198px;
+INFO     root:iframe.py:39 成功获取到edit_toolbar_element元素
+INFO     root:iframe.py:40 edit_toolbar_element属性：mini-toolbar
+INFO     root:iframe.py:41 edit_toolbar_element属性：edit-toolbar
+INFO     root:iframe.py:191 成功获取到 menu_element 元素
+INFO     root:iframe.py:192 edit_button_element属性：mini-button-text  mini-button-icon-text 
+INFO     root:iframe.py:193 edit_button_element属性：
+INFO     root:decorator.py:13 Function：edit_button took 0.7241 seconds to execute
+INFO     root:iframe.py:50 成功获取到mini_fit_element元素
+INFO     root:iframe.py:51 mini_fit_element属性：mini-fit
+INFO     root:iframe.py:151 edit_layout_element属性：mini-layout-2
+INFO     root:iframe.py:152 edit_layout_element属性：edit-layout
+INFO     root:editform.py:33 成功获取到edit_form元素
+INFO     root:editform.py:34 edit_form属性：align-right  readonly-underline required-left-star
+INFO     root:editform.py:35 edit_form属性：edit-form
+INFO     root:editform.py:57 成功获取到form_body元素
+INFO     root:editform.py:58 form_body属性：mini-fit mini-toolbar
+INFO     root:editform.py:59 form_body属性：form-body
+INFO     root:editform.py:97 成功获取到form_body元素
+INFO     root:editform.py:98 bottom_tabs属性：bottom-tabs
+INFO     root:editform.py:99 bottom_tabs属性：mini-tabs clear-float mini-tabs-position-top
+INFO     root:tabstable.py:35 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:77 成功获取到 、tab_element元素
+INFO     root:tabstable.py:78 tab_element属性：mini-tab mini-tab-active
+INFO     root:Base_page_operation.py:190 成功进入设备列表页面
+INFO     root:tabstable.py:47 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:59 成功获取到iframe_element元素
+INFO     root:tabstable.py:60 list_iframe_element属性：http://172.16.80.101:8090/ptai/ptai/pub/module/syspubrecordasset/syspubrecordasset.do?retrieve=true&themeId=ptaiAssetScrap&recordId=jxqM6FeK2v0RkgO5&assoId=5XZKQzbM34jZAcXk&_t=979104&_winid=w3412
+INFO     root:tabstable.py:61 list_iframe_element属性：mini-iframe-90
+INFO     root:Base_page_operation.py:194 成功进入设备列表iframe
+INFO     root:decorator.py:13 Function：switch_to_tab2_iframe took 0.3825 seconds to execute
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 776px;
+INFO     root:listform.py:238 成功获取到panel_toolbar元素
+INFO     root:listform.py:239 panel_toolbar_element属性：mini-panel-toolbar
+INFO     root:listform.py:240 panel_toolbar_element属性：
+INFO     root:listform.py:251 成功获取到list_toolbar_element元素
+INFO     root:listform.py:252 list_toolbar_element属性：mini-toolbar
+INFO     root:listform.py:253 list_toolbar_element属性：list-toolbar
+INFO     root:listform.py:268 成功获取到toolbar_button_element元素
+INFO     root:listform.py:269 toolbar_button_element属性：toolbar-items
+INFO     root:listform.py:392 成功获取到 menu_element 元素
+INFO     root:listform.py:393 list_button_element属性：mini-button mini-button-info
+INFO     root:listform.py:394 list_button_element属性：btn-add
+INFO     root:drag_window.py:59 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:88 成功获取到panel_body_element元素
+INFO     root:drag_window.py:137 成功获取到body_frame_element元素
+INFO     root:drag_window.py:138 message_box_element 属性 name: mini-iframe-14
+INFO     root:drag_window.py:139 message_box_element 属性 src: http://172.16.80.101:8090/ptai/ptai/pub/module/syspubrecordasset/syspubrecordasset.do?method=edit&themeId=ptaiAssetScrap&recordId=jxqM6FeK2v0RkgO5&assoId=5XZKQzbM34jZAcXk&_winid=w5796&_t=583567
+INFO     root:iframe.py:50 成功获取到mini_fit_element元素
+INFO     root:iframe.py:51 mini_fit_element属性：mini-fit
+INFO     root:iframe.py:151 edit_layout_element属性：mini-layout-2
+INFO     root:iframe.py:152 edit_layout_element属性：edit-layout
+INFO     root:editform.py:33 成功获取到edit_form元素
+INFO     root:editform.py:34 edit_form属性：align-right  readonly-underline required-left-star
+INFO     root:editform.py:35 edit_form属性：edit-form
+INFO     root:editform.py:57 成功获取到form_body元素
+INFO     root:editform.py:58 form_body属性：mini-fit mini-toolbar
+INFO     root:editform.py:59 form_body属性：form-body
+INFO     root:editform.py:73 成功获取到fields_wrapper元素
+INFO     root:editform.py:74 fields_wrapper属性：fields-wrapper
+INFO     root:editform.py:121 成功获取到field_li_elements元素

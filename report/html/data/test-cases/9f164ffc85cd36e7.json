@@ -1,0 +1,125 @@
+{
+  "uid" : "9f164ffc85cd36e7",
+  "name" : "test_change_pwd[Sbgl.2023-query_data1-\\u5bc6\\u7801\\u5fc5\\u987b\\u5305\\u542b\\u6570\\u5b57\\u3001\\u5927\\u5c0f\\u5199\\u5b57\\u6bcd\\u548c\\u7279\\u6b8a\\u7b26\\u53f7\\uff0c\\u957f\\u5ea68~18]",
+  "fullName" : "test_case.test_change_psd#test_change_pwd",
+  "historyId" : "570d603f4f35fb27b0494be270980750",
+  "time" : {
+    "start" : 1750579929862,
+    "stop" : 1750579933231,
+    "duration" : 3369
+  },
+  "status" : "passed",
+  "flaky" : true,
+  "beforeStages" : [ {
+    "name" : "login_driver",
+    "time" : {
+      "start" : 1750579927282,
+      "stop" : 1750579929862,
+      "duration" : 2580
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "891267957eb41b34",
+      "name" : "log",
+      "source" : "891267957eb41b34.txt",
+      "type" : "text/plain",
+      "size" : 3702
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "login_driver::0",
+    "time" : {
+      "start" : 1750579933235,
+      "stop" : 1750579935387,
+      "duration" : 2152
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_change_psd"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "26228-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_change_psd"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "expected_results",
+    "value" : "'密码必须包含数字、大小写字母和特殊符号，长度8~18'"
+  }, {
+    "name" : "psd",
+    "value" : "'Sbgl.2023'"
+  }, {
+    "name" : "query_data",
+    "value" : "{'原密码': 'Sbgl.2023', '新密码': '!@#123456', '密码确认': '!@#123456'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "de038c6519318c7d",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
+      "time" : {
+        "start" : 1750579558694,
+        "stop" : 1750579589729,
+        "duration" : 31035
+      }
+    }, {
+      "uid" : "58b4386551ca4149",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
+      "time" : {
+        "start" : 1750579453194,
+        "stop" : 1750579484307,
+        "duration" : 31113
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "9f164ffc85cd36e7.json",
+  "parameterValues" : [ "'密码必须包含数字、大小写字母和特殊符号，长度8~18'", "'Sbgl.2023'", "{'原密码': 'Sbgl.2023', '新密码': '!@#123456', '密码确认': '!@#123456'}" ]
+}

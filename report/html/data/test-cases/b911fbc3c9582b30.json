@@ -1,0 +1,110 @@
+{
+  "uid" : "b911fbc3c9582b30",
+  "name" : "test_year_plan_list_data_permission[0403004-\\u64cd\\u4f5c\\u5de5-and a.move_user_id like '%00flfVNCrylS3rUF%']",
+  "fullName" : "test_case.test_astasset#test_year_plan_list_data_permission",
+  "historyId" : "2b998ea54fec68764588cf23e41c6941",
+  "time" : {
+    "start" : 1750581492422,
+    "stop" : 1750581499715,
+    "duration" : 7293
+  },
+  "description" : "\n    功能：不同角色登录显示不同的列表数据\n    ",
+  "descriptionHtml" : "<pre><code>功能：不同角色登录显示不同的列表数据\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_new",
+    "time" : {
+      "start" : 1750581488437,
+      "stop" : 1750581492420,
+      "duration" : 3983
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n    功能：不同角色登录显示不同的列表数据\n    ",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "814b32b1fbbd0ca3",
+      "name" : "log",
+      "source" : "814b32b1fbbd0ca3.txt",
+      "type" : "text/plain",
+      "size" : 4350
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_new::0",
+    "time" : {
+      "start" : 1750581499723,
+      "stop" : 1750581502189,
+      "duration" : 2466
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_astasset"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "9124-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_astasset"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "dept_id",
+    "value" : "'0403004'"
+  }, {
+    "name" : "expected_results_sql",
+    "value" : "'and a.move_user_id like '%00flfVNCrylS3rUF%''"
+  }, {
+    "name" : "role",
+    "value" : "'操作工'"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "b911fbc3c9582b30.json",
+  "parameterValues" : [ "'0403004'", "'and a.move_user_id like '%00flfVNCrylS3rUF%''", "'操作工'" ]
+}

@@ -1,0 +1,62 @@
+INFO     root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+INFO     root:decorator.py:13 Function：find_user took 0.0022 seconds to execute
+INFO     root:main_fit.py:120 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:134 当前页面的menu_style为bt-left
+INFO     root:Base_page_operation.py:193 已经切换回主iframe
+INFO     root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+INFO     root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 1005px; top: 0px;'}
+INFO     root:main_fit.py:69 成功获取到 menu_element 元素
+INFO     root:main_fit.py:92 成功获取到 menu_p_element 元素
+INFO     root:main_fit.py:93 menu_p_element 属性：{'class': 'menu-item has-children item-left'}
+INFO     root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+INFO     root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+INFO     root:main_fit.py:69 成功获取到 menu_element 元素
+INFO     root:main_fit.py:92 成功获取到 menu_p_element 元素
+INFO     root:main_fit.py:93 menu_p_element 属性：{'class': 'menu-item has-children'}
+INFO     root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+INFO     root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+INFO     root:main_fit.py:69 成功获取到 menu_element 元素
+INFO     root:main_fit.py:102 成功获取到 menu_c_element 元素
+INFO     root:main_fit.py:103 menu_c_element 属性：{'class': 'menu-item'}
+INFO     root:Base_page_operation.py:199 已经切换回主iframe
+INFO     root:main_fit.py:48 成功获取到 splitter_pane_element 元素
+INFO     root:main_fit.py:49 splitter_pane_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane2', 'id': '', 'style': 'width: 1665px; height: 953px; left: 255px; top: 0px;'}
+INFO     root:main_fit.py:58 成功获取到 main_tabs_element 元素
+INFO     root:main_fit.py:59 main_tabs_element 属性：{'class': 'mini-tabs mini-tabs-position-top', 'id': 'main-tabs', 'style': 'border-width: 0px; width: 100%; height: 100%; padding: 0px;'}
+INFO     root:tabstable.py:40 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:41 tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}
+INFO     root:tabstable.py:64 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:65 tabs_boys_element 属性：{'class': 'mini-tabs-bodys mini-tabs-body-top', 'style': 'padding: 0px; width: 1663px; height: 915px;'}
+INFO     root:tabstable.py:77 成功获取到iframe_element元素
+INFO     root:tabstable.py:78 tab_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=ptaiAstAll&_t=449301&_winid=w2065
+INFO     root:tabstable.py:79 tab_iframe_element 属性：{'frameborder': '0', 'name': 'mini-iframe-10', 'src': 'http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=ptaiAstAll&_t=449301&_winid=w2065', 'style': 'width:100%;height:100%;'}
+INFO     root:Base_page_operation.py:202 已经切换到('设备基础管理,设备台账,生产设备总台账',)pane_iframe
+INFO     root:iframe.py:190 成功获取到list_form_element元素
+INFO     root:iframe.py:191 list_form_element属性：list-form
+INFO     root:iframe.py:192 list_form_element属性：post
+INFO     root:listform.py:62 成功获取到 datagrid_element 元素
+INFO     root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+INFO     root:listform.py:72 成功获取到 grid_border_element 元素
+INFO     root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+INFO     root:listform.py:82 成功获取到grid_viewport元素
+INFO     root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+INFO     root:listform.py:129 成功获取到 menu_element 元素
+INFO     root:listform.py:130 list_layout_element 属性: {'class': 'mini-panel-body mini-grid-rows', 'style': 'height: 781px;'}
+INFO     root:listform.py:144 成功获取到mini_refresh_element元素
+INFO     root:listform.py:145 mini_refresh_element 属性: {'class': 'mini-grid-rows-view minirefresh-wrap minirefresh-theme-default', 'id': 'minirefresh', 'style': 'margin-left: 0px; width: 100%;'}
+INFO     root:listform.py:165 成功获取到rows_content_element元素
+INFO     root:listform.py:166 rows_content_element 属性: {'class': 'mini-grid-rows-content'}
+INFO     root:table.py:26 成功获取到 table_element 元素
+INFO     root:table.py:27 table_element 属性：{'border': '0', 'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-grid-table mini-grid-rowstable', 'style': 'width: 100%;'}
+INFO     root:drag_window.py:45 drag_window的xpath：((//div[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[@class='mini-panel mini-window mini-window-drag'])[last()]
+INFO     root:drag_window.py:46 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'win-viewasset', 'style': 'border-width: 0px; width: 1300px; height: 700px; z-index: 1001; position: absolute; left: 310px; top: 156px;', 'tabindex': '0'}
+INFO     root:drag_window.py:56 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:57 panel_viewport_element 属性: {'class': 'mini-panel-viewport', 'style': 'height: 662px;'}
+INFO     root:drag_window.py:101 成功获取到panel_body_element元素
+INFO     root:drag_window.py:102 panel_body_element 属性: {'class': 'mini-panel-body', 'style': 'padding: 0px; overflow: hidden; height: 662px;'}
+INFO     root:drag_window.py:110 成功获取到body_frame_element元素
+INFO     root:drag_window.py:111 body_frame_element 属性: {'frameborder': '0', 'name': 'mini-iframe-12', 'src': 'http://172.16.80.101:8090/ptai/ptaiasset.do?method=edit&themeId=ptaiAstLocomotive&assetUid=3B2CCC1C57084CD19F3D35D732E185C4&mfQueryOnly=true&_winid=w8788&_t=761451', 'style': 'width:100%;height:100%;'}
+INFO     root:iframe.py:38 成功获取到edit_toolbar_element元素
+INFO     root:iframe.py:39 edit_toolbar_element属性：mini-toolbar
+INFO     root:iframe.py:40 edit_toolbar_element属性：edit-toolbar
+INFO     root:decorator.py:13 Function：edit_button_text took 0.1392 seconds to execute

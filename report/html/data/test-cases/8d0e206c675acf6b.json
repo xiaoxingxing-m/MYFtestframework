@@ -1,0 +1,109 @@
+{
+  "uid" : "8d0e206c675acf6b",
+  "name" : "test_scrap_edit_workflow4",
+  "fullName" : "test_case.test_asset_sealed_scrap#test_scrap_edit_workflow4",
+  "historyId" : "aeb32cd9e46d0e2d5ace719c48e54479",
+  "time" : {
+    "start" : 1750583016558,
+    "stop" : 1750583036496,
+    "duration" : 19938
+  },
+  "description" : "\n    功能：结束工作流，并校验状态\n    ",
+  "descriptionHtml" : "<pre><code>功能：结束工作流，并校验状态\n</code></pre>\n",
+  "status" : "broken",
+  "statusMessage" : "AttributeError: 'NoneType' object has no attribute 'get_attribute'. Did you mean: '__getattribute__'?",
+  "statusTrace" : "login_driver_new = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"a759e0cafe745846154c8fd3273b8b67\")>\n\n    def test_scrap_edit_workflow4(login_driver_new):\n        \"\"\"\n        功能：结束工作流，并校验状态\n        \"\"\"\n        # find = Find(login_driver_new)\n        login = LoginPage(login_driver_new)\n        login.json_login(\"00101\", \"装备公司设备工程部\")\n        time.sleep(0.5)\n        page = AssetSealedScrap(login_driver_new)\n        page.change_page()\n        time.sleep(0.5)\n        list_field = page.main_field.list_field()\n        page.list_input(list_field, 申请人={'登录名':'liujinxiu'},审批状态='已提交')\n        page.list_form.list_button('查看')\n>       page.switch_to_edit_iframe()\n\ntest_case\\test_asset_sealed_scrap.py:542: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nPOM_NEW\\Base\\Base_page_operation.py:129: in switch_to_edit_iframe\n    edit_drag_win = self.edit_window\nPOM_NEW\\Base\\Base_page_operation.py:66: in edit_window\n    return self.factory().edit_dragwindow_object()\nFactory\\Factory.py:137: in edit_dragwindow_object\n    edit_dragwindow = DragWindow(self.webdriver,field_name='edit')\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <POM_NEW.Miracle_Page.drag_window.DragWindow object at 0x000002286AE0FAF0>\nnew_driver = <POM_NEW.Base.Base_find_element.Find object at 0x0000022875057CD0>\nfield_name = 'edit'\n\n    def __init__(self, new_driver, field_name=None):\n        self.new_driver = new_driver\n        if field_name and field_name != \"edit\":\n            # 弹框\n            # start_element = f'//div[@class=\"mini-panel mini-window mini-window-drag\" and @id=\"{field_name}popwin\"]'\n            # start_element1 = \"(//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])[last()]\"\n            start_element = f\"(//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])[last()]/preceding-sibling::div[@id='{field_name}popwin']\"\n            self.pop_box = self.new_driver.find_e(By.XPATH, start_element)\n            logging.info(f'drag_window的xpath：{start_element}')\n            logging.info(f'drag_window的id属性是:{self.pop_box.get_attribute(\"id\")}')\n            print(f\"【弹出框页面】的id属性为{self.pop_box.get_attribute('id')}\")\n        elif field_name == \"edit\":\n            # 新增编辑页\n            # start_element = f'(//div[@class=\"mini-modal\" and contains(@style, \"display: block\")])[last()]/preceding-sibling::div[contains(@class, \"mini-panel mini-window\") and starts-with(@id, \"edit-dialog\")]'\n            # start_element = '//div[@class=\"mini-modal\" and contains(@style, \"display: block\")][last()]/preceding-sibling::div[contains(@class, \"mini-panel mini-window\")]'\n            start_element = \"((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]\"\n            self.pop_box = self.new_driver.find_e(By.XPATH, start_element)\n>           print(f\"【新增页面】的id属性为{self.pop_box.get_attribute('id')}\")\nE           AttributeError: 'NoneType' object has no attribute 'get_attribute'. Did you mean: '__getattribute__'?\n\nPOM_NEW\\Miracle_Page\\drag_window.py:46: AttributeError",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_new",
+    "time" : {
+      "start" : 1750583012609,
+      "stop" : 1750583016556,
+      "duration" : 3947
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n    功能：结束工作流，并校验状态\n    ",
+    "status" : "broken",
+    "statusMessage" : "AttributeError: 'NoneType' object has no attribute 'get_attribute'. Did you mean: '__getattribute__'?",
+    "statusTrace" : "login_driver_new = <selenium.webdriver.chrome.webdriver.WebDriver (session=\"a759e0cafe745846154c8fd3273b8b67\")>\n\n    def test_scrap_edit_workflow4(login_driver_new):\n        \"\"\"\n        功能：结束工作流，并校验状态\n        \"\"\"\n        # find = Find(login_driver_new)\n        login = LoginPage(login_driver_new)\n        login.json_login(\"00101\", \"装备公司设备工程部\")\n        time.sleep(0.5)\n        page = AssetSealedScrap(login_driver_new)\n        page.change_page()\n        time.sleep(0.5)\n        list_field = page.main_field.list_field()\n        page.list_input(list_field, 申请人={'登录名':'liujinxiu'},审批状态='已提交')\n        page.list_form.list_button('查看')\n>       page.switch_to_edit_iframe()\n\ntest_case\\test_asset_sealed_scrap.py:542: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nPOM_NEW\\Base\\Base_page_operation.py:129: in switch_to_edit_iframe\n    edit_drag_win = self.edit_window\nPOM_NEW\\Base\\Base_page_operation.py:66: in edit_window\n    return self.factory().edit_dragwindow_object()\nFactory\\Factory.py:137: in edit_dragwindow_object\n    edit_dragwindow = DragWindow(self.webdriver,field_name='edit')\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <POM_NEW.Miracle_Page.drag_window.DragWindow object at 0x000002286AE0FAF0>\nnew_driver = <POM_NEW.Base.Base_find_element.Find object at 0x0000022875057CD0>\nfield_name = 'edit'\n\n    def __init__(self, new_driver, field_name=None):\n        self.new_driver = new_driver\n        if field_name and field_name != \"edit\":\n            # 弹框\n            # start_element = f'//div[@class=\"mini-panel mini-window mini-window-drag\" and @id=\"{field_name}popwin\"]'\n            # start_element1 = \"(//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])[last()]\"\n            start_element = f\"(//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])[last()]/preceding-sibling::div[@id='{field_name}popwin']\"\n            self.pop_box = self.new_driver.find_e(By.XPATH, start_element)\n            logging.info(f'drag_window的xpath：{start_element}')\n            logging.info(f'drag_window的id属性是:{self.pop_box.get_attribute(\"id\")}')\n            print(f\"【弹出框页面】的id属性为{self.pop_box.get_attribute('id')}\")\n        elif field_name == \"edit\":\n            # 新增编辑页\n            # start_element = f'(//div[@class=\"mini-modal\" and contains(@style, \"display: block\")])[last()]/preceding-sibling::div[contains(@class, \"mini-panel mini-window\") and starts-with(@id, \"edit-dialog\")]'\n            # start_element = '//div[@class=\"mini-modal\" and contains(@style, \"display: block\")][last()]/preceding-sibling::div[contains(@class, \"mini-panel mini-window\")]'\n            start_element = \"((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]\"\n            self.pop_box = self.new_driver.find_e(By.XPATH, start_element)\n>           print(f\"【新增页面】的id属性为{self.pop_box.get_attribute('id')}\")\nE           AttributeError: 'NoneType' object has no attribute 'get_attribute'. Did you mean: '__getattribute__'?\n\nPOM_NEW\\Miracle_Page\\drag_window.py:46: AttributeError",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "4f2ed2a09a0841b7",
+      "name" : "log",
+      "source" : "4f2ed2a09a0841b7.txt",
+      "type" : "text/plain",
+      "size" : 20907
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : true
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_new::0",
+    "time" : {
+      "start" : 1750583036697,
+      "stop" : 1750583039119,
+      "duration" : 2422
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_asset_sealed_scrap"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "2172-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_asset_sealed_scrap"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ {
+      "name" : "Test defects",
+      "matchedStatuses" : [ ],
+      "flaky" : false
+    } ],
+    "tags" : [ ]
+  },
+  "source" : "8d0e206c675acf6b.json",
+  "parameterValues" : [ ]
+}

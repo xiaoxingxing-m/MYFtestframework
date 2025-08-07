@@ -1,0 +1,315 @@
+INFO     root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+INFO     root:decorator.py:13 Function：find_user took 0.0015 seconds to execute
+INFO     root:log.py:57 当前登录用户为:liujinxiu
+INFO     root:main_fit.py:77 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:91 当前页面的menu_style为bt-left
+INFO     root:main_fit.py:73 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:87 当前页面的menu_style为bt-left
+INFO     root:Base_page_operation.py:91 已经切换回主iframe
+INFO     root:Base_page_operation.py:93 当前输入的模块名称为：设备基础管理
+INFO     root:main_fit.py:31 成功获取到 menu_element 元素
+INFO     root:main_fit.py:52 成功获取到 menu_element 元素
+INFO     root:main_fit.py:64 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:93 当前输入的模块名称为：封存设备报废
+INFO     root:main_fit.py:31 成功获取到 menu_element 元素
+INFO     root:main_fit.py:52 成功获取到 menu_element 元素
+INFO     root:main_fit.py:64 获取到menu_name_element元素
+INFO     root:Base_page_operation.py:97 已经切换回主iframe
+INFO     root:main_fit.py:42 成功获取到 menu_element 元素
+INFO     root:tabstable.py:47 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:59 成功获取到iframe_element元素
+INFO     root:tabstable.py:60 list_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiastchangestatus.do?themeId=ptaiAssetSealed&retrieve=true&_t=974604&_winid=w5983
+INFO     root:tabstable.py:61 list_iframe_element属性：mini-iframe-10
+INFO     root:Base_page_operation.py:102 已经切换到('设备基础管理', '封存设备报废')pane_iframe
+INFO     root:decorator.py:13 Function：switch_to_module_iframe took 1.3390 seconds to execute
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:217 slider的xpath内容为:.//div[@class="mini-grid-rows-content"]//table//tr//td[8]
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 913px;
+INFO     root:listform.py:222 成功获取到slider_element元素
+INFO     root:listform.py:223 slider_element属性：8
+INFO     root:Base_field_operation_new.py:259 输入的字段为：审批状态,属性为:待提交
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 913px;
+INFO     root:listform.py:100 成功获取到filter_row元素
+INFO     root:listform.py:492 成功获取到choose_data_element元素
+INFO     root:listform.py:493 choose_data_element属性：mini-buttonedit-buttons
+INFO     root:iframe.py:107 成功获取到mini_popup_element元素
+INFO     root:iframe.py:108 mini_popup_element属性：mini-popup
+INFO     root:iframe.py:109 mini_popup_element属性：min-width: 174px; max-width: 280px; position: absolute; left: 909px; top: 98px; z-index: 1001; width: auto; height: 198px;
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:217 slider的xpath内容为:.//div[@class="mini-grid-rows-content"]//table//tr//td[6]
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 913px;
+INFO     root:listform.py:222 成功获取到slider_element元素
+INFO     root:listform.py:223 slider_element属性：6
+INFO     root:Base_field_operation_new.py:259 输入的字段为：申请时间,属性为:2025-06-12
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:462 列表页字段的xpath为.//span[@id="createDate"]//input
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 913px;
+INFO     root:listform.py:100 成功获取到filter_row元素
+INFO     root:listform.py:464 textbox_element：createDate是否可见：True
+INFO     root:listform.py:465 textbox_element：createDate是否可用：True
+INFO     root:listform.py:469 成功获取到 menu_element 元素
+INFO     root:listform.py:470 textbox_element属性：mini-buttonedit-input
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 913px;
+INFO     root:listform.py:238 成功获取到panel_toolbar元素
+INFO     root:listform.py:239 panel_toolbar_element属性：mini-panel-toolbar
+INFO     root:listform.py:240 panel_toolbar_element属性：
+INFO     root:listform.py:251 成功获取到list_toolbar_element元素
+INFO     root:listform.py:252 list_toolbar_element属性：mini-toolbar
+INFO     root:listform.py:253 list_toolbar_element属性：list-toolbar
+INFO     root:listform.py:268 成功获取到toolbar_button_element元素
+INFO     root:listform.py:269 toolbar_button_element属性：toolbar-items
+INFO     root:listform.py:372 成功获取到 menu_element 元素
+INFO     root:listform.py:373 list_button_element属性：mini-button-text  mini-button-icon-text 
+INFO     root:listform.py:374 list_button_element属性：
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 913px;
+INFO     root:listform.py:238 成功获取到panel_toolbar元素
+INFO     root:listform.py:239 panel_toolbar_element属性：mini-panel-toolbar
+INFO     root:listform.py:240 panel_toolbar_element属性：
+INFO     root:listform.py:251 成功获取到list_toolbar_element元素
+INFO     root:listform.py:252 list_toolbar_element属性：mini-toolbar
+INFO     root:listform.py:253 list_toolbar_element属性：list-toolbar
+INFO     root:listform.py:268 成功获取到toolbar_button_element元素
+INFO     root:listform.py:269 toolbar_button_element属性：toolbar-items
+INFO     root:listform.py:372 成功获取到 menu_element 元素
+INFO     root:listform.py:373 list_button_element属性：mini-button-text  mini-button-icon-text 
+INFO     root:listform.py:374 list_button_element属性：
+INFO     root:drag_window.py:59 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:88 成功获取到panel_body_element元素
+INFO     root:drag_window.py:137 成功获取到body_frame_element元素
+INFO     root:drag_window.py:138 message_box_element 属性 name: mini-iframe-12
+INFO     root:drag_window.py:139 message_box_element 属性 src: http://172.16.80.101:8090/ptai/ptaiastchangestatus.do?method=edit&themeId=ptaiAssetSealed&pubStatusId=vKoanT4Wk1PIkZbm&_winid=w3450&_t=997428
+INFO     root:iframe.py:50 成功获取到mini_fit_element元素
+INFO     root:iframe.py:51 mini_fit_element属性：mini-fit
+INFO     root:iframe.py:151 edit_layout_element属性：mini-layout-2
+INFO     root:iframe.py:152 edit_layout_element属性：edit-layout
+INFO     root:editform.py:33 成功获取到edit_form元素
+INFO     root:editform.py:34 edit_form属性：align-right  readonly-underline required-left-star
+INFO     root:editform.py:35 edit_form属性：edit-form
+INFO     root:editform.py:57 成功获取到form_body元素
+INFO     root:editform.py:58 form_body属性：mini-fit mini-toolbar
+INFO     root:editform.py:59 form_body属性：form-body
+INFO     root:editform.py:97 成功获取到form_body元素
+INFO     root:editform.py:98 bottom_tabs属性：bottom-tabs
+INFO     root:editform.py:99 bottom_tabs属性：mini-tabs clear-float mini-tabs-position-top
+INFO     root:tabstable.py:35 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:77 成功获取到 、tab_element元素
+INFO     root:tabstable.py:78 tab_element属性：mini-tab mini-tab-active
+INFO     root:Base_page_operation.py:190 成功进入设备列表页面
+INFO     root:tabstable.py:47 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:59 成功获取到iframe_element元素
+INFO     root:tabstable.py:60 list_iframe_element属性：http://172.16.80.101:8090/ptai/ptai/pub/module/syspubrecordasset/syspubrecordasset.do?retrieve=true&themeId=ptaiAssetScrap&recordId=vKoanT4Wk1PIkZbm&assoId=5XZKQzbM34jZAcXk&_t=71802&_winid=w2763
+INFO     root:tabstable.py:61 list_iframe_element属性：mini-iframe-86
+INFO     root:Base_page_operation.py:194 成功进入设备列表iframe
+INFO     root:decorator.py:13 Function：switch_to_tab2_iframe took 1.1247 seconds to execute
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 776px;
+INFO     root:listform.py:238 成功获取到panel_toolbar元素
+INFO     root:listform.py:239 panel_toolbar_element属性：mini-panel-toolbar
+INFO     root:listform.py:240 panel_toolbar_element属性：
+INFO     root:listform.py:251 成功获取到list_toolbar_element元素
+INFO     root:listform.py:252 list_toolbar_element属性：mini-toolbar
+INFO     root:listform.py:253 list_toolbar_element属性：list-toolbar
+INFO     root:listform.py:268 成功获取到toolbar_button_element元素
+INFO     root:listform.py:269 toolbar_button_element属性：toolbar-items
+INFO     root:listform.py:392 成功获取到 menu_element 元素
+INFO     root:listform.py:393 list_button_element属性：mini-button mini-button-info
+INFO     root:listform.py:394 list_button_element属性：btn-add
+INFO     root:drag_window.py:59 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:88 成功获取到panel_body_element元素
+INFO     root:drag_window.py:137 成功获取到body_frame_element元素
+INFO     root:drag_window.py:138 message_box_element 属性 name: mini-iframe-14
+INFO     root:drag_window.py:139 message_box_element 属性 src: http://172.16.80.101:8090/ptai/ptai/pub/module/syspubrecordasset/syspubrecordasset.do?method=edit&themeId=ptaiAssetScrap&recordId=vKoanT4Wk1PIkZbm&assoId=5XZKQzbM34jZAcXk&_winid=w7137&_t=925652
+INFO     root:decorator.py:13 Function：switch_to_drag_iframe took 1.0237 seconds to execute
+INFO     root:iframe.py:50 成功获取到mini_fit_element元素
+INFO     root:iframe.py:51 mini_fit_element属性：mini-fit
+INFO     root:iframe.py:151 edit_layout_element属性：mini-layout-2
+INFO     root:iframe.py:152 edit_layout_element属性：edit-layout
+INFO     root:editform.py:33 成功获取到edit_form元素
+INFO     root:editform.py:34 edit_form属性：align-right  readonly-underline required-left-star
+INFO     root:editform.py:35 edit_form属性：edit-form
+INFO     root:editform.py:57 成功获取到form_body元素
+INFO     root:editform.py:58 form_body属性：mini-fit mini-toolbar
+INFO     root:editform.py:59 form_body属性：form-body
+INFO     root:editform.py:73 成功获取到fields_wrapper元素
+INFO     root:editform.py:74 fields_wrapper属性：fields-wrapper
+INFO     root:editform.py:165 成功获取到 menu_element 元素
+INFO     root:editform.py:166 list_button_element属性：mini-buttonedit-button mini-buttonedit-trigger
+INFO     root:Base_page_operation.py:140 已经切换回主iframe
+INFO     root:Base_page_operation.py:141 当前输入的pop_name为：assetUid
+INFO     root:drag_window.py:37 drag_window的xpath：(//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])[last()]/preceding-sibling::div[@id='assetUidpopwin']
+INFO     root:drag_window.py:38 drag_window的id属性是:assetUidpopwin
+INFO     root:drag_window.py:59 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:88 成功获取到panel_body_element元素
+INFO     root:drag_window.py:137 成功获取到body_frame_element元素
+INFO     root:drag_window.py:138 message_box_element 属性 name: mini-iframe-20
+INFO     root:drag_window.py:139 message_box_element 属性 src: http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=ptaiAssetPopUp&mfQueryOnly=true&unsealStatus=2&selfAndSubBelongsStationId=000J4&recordId=vKoanT4Wk1PIkZbm&_winid=w9048&_t=344731
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 729px;
+INFO     root:listform.py:238 成功获取到panel_toolbar元素
+INFO     root:listform.py:239 panel_toolbar_element属性：mini-panel-toolbar
+INFO     root:listform.py:240 panel_toolbar_element属性：
+INFO     root:listform.py:251 成功获取到list_toolbar_element元素
+INFO     root:listform.py:252 list_toolbar_element属性：mini-toolbar
+INFO     root:listform.py:253 list_toolbar_element属性：list-toolbar
+INFO     root:listform.py:312 成功获取到 menu_element 元素
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 729px;
+INFO     root:listform.py:238 成功获取到panel_toolbar元素
+INFO     root:listform.py:239 panel_toolbar_element属性：mini-panel-toolbar
+INFO     root:listform.py:240 panel_toolbar_element属性：
+INFO     root:listform.py:251 成功获取到list_toolbar_element元素
+INFO     root:listform.py:252 list_toolbar_element属性：mini-toolbar
+INFO     root:listform.py:253 list_toolbar_element属性：list-toolbar
+INFO     root:listform.py:312 成功获取到 menu_element 元素
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 729px;
+INFO     root:listform.py:238 成功获取到panel_toolbar元素
+INFO     root:listform.py:239 panel_toolbar_element属性：mini-panel-toolbar
+INFO     root:listform.py:240 panel_toolbar_element属性：
+INFO     root:listform.py:251 成功获取到list_toolbar_element元素
+INFO     root:listform.py:252 list_toolbar_element属性：mini-toolbar
+INFO     root:listform.py:253 list_toolbar_element属性：list-toolbar
+INFO     root:listform.py:290 成功获取到 menu_element 元素
+INFO     root:listform.py:514 成功获取到button_element元素
+INFO     root:listform.py:515 button_element属性：mini-buttonedit-button mini-buttonedit-trigger
+INFO     root:iframe.py:107 成功获取到mini_popup_element元素
+INFO     root:iframe.py:108 mini_popup_element属性：mini-popup
+INFO     root:iframe.py:109 mini_popup_element属性：min-width: 50px; max-width: 100px; position: absolute; left: 1384px; top: 32px; z-index: 1001; width: auto; height: auto;
+INFO     root:listform.py:524 成功获取到button_element元素
+INFO     root:listform.py:525 button_element属性：
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 729px;
+INFO     root:listform.py:114 成功获取到 menu_element 元素
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 729px;
+INFO     root:listform.py:114 成功获取到 menu_element 元素
+INFO     root:decorator.py:13 Function：load_data took 3.6247 seconds to execute
+INFO     root:iframe.py:118 成功获取到list_form_element元素
+INFO     root:iframe.py:119 list_form_element属性：list-form
+INFO     root:iframe.py:120 list_form_element属性：post
+INFO     root:listform.py:54 成功获取到datagrid_element元素
+INFO     root:listform.py:55 datagrid_element属性：mini-panel mini-grid mini-datagrid
+INFO     root:listform.py:56 datagrid_element属性：datagrid
+INFO     root:listform.py:57 datagrid_element属性：border: 0px; width: 100%; display: block; height: 100%; padding: 0px;
+INFO     root:listform.py:66 成功获取到grid_border元素
+INFO     root:listform.py:67 grid_border_element：class属性：mini-panel-border mini-grid-border
+INFO     root:listform.py:76 成功获取到grid_viewport元素
+INFO     root:listform.py:77 grid_viewport_element属性：mini-panel-viewport mini-grid-viewport
+INFO     root:listform.py:78 grid_viewport_element属性：height: 729px;
+INFO     root:listform.py:114 成功获取到 menu_element 元素
+INFO     root:listform.py:554 当前页面的class= minirefresh-scroll minirefresh-hardware-speedup
+INFO     root:decorator.py:13 Function：get_list_data took 0.9586 seconds to execute

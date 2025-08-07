@@ -1,0 +1,17 @@
+[
+  [
+    "00101",
+    "装备公司设备工程部",
+    "SELECT plan_name FROM aot_year_plan WHERE EXTRACT(YEAR FROM plan_year) = 2025 and plan_status <> '草稿'"
+  ],
+  [
+    "060S",
+    "维修分公司设备管理员",
+    "SELECT plan_name FROM aot_year_plan WHERE EXTRACT(YEAR FROM plan_year) = 2025"
+  ],
+  [
+    "040S",
+    "分公司设备管理员",
+    "SELECT plan_name FROM aot_year_plan WHERE EXTRACT(YEAR FROM plan_year) = 2025  and apply_company ='000J4'"
+  ]
+]

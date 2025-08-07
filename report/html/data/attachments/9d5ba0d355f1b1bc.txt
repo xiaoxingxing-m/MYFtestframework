@@ -1,0 +1,49 @@
+INFO     root:decorator.py:13 Function：find_user took 0.0040 seconds to execute
+INFO     root:log.py:57 当前登录用户为:白应德
+INFO     root:main_fit.py:77 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:91 当前页面的menu_style为bt-left
+INFO     root:drag_window.py:62 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:91 成功获取到panel_body_element元素
+INFO     root:drag_window.py:140 成功获取到body_frame_element元素
+INFO     root:drag_window.py:141 message_box_element 属性 name: mini-iframe-11
+INFO     root:drag_window.py:142 message_box_element 属性 src: http://172.16.80.101:8090/ptai/mf/user/password.do?_winid=w9877&_t=890921
+INFO     root:decorator.py:13 Function：switch_to_drag_iframe took 0.3567 seconds to execute
+INFO     root:ChangePasswordPage.py:36 已经切换到修改口令弹出框
+INFO     root:ChangePasswordPage.py:38 编辑页数据为：{'原密码': ['oldPwd', 'textbox'], '新密码': ['newPwd', 'textbox'], '密码确认': ['newRePwd', 'textbox']}
+INFO     root:iframe.py:131 成功获取到table_editform_element元素
+INFO     root:iframe.py:132 table_editform_element属性 id：edit-form
+INFO     root:iframe.py:133 table_editform_element属性 style：width: 100%; height: 80%;
+INFO     root:table.py:29 成功获取到table_tbody_element元素
+INFO     root:table.py:54 成功获取到table_button_element元素
+INFO     root:table.py:55 table_button_element属性 class：mini-textbox-input
+INFO     root:table.py:56 table_button_element属性 id：oldPwd$text
+INFO     root:table.py:57 table_button_element属性 id：oldPwd
+INFO     root:iframe.py:131 成功获取到table_editform_element元素
+INFO     root:iframe.py:132 table_editform_element属性 id：edit-form
+INFO     root:iframe.py:133 table_editform_element属性 style：width: 100%; height: 80%;
+INFO     root:table.py:29 成功获取到table_tbody_element元素
+INFO     root:table.py:54 成功获取到table_button_element元素
+INFO     root:table.py:55 table_button_element属性 class：mini-textbox-input
+INFO     root:table.py:56 table_button_element属性 id：newPwd$text
+INFO     root:table.py:57 table_button_element属性 id：newPwd
+INFO     root:iframe.py:131 成功获取到table_editform_element元素
+INFO     root:iframe.py:132 table_editform_element属性 id：edit-form
+INFO     root:iframe.py:133 table_editform_element属性 style：width: 100%; height: 80%;
+INFO     root:table.py:29 成功获取到table_tbody_element元素
+INFO     root:table.py:54 成功获取到table_button_element元素
+INFO     root:table.py:55 table_button_element属性 class：mini-textbox-input
+INFO     root:table.py:56 table_button_element属性 id：newRePwd$text
+INFO     root:table.py:57 table_button_element属性 id：newRePwd
+INFO     root:iframe.py:131 成功获取到table_editform_element元素
+INFO     root:iframe.py:132 table_editform_element属性 id：edit-form
+INFO     root:iframe.py:133 table_editform_element属性 style：width: 100%; height: 80%;
+INFO     root:table.py:29 成功获取到table_tbody_element元素
+INFO     root:table.py:67 成功获取到edit_form元素
+INFO     root:table.py:68 edit_form属性：mini-button mini-button-success
+INFO     root:table.py:69 edit_form属性：update-pwd
+INFO     root:mini_tips.py:26 成功获取到mini-tips_element元素
+INFO     root:mini_tips.py:27 mini-tips_element属性：mini-tips mini-tips-danger
+INFO     root:mini_tips.py:28 返回switch_to.default_content
+INFO     root:mini_tips.py:29 开始页面解析
+INFO     root:mini_tips.py:31 完成页面解析
+INFO     root:decorator.py:13 Function：get_reminder_msg took 0.0294 seconds to execute

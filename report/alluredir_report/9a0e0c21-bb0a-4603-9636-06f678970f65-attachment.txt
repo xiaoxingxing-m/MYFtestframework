@@ -1,0 +1,89 @@
+INFO     root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.asset_id like '%1955%'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.description like '%电控%'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.eq1 like '%TWL%'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.asset_type = 'B'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.major_type = '货车检修设备'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.eq6 = '0'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.group_name = '台'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.eq18 = '2'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.eq17 = '5'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.eq2 like '%13000000%'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.eq19 = 2
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.eq22 =18.75
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.status ='在用'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.manufacturer like '%有限公司%'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.eq3 = '2013-03-01'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.eq4 = '2013-09-01'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.belongs_station_id ='000J4'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.use_station_id ='000J4'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.location like '%转向架%'
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.move_user_id in (select u.user_id from mf_user u where u.user_name = '冯权')
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') and a.incharge in (select u.user_id from mf_user u where u.user_name = '李阳')
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT COUNT(*) AS total_count
+FROM ast_asset a
+WHERE a.eq44 = 0
+  AND (a.belongs_station_id = '000J4' OR a.use_station_id = '000J4' OR a.eq11 = '000J4') AND EXISTS (SELECT 1 FROM ast_rfid r WHERE r.asset_uid = a.asset_uid  AND r.eq9 = 1  AND r.rfid_code LIKE '%00 00 17 43%')

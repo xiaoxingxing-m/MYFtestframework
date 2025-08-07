@@ -1,0 +1,26 @@
+{
+  "仓库名称": {
+    "ID": "storeName"
+  },
+  "仓库类型": {
+    "ID": "storeType"
+  },
+  "管理单位": {
+    "ID": "managementStationId",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\单位弹出框.json"
+  },
+  "库管员": {
+    "ID": "storeManagerName",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+  },
+  "电话号码": {
+    "ID": "userTel"
+  },
+  "仓库位置": {
+    "ID": "storeDeress"
+  },
+  "是否有效": {
+    "ID": "isEnable"
+  }
+}
+

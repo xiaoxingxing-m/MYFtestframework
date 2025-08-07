@@ -1,0 +1,10 @@
+[32mINFO    [0m root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+[32mINFO    [0m root:decorator.py:13 Function：find_user took 0.0020 seconds to execute
+[32mINFO    [0m root:main_fit.py:120 当前 mf.menuStyle 的值: bt-left
+[32mINFO    [0m root:main_fit.py:134 当前页面的menu_style为bt-left
+[32mINFO    [0m root:Base_page_operation.py:193 已经切换回主iframe
+[32mINFO    [0m root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+[32mINFO    [0m root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 241px; height: 953px; top: 0px;'}
+[32mINFO    [0m root:main_fit.py:69 成功获取到 menu_element 元素
+[1m[31mERROR   [0m root:Base_find_element.py:41 🚀🚀❌❌超时，无法定位到 .//span[@class='menu-text' and text()='设备日常管理']/parent::a/parent::li[contains(@class,'has-children')] 元素
+[33mWARNING [0m root:main_fit.py:90 未能找到元素: .//span[@class='menu-text' and text()='设备日常管理']/parent::a/parent::li[contains(@class,'has-children')]

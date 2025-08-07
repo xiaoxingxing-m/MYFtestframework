@@ -1,0 +1,101 @@
+{
+  "uid" : "c3b0d2697f4aa4c5",
+  "name" : "test_scrap_edit_workflow2",
+  "fullName" : "test_case.test_asset_sealed_scrap#test_scrap_edit_workflow2",
+  "historyId" : "85c3c78a1c9ede6e81ccace9c5870290",
+  "time" : {
+    "start" : 1750582966380,
+    "stop" : 1750582981136,
+    "duration" : 14756
+  },
+  "description" : "\n    功能：提交别人的工作流\n    ",
+  "descriptionHtml" : "<pre><code>功能：提交别人的工作流\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_new",
+    "time" : {
+      "start" : 1750582963721,
+      "stop" : 1750582966379,
+      "duration" : 2658
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n    功能：提交别人的工作流\n    ",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "71fed340a41d85fc",
+      "name" : "log",
+      "source" : "71fed340a41d85fc.txt",
+      "type" : "text/plain",
+      "size" : 24569
+    } ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_new::0",
+    "time" : {
+      "start" : 1750582981137,
+      "stop" : 1750582983491,
+      "duration" : 2354
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_asset_sealed_scrap"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "2172-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_asset_sealed_scrap"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "c3b0d2697f4aa4c5.json",
+  "parameterValues" : [ ]
+}

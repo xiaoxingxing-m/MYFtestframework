@@ -1,0 +1,25 @@
+{
+  "工单编号": {
+    "ID": "dormerNum"
+  },
+  "维修类型": {
+    "ID": "worktype"
+  },
+  "维修工": {
+    "ID": "outsourcingStaff",
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+  },
+  "维修厂家": {
+    "ID": "leadDeptId"
+  },
+  "初验日期": {
+    "ID": "delayin"
+  },
+  "终验日期": {
+    "ID": "delayTime"
+  },
+  "eq29": {
+    "ID": "验收日期"
+  }
+}
+

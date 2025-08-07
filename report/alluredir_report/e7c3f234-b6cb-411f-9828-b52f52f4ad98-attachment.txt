@@ -1,0 +1,17 @@
+INFO     root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+INFO     root:decorator.py:13 Function：find_user took 0.0021 seconds to execute
+INFO     root:main_fit.py:120 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:134 当前页面的menu_style为bt-left
+INFO     root:main_fit.py:120 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:134 当前页面的menu_style为bt-left
+INFO     root:Base_page_operation.py:193 已经切换回主iframe
+INFO     root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+INFO     root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+INFO     root:main_fit.py:69 成功获取到 menu_element 元素
+INFO     root:main_fit.py:92 成功获取到 menu_p_element 元素
+INFO     root:main_fit.py:93 menu_p_element 属性：{'class': 'menu-item has-children item-left'}
+INFO     root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+INFO     root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+INFO     root:main_fit.py:69 成功获取到 menu_element 元素
+ERROR    root:Base_find_element.py:41 🚀🚀❌❌超时，无法定位到 .//span[@class='menu-text' and text()=' 封存设备报废']/parent::a/parent::li[not(contains(@class,'has-children'))] 元素
+WARNING  root:main_fit.py:100 未能找到元素: .//span[@class='menu-text' and text()=' 封存设备报废']/parent::a/parent::li[not(contains(@class,'has-children'))]

@@ -1,0 +1,223 @@
+INFO     root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+INFO     root:decorator.py:13 Function：find_user took 0.0030 seconds to execute
+INFO     root:main_fit.py:120 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:134 当前页面的menu_style为bt-left
+INFO     root:Base_page_operation.py:193 已经切换回主iframe
+INFO     root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+INFO     root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+INFO     root:main_fit.py:69 成功获取到 menu_element 元素
+INFO     root:main_fit.py:92 成功获取到 menu_p_element 元素
+INFO     root:main_fit.py:93 menu_p_element 属性：{'class': 'menu-item has-children item-left'}
+INFO     root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+INFO     root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+INFO     root:main_fit.py:69 成功获取到 menu_element 元素
+INFO     root:main_fit.py:92 成功获取到 menu_p_element 元素
+INFO     root:main_fit.py:93 menu_p_element 属性：{'class': 'menu-item has-children'}
+INFO     root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+INFO     root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+INFO     root:main_fit.py:69 成功获取到 menu_element 元素
+INFO     root:main_fit.py:102 成功获取到 menu_c_element 元素
+INFO     root:main_fit.py:103 menu_c_element 属性：{'class': 'menu-item'}
+INFO     root:Base_page_operation.py:199 已经切换回主iframe
+INFO     root:main_fit.py:48 成功获取到 splitter_pane_element 元素
+INFO     root:main_fit.py:49 splitter_pane_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane2', 'id': '', 'style': 'width: 1665px; height: 953px; left: 255px; top: 0px;'}
+INFO     root:main_fit.py:58 成功获取到 main_tabs_element 元素
+INFO     root:main_fit.py:59 main_tabs_element 属性：{'class': 'mini-tabs mini-tabs-position-top', 'id': 'main-tabs', 'style': 'border-width: 0px; width: 100%; height: 100%; padding: 0px;'}
+INFO     root:tabstable.py:40 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:41 tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}
+INFO     root:tabstable.py:64 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:65 tabs_boys_element 属性：{'class': 'mini-tabs-bodys mini-tabs-body-top', 'style': 'padding: 0px; width: 1663px; height: 915px;'}
+INFO     root:tabstable.py:77 成功获取到iframe_element元素
+INFO     root:tabstable.py:78 tab_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=ptaiAstAll&_t=555721&_winid=w8767
+INFO     root:tabstable.py:79 tab_iframe_element 属性：{'frameborder': '0', 'name': 'mini-iframe-10', 'src': 'http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=ptaiAstAll&_t=555721&_winid=w8767', 'style': 'width:100%;height:100%;'}
+INFO     root:Base_page_operation.py:202 已经切换到('设备基础管理,设备台账,生产设备总台账',)pane_iframe
+INFO     root:listform.py:62 成功获取到 datagrid_element 元素
+INFO     root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+INFO     root:listform.py:72 成功获取到 grid_border_element 元素
+INFO     root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+INFO     root:listform.py:82 成功获取到grid_viewport元素
+INFO     root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+INFO     root:listform.py:104 成功获取到filter_row元素
+INFO     root:listform.py:105 list_layout_element 属性: {'class': 'mini-grid-filterRow', 'style': 'display: block;'}
+INFO     root:listform.py:114 成功获取到 filter_row_view_element 元素
+INFO     root:listform.py:115 filter_row_view_element 属性: {'class': 'mini-grid-filterRow-view', 'style': 'margin-left: 0px; width: 100%;'}
+INFO     root:table.py:26 成功获取到 table_element 元素
+INFO     root:table.py:27 table_element 属性：{'border': '0', 'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-grid-table', 'style': 'width: 2570px;'}
+INFO     root:table.py:37 成功获取到 tbody_element 元素
+INFO     root:table.py:38 tbody_element 属性：{}
+INFO     root:table.py:292 slider的xpath内容为:.//tr[1]//td[4]
+INFO     root:listform.py:62 成功获取到 datagrid_element 元素
+INFO     root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+INFO     root:listform.py:72 成功获取到 grid_border_element 元素
+INFO     root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+INFO     root:listform.py:82 成功获取到grid_viewport元素
+INFO     root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+INFO     root:listform.py:129 成功获取到 menu_element 元素
+INFO     root:listform.py:130 list_layout_element 属性: {'class': 'mini-panel-body mini-grid-rows', 'style': 'height: 781px;'}
+INFO     root:listform.py:144 成功获取到mini_refresh_element元素
+INFO     root:listform.py:145 mini_refresh_element 属性: {'class': 'mini-grid-rows-view minirefresh-wrap minirefresh-theme-default', 'id': 'minirefresh', 'style': 'margin-left: 0px; width: 100%;'}
+INFO     root:listform.py:165 成功获取到rows_content_element元素
+INFO     root:listform.py:166 rows_content_element 属性: {'class': 'mini-grid-rows-content'}
+INFO     root:table.py:299 成功获取到slider_element元素
+INFO     root:table.py:300 slider_element属性：4
+INFO     root:listform.py:62 成功获取到 datagrid_element 元素
+INFO     root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+INFO     root:listform.py:72 成功获取到 grid_border_element 元素
+INFO     root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+INFO     root:listform.py:82 成功获取到grid_viewport元素
+INFO     root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+INFO     root:listform.py:104 成功获取到filter_row元素
+INFO     root:listform.py:105 list_layout_element 属性: {'class': 'mini-grid-filterRow', 'style': 'display: block;'}
+INFO     root:listform.py:114 成功获取到 filter_row_view_element 元素
+INFO     root:listform.py:115 filter_row_view_element 属性: {'class': 'mini-grid-filterRow-view', 'style': 'margin-left: 0px; width: 100%;'}
+INFO     root:table.py:26 成功获取到 table_element 元素
+INFO     root:table.py:27 table_element 属性：{'border': '0', 'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-grid-table', 'style': 'width: 2570px;'}
+INFO     root:table.py:37 成功获取到 tbody_element 元素
+INFO     root:table.py:38 tbody_element 属性：{}
+INFO     root:table.py:264 成功获取到 input_box_properties_element 元素
+INFO     root:table.py:265 input_box_properties_element 属性: {'class': 'mini-textbox', 'id': 'assetId', 'style': 'border-width: 0px; width: 100%;'}
+INFO     root:listform.py:62 成功获取到 datagrid_element 元素
+INFO     root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+INFO     root:listform.py:72 成功获取到 grid_border_element 元素
+INFO     root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+INFO     root:listform.py:82 成功获取到grid_viewport元素
+INFO     root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+INFO     root:listform.py:104 成功获取到filter_row元素
+INFO     root:listform.py:105 list_layout_element 属性: {'class': 'mini-grid-filterRow', 'style': 'display: block;'}
+INFO     root:listform.py:114 成功获取到 filter_row_view_element 元素
+INFO     root:listform.py:115 filter_row_view_element 属性: {'class': 'mini-grid-filterRow-view', 'style': 'margin-left: 0px; width: 100%;'}
+INFO     root:table.py:26 成功获取到 table_element 元素
+INFO     root:table.py:27 table_element 属性：{'border': '0', 'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-grid-table', 'style': 'width: 2570px;'}
+INFO     root:table.py:254 textbox_element 属性: {'autocomplete': 'off', 'class': 'mini-textbox-input', 'id': 'assetId$text', 'name': 'assetId', 'placeholder': '', 'spellcheck': 'false', 'type': 'text'}
+INFO     root:decorator.py:13 Function：list_input took 1.4699 seconds to execute
+INFO     root:iframe.py:190 成功获取到list_form_element元素
+INFO     root:iframe.py:191 list_form_element属性：list-form
+INFO     root:iframe.py:192 list_form_element属性：post
+INFO     root:listform.py:62 成功获取到 datagrid_element 元素
+INFO     root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+INFO     root:listform.py:72 成功获取到 grid_border_element 元素
+INFO     root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+INFO     root:listform.py:82 成功获取到grid_viewport元素
+INFO     root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+INFO     root:listform.py:182 成功获取到panel_toolbar元素
+INFO     root:listform.py:183 panel_toolbar_element 属性: {'class': 'mini-panel-toolbar', 'style': ''}
+INFO     root:listform.py:194 成功获取到list_toolbar_element元素
+INFO     root:listform.py:195 list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
+INFO     root:listform.py:205 成功获取到toolbar_button_element元素
+INFO     root:listform.py:206 toolbar_button_element 属性: {'id': 'toolbar-items'}
+INFO     root:listform.py:267 成功获取到 list_button_element 元素
+INFO     root:listform.py:268 list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+INFO     root:iframe.py:190 成功获取到list_form_element元素
+INFO     root:iframe.py:191 list_form_element属性：list-form
+INFO     root:iframe.py:192 list_form_element属性：post
+INFO     root:listform.py:62 成功获取到 datagrid_element 元素
+INFO     root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+INFO     root:listform.py:72 成功获取到 grid_border_element 元素
+INFO     root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+INFO     root:listform.py:82 成功获取到grid_viewport元素
+INFO     root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+INFO     root:listform.py:129 成功获取到 menu_element 元素
+INFO     root:listform.py:130 list_layout_element 属性: {'class': 'mini-panel-body mini-grid-rows', 'style': 'height: 781px;'}
+INFO     root:listform.py:144 成功获取到mini_refresh_element元素
+INFO     root:listform.py:145 mini_refresh_element 属性: {'class': 'mini-grid-rows-view minirefresh-wrap minirefresh-theme-default', 'id': 'minirefresh', 'style': 'margin-left: 0px; width: 100%;'}
+INFO     root:listform.py:165 成功获取到rows_content_element元素
+INFO     root:listform.py:166 rows_content_element 属性: {'class': 'mini-grid-rows-content'}
+INFO     root:table.py:26 成功获取到 table_element 元素
+INFO     root:table.py:27 table_element 属性：{'border': '0', 'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-grid-table mini-grid-rowstable', 'style': 'width: 100%;'}
+INFO     root:drag_window.py:45 drag_window的xpath：((//div[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[@class='mini-panel mini-window mini-window-drag'])[last()]
+INFO     root:drag_window.py:46 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'win-viewasset', 'style': 'border-width: 0px; width: 1300px; height: 700px; z-index: 1002; position: absolute; left: 310px; top: 156px;', 'tabindex': '0'}
+INFO     root:drag_window.py:56 成功获取到panel_viewport_element元素
+INFO     root:drag_window.py:57 panel_viewport_element 属性: {'class': 'mini-panel-viewport', 'style': 'height: 662px;'}
+INFO     root:drag_window.py:101 成功获取到panel_body_element元素
+INFO     root:drag_window.py:102 panel_body_element 属性: {'class': 'mini-panel-body', 'style': 'padding: 0px; overflow: hidden; height: 662px;'}
+INFO     root:drag_window.py:110 成功获取到body_frame_element元素
+INFO     root:drag_window.py:111 body_frame_element 属性: {'frameborder': '0', 'name': 'mini-iframe-12', 'src': 'http://172.16.80.101:8090/ptai/ptaiasset.do?method=edit&themeId=ptaiAstTruck&assetUid=FF159C1835ED401584A2D900FDD4D6CE&mfQueryOnly=true&_winid=w248&_t=905419', 'style': 'width:100%;height:100%;'}
+INFO     root:iframe.py:49 成功获取到mini_fit_element元素
+INFO     root:iframe.py:50 mini_fit_element属性：mini-fit
+INFO     root:edit_layout.py:24 成功获取到 edit_layout_element 元素
+INFO     root:edit_layout.py:25 edit_layout_element 属性：{'class': 'mini-fit', 'style': 'height: 621px;'}
+INFO     root:edit_layout.py:34 成功获取到 edit_layout_element 元素
+INFO     root:edit_layout.py:35 edit_layout_element 属性：{'class': 'mini-layout-2', 'id': 'edit-layout', 'style': 'width: 100%; height: 100%; border: 0;'}
+INFO     root:edit_layout.py:46 成功获取到 edit_tabs_element 元素
+INFO     root:edit_layout.py:47 edit_tabs_position 属性：{'class': 'mini-tabs mini-tabs-2 mini-tabs-position-top', 'id': 'edit-tabs', 'style': 'border-width: 0px; height: 100%; padding: 0px;'}
+INFO     root:tabstable.py:40 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:41 tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}
+INFO     root:tabstable.py:51 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:52 tabs_scroll_element 属性：{'class': 'mini-tabs-scrollCt', 'style': 'padding-right: 0px; width: 1296px;'}
+INFO     root:tabstable.py:95 成功获取到 、tab_element元素
+INFO     root:tabstable.py:96 tab_element属性：mini-tab 
+INFO     root:iframe.py:49 成功获取到mini_fit_element元素
+INFO     root:iframe.py:50 mini_fit_element属性：mini-fit
+INFO     root:edit_layout.py:24 成功获取到 edit_layout_element 元素
+INFO     root:edit_layout.py:25 edit_layout_element 属性：{'class': 'mini-fit', 'style': 'height: 621px;'}
+INFO     root:edit_layout.py:34 成功获取到 edit_layout_element 元素
+INFO     root:edit_layout.py:35 edit_layout_element 属性：{'class': 'mini-layout-2', 'id': 'edit-layout', 'style': 'width: 100%; height: 100%; border: 0;'}
+INFO     root:edit_layout.py:46 成功获取到 edit_tabs_element 元素
+INFO     root:edit_layout.py:47 edit_tabs_position 属性：{'class': 'mini-tabs mini-tabs-2 mini-tabs-position-top', 'id': 'edit-tabs', 'style': 'border-width: 0px; height: 100%; padding: 0px;'}
+INFO     root:tabstable.py:40 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:41 tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}
+INFO     root:tabstable.py:64 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:65 tabs_boys_element 属性：{'class': 'mini-tabs-bodys mini-tabs-body-top', 'style': 'padding: 0px; width: 1296px; height: 583px;'}
+INFO     root:tabstable.py:77 成功获取到iframe_element元素
+INFO     root:tabstable.py:78 tab_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=astparts&method=edit&mfHideToolbar=true&assetUid=FF159C1835ED401584A2D900FDD4D6CE&mfAutoHeight=true&_t=900268&_winid=w7321
+INFO     root:tabstable.py:79 tab_iframe_element 属性：{'frameborder': '0', 'name': 'mini-iframe-135', 'scrolling': 'no', 'src': 'http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=astparts&method=edit&mfHideToolbar=true&assetUid=FF159C1835ED401584A2D900FDD4D6CE&mfAutoHeight=true&_t=900268&_winid=w7321', 'style': 'width:100%;height:100%;'}
+INFO     root:Base_page_operation.py:103 已经切换到编辑页iframe
+INFO     root:iframe.py:49 成功获取到mini_fit_element元素
+INFO     root:iframe.py:50 mini_fit_element属性：mini-fit
+INFO     root:edit_layout.py:24 成功获取到 edit_layout_element 元素
+INFO     root:edit_layout.py:25 edit_layout_element 属性：{'class': 'mini-fit', 'style': 'height: 583px;'}
+INFO     root:edit_layout.py:34 成功获取到 edit_layout_element 元素
+INFO     root:edit_layout.py:35 edit_layout_element 属性：{'class': 'mini-layout-2', 'id': 'edit-layout', 'style': 'width: 100%; height: 100%; border: 0;'}
+INFO     root:edit_layout.py:57 成功获取到 edit_tabs 元素
+INFO     root:edit_layout.py:58 edit_tabs_element属性：{'bodystyle': 'padding:0;', 'class': 'mini-tabs-2', 'id': 'edit-tabs', 'maskonload': 'true', 'plain': 'false', 'showheader': 'true', 'style': 'height: 100%;'}
+INFO     root:editform.py:43 成功获取到edit_form元素
+INFO     root:editform.py:44 edit_form_element 属性: {'class': 'align-right  readonly-underline required-left-star', 'id': 'edit-form', 'method': 'post'}
+INFO     root:editform.py:55 成功获取到form_body元素
+INFO     root:editform.py:56 form_body_element 属性: {'class': 'mini-fit mini-toolbar', 'id': 'form-body', 'style': 'height: 571px;'}
+INFO     root:editform.py:105 成功获取到bottom_tabs_element元素
+INFO     root:editform.py:106 bottom_tabs_element 属性: {'class': 'mini-tabs clear-float mini-tabs-position-top', 'id': 'bottom-tabs', 'style': 'border-width: 0px; height: auto; padding: 0px;'}
+INFO     root:tabstable.py:40 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:41 tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}
+INFO     root:tabstable.py:51 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:52 tabs_scroll_element 属性：{'class': 'mini-tabs-scrollCt', 'style': 'padding-right: 0px; width: 1262px;'}
+INFO     root:tabstable.py:95 成功获取到 、tab_element元素
+INFO     root:tabstable.py:96 tab_element属性：mini-tab mini-tab-active
+INFO     root:iframe.py:49 成功获取到mini_fit_element元素
+INFO     root:iframe.py:50 mini_fit_element属性：mini-fit
+INFO     root:edit_layout.py:24 成功获取到 edit_layout_element 元素
+INFO     root:edit_layout.py:25 edit_layout_element 属性：{'class': 'mini-fit', 'style': 'height: 583px;'}
+INFO     root:edit_layout.py:34 成功获取到 edit_layout_element 元素
+INFO     root:edit_layout.py:35 edit_layout_element 属性：{'class': 'mini-layout-2', 'id': 'edit-layout', 'style': 'width: 100%; height: 100%; border: 0;'}
+INFO     root:edit_layout.py:57 成功获取到 edit_tabs 元素
+INFO     root:edit_layout.py:58 edit_tabs_element属性：{'bodystyle': 'padding:0;', 'class': 'mini-tabs-2', 'id': 'edit-tabs', 'maskonload': 'true', 'plain': 'false', 'showheader': 'true', 'style': 'height: 100%;'}
+INFO     root:editform.py:43 成功获取到edit_form元素
+INFO     root:editform.py:44 edit_form_element 属性: {'class': 'align-right  readonly-underline required-left-star', 'id': 'edit-form', 'method': 'post'}
+INFO     root:editform.py:55 成功获取到form_body元素
+INFO     root:editform.py:56 form_body_element 属性: {'class': 'mini-fit mini-toolbar', 'id': 'form-body', 'style': 'height: 571px;'}
+INFO     root:editform.py:105 成功获取到bottom_tabs_element元素
+INFO     root:editform.py:106 bottom_tabs_element 属性: {'class': 'mini-tabs clear-float mini-tabs-position-top', 'id': 'bottom-tabs', 'style': 'border-width: 0px; height: auto; padding: 0px;'}
+INFO     root:tabstable.py:40 成功获取到tabs_scroll_element元素
+INFO     root:tabstable.py:41 tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}
+INFO     root:tabstable.py:64 成功获取到tabs_boys_element元素
+INFO     root:tabstable.py:65 tabs_boys_element 属性：{'class': 'mini-tabs-bodys mini-tabs-body-top', 'style': 'padding: 0px; width: auto; height: auto;'}
+INFO     root:tabstable.py:77 成功获取到iframe_element元素
+INFO     root:tabstable.py:78 tab_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiwopartreplace.do?retrieve=true&themeId=ptaiAstPartReplace&mfQueryOnly=true&assetUid=FF159C1835ED401584A2D900FDD4D6CE&mfAutoHeight=true&assoId=Cg79U4xdSIbkFRIC&_t=704116&_winid=w5468
+INFO     root:tabstable.py:79 tab_iframe_element 属性：{'frameborder': '0', 'name': 'mini-iframe-113', 'src': 'http://172.16.80.101:8090/ptai/ptaiwopartreplace.do?retrieve=true&themeId=ptaiAstPartReplace&mfQueryOnly=true&assetUid=FF159C1835ED401584A2D900FDD4D6CE&mfAutoHeight=true&assoId=Cg79U4xdSIbkFRIC&_t=704116&_winid=w5468', 'style': 'width: 100%; height: 286px;'}
+INFO     root:Base_page_operation.py:127 已经切换到编辑页iframe
+INFO     root:iframe.py:190 成功获取到list_form_element元素
+INFO     root:iframe.py:191 list_form_element属性：list-form
+INFO     root:iframe.py:192 list_form_element属性：post
+INFO     root:listform.py:62 成功获取到 datagrid_element 元素
+INFO     root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid autoheight', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: auto; padding: 0px;', 'tabindex': '0'}
+INFO     root:listform.py:72 成功获取到 grid_border_element 元素
+INFO     root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+INFO     root:listform.py:82 成功获取到grid_viewport元素
+INFO     root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: auto;'}
+INFO     root:listform.py:182 成功获取到panel_toolbar元素
+INFO     root:listform.py:183 panel_toolbar_element 属性: {'class': 'mini-panel-toolbar', 'style': ''}
+INFO     root:listform.py:194 成功获取到list_toolbar_element元素
+INFO     root:listform.py:195 list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
+INFO     root:listform.py:227 成功获取到 toolbar_pager_element 元素
+INFO     root:listform.py:228 toolbar_pager_element 属性: {'class': 'mini-pager', 'id': 'toolbar-pager'}
+INFO     root:listform.py:251 成功获取到 toolbar_pager_right_element 元素
+INFO     root:listform.py:252 toolbar_pager_right_element 属性: {'class': 'mini-pager-right'}

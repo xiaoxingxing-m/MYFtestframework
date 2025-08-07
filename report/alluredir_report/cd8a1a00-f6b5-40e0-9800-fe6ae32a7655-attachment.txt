@@ -1,0 +1,22 @@
+INFO     root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+INFO     root:Base_assertion.py:15 组合后的sql:SELECT
+    t.eq02,
+    TO_CHAR(t.asof_date, 'YYYY-MM-DD HH24:MI'),
+    TO_CHAR(t.create_date, 'YYYY-MM-DD HH24:MI:SS'),
+    mu.user_name,
+    t.eq04,
+    t.eq01,
+    st_station.station_name AS station_name,
+    st_dept.station_name AS dept_station_name
+FROM
+    wo_pub_changestatus t
+LEFT JOIN
+    mf_user mu ON t.create_user_id = mu.user_id
+LEFT JOIN
+    mf_station st_station ON t.create_station_id = st_station.station_id
+LEFT JOIN
+    mf_station st_dept ON t.create_dept_id = st_dept.station_id
+WHERE
+    t.status_type = 'AST_ASSET'
+    AND t.eq4 = '2'
+    AND t.eq04 IS NOT NULL and 1=1

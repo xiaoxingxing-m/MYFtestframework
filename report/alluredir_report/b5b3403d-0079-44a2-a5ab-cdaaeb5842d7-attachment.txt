@@ -1,0 +1,19 @@
+INFO     root:BaseUser.py:56 sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '维修工' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0603006'
+
+INFO     root:log.py:52 当前登录用户为:韩虎0669
+INFO     root:main_fit.py:77 当前 mf.menuStyle 的值: bt-left
+INFO     root:main_fit.py:91 当前页面的menu_style为bt-left
