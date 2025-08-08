@@ -41,7 +41,7 @@ class InputBox:
         xpath = f'.//span[@id="{field_id}"]'
         input_box_properties_element = self.new_driver.find_e(By.XPATH, xpath, self.start)
         if input_box_properties_element is None:
-            logging.warning(f"textbox_element方法未能找到元素: {xpath}")
+            logging.warning(f"input_box_properties方法未能找到元素: {xpath}")
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
         logging.info(f"input_box_properties_element 属性: {all_attributes(input_box_properties_element)}")
         return all_attributes(input_box_properties_element)
@@ -50,7 +50,7 @@ class InputBox:
         xpath = f'.//span[@id="{field_id}"]/span[contains(@class,"mini-buttonedit-border")]'
         is_popup_element = self.new_driver.find_e(By.XPATH, xpath, self.start)
         if is_popup_element is None:
-            logging.warning(f"textbox_element方法未能找到元素: {xpath}")
+            logging.warning(f"is_popup 方法未能找到元素: {xpath}")
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
         logging.info(f"is_popup_element 属性: {all_attributes(is_popup_element)}")
         return all_attributes(is_popup_element)
@@ -63,8 +63,7 @@ class InputBox:
         if label_text_element is None:
             logging.warning(f"未能找到元素: {xpath}")
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 text_input_element 元素")
-        logging.info(f"text_input_element 属性:{all_attributes(label_text_element)}")
+        logging.info(f" get_input_text 属性:{all_attributes(label_text_element)}")
         js_script = "return arguments[0].innerText;"
         text = self.webdriver.execute_script(js_script, label_text_element)
         return text
@@ -76,8 +75,7 @@ class InputBox:
         if label_text_element is None:
             logging.warning(f"未能找到元素: {xpath}")
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 text_input_element 元素")
-        logging.info(f"text_input_element 属性:{all_attributes(label_text_element)}")
+        logging.info(f"get_textarea_text 属性:{all_attributes(label_text_element)}")
         js_script = "return arguments[0].value;"
         text = self.webdriver.execute_script(js_script, label_text_element)
         return text
@@ -89,14 +87,13 @@ class InputBox:
         if input_box_button_element is None:
             logging.warning(f"input_box_button_element方法未能找到元素: {xpath}")
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"list_button_element属性：{input_box_button_element.get_attribute('class')}")
+        logging.info(f"input_box_button 属性：{input_box_button_element.get_attribute('class')}")
         input_box_button_element.click()
 
     # 文本输入框元素
     def input_box(self, field_id):
         xpath = f'.//span[@id="{field_id}"]//input[@id="{field_id}$text"]'
         logging.info(f"xpath={xpath}")
-        # print("xpath=", xpath)
         textbox_element = self.new_driver.find_e(By.XPATH, xpath, self.start)
         if textbox_element is None:
             logging.warning(f"input_box方法未能找到元素: {xpath}")
@@ -113,6 +110,5 @@ class InputBox:
         if textarea_element is None:
             logging.warning(f"textbox_element方法未能找到元素: {xpath}")
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 textarea_element 元素")
         logging.info(f"textarea_element：{textarea_element.get_attribute('class')}")
         return textarea_element

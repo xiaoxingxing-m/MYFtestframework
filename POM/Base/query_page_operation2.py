@@ -21,18 +21,6 @@ class QueryPageNew:
         self.data = fi.data
         # print(f'字段属性为{self.data}')
 
-    # def get_popup_num(self, field_id):
-    #     popups_num = self.base.iframe.mini_shadow1(require_elements=False)
-    #     # print('点击下拉按钮前的下拉框数量', popups_num)
-    #     self.base.query_box_table.list_pop_button(field_id)
-    #     # time.sleep(0.1)
-    #     popups_num2 = self.base.iframe.mini_shadow1(require_elements=True)
-    #     # print('点击下拉按钮后的下拉框数量', popups_num2)
-    #     # input()
-    #     if popups_num == popups_num2:
-    #         return True
-    #     else:
-    #         return False
 
     def get_popup_num(self, field_id):
         self.base.query_box_table.list_pop_button(field_id)

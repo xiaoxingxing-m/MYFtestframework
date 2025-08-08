@@ -100,13 +100,13 @@ class EditPageNew:
         element = self.edit_page.edit_textarea_box(field_id)
         self.new_driver.element_send_keys(element, text)
 
-    def get_popup_num(self, field_id):
+    def get_is_popup(self, field_id):
         #点击按钮
         self.edit_input_box.input_box_button(field_id)
         time.sleep(0.1)
         #获取元素属性
-        properties= self.edit_input_box.input_box_properties(field_id)
-        if 'mini-buttonedit-focus' in properties:
+        properties= self.edit_input_box.is_popup(field_id)
+        if 'mini-buttonedit-popup' in properties:
             print('下拉选择框')
             return True
         else:
@@ -114,7 +114,7 @@ class EditPageNew:
             return False
 
     def edit_combobox(self, field_id, text):
-        if self.get_popup_num(field_id):
+        if self.get_is_popup(field_id):
             self.base.dropdown_table.combobox_choose(text)
         else:
             self.webdriver.switch_to.default_content()

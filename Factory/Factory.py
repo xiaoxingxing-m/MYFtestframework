@@ -246,7 +246,9 @@ class MiracleFactoryNew:
         edit_input = self.tabs_edit_form_object2().fields_wrapper()
         input_box = InputBox(self.webdriver, edit_input)
         return input_box
-    # drag输入框
+
+
+    # drag输入框（例如下拉弹出框）
 
 
 class NetFactory:
