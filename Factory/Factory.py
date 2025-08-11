@@ -104,6 +104,7 @@ class MiracleFactoryNew:
         edit_layout = self.edit_tabs_object().tabs_boys()
         tabs_edit_form = EditFormNew(self.webdriver, edit_layout)
         return tabs_edit_form
+
     '''
     编辑页edit
     '''
@@ -120,10 +121,14 @@ class MiracleFactoryNew:
         foot_tabs = TabsTableNew(self.webdriver, bottom_tabs)
         return foot_tabs
 
-
     '''
     table
     '''
+
+    # 纯table(弹出框：修改口令，修改口令弹出框)
+    def table_object(self):
+        table = TableNew(self.webdriver)
+        return table
 
     # 下拉弹出框数据table
     def drag_table_object(self):
@@ -155,16 +160,6 @@ class MiracleFactoryNew:
         query_box_table = TableNew(self.webdriver, filter_row)
         return query_box_table
 
-    # 修改口令（id="edit-form"
-    # p_element:iframe
-    def edit_form_table_object(self):
-        pass
-
-    # 状态修改
-    # p_element:iframe--div[align="middle" id="editform"]
-    def button_drag_table_object(self):
-        pass
-
     '''
     其他
     '''
@@ -189,6 +184,12 @@ class MiracleFactoryNew:
     button
     '''
 
+    # 小弹出框按钮(弹出框：（状态变更，修改口令）)
+    def table_button_object(self):
+        table_button = self.table_object().table()
+        button = Button(self.webdriver, table_button)
+        return button
+
     # 列表页按钮
     def list_button_object(self):
         toolbar_button = self.main_list_object().toolbar_button()
@@ -201,9 +202,15 @@ class MiracleFactoryNew:
         button = Button(self.webdriver, edit_button)
         return button
 
-    # 弹出框底部按钮
+    # 按钮弹出框，弹出框底部按钮
     def foot_button_object(self):
         foot_button = self.button_drag_window_object().panel_footer()
+        button = Button(self.webdriver, foot_button)
+        return button
+
+    # 字段弹出框，底部按钮
+    def foot_button_object2(self, pop_id):
+        foot_button = self.pop_drag_window_object(pop_id).panel_footer()
         button = Button(self.webdriver, foot_button)
         return button
 
@@ -230,8 +237,8 @@ class MiracleFactoryNew:
     '''
 
     # 列表页输入框
-    def list_input_box_object(self):
-        list_input = self.query_box_table_object()
+    def query_input_box_object(self):
+        list_input = self.query_box_table_object().table()
         input_box = InputBox(self.webdriver, list_input)
         return input_box
 
@@ -247,8 +254,17 @@ class MiracleFactoryNew:
         input_box = InputBox(self.webdriver, edit_input)
         return input_box
 
+    # 小弹出框按钮(弹出框：（状态变更，修改口令）)
+    def table_input_box_object(self):
+        table_input = self.table_object().table()
+        input_box = InputBox(self.webdriver, table_input)
+        return input_box
 
-    # drag输入框（例如下拉弹出框）
+    # 工作流的输入框（输入框在下方mini-panel-body中table中的输入框）
+    def drag_input_box_object(self):
+        dragwindow_button = self.button_drag_window_object().panel_body()
+        button = Button(self.webdriver, dragwindow_button)
+        return button
 
 
 class NetFactory:

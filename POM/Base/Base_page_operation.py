@@ -101,6 +101,8 @@ class BasePageOperation:
     # 标签类型的编辑页切换按钮
     def tabs_edit_form(self, tab_name):
         return self.factory().tabs_edit_form_object(tab_name)
+
+    #上面的优化
     @property
     def tabs_edit_form2(self):
         return self.factory().tabs_edit_form_object2()
@@ -168,27 +170,63 @@ class BasePageOperation:
     '''
 
     @property
-    def list_button(self):
+    def table_button_class(self):
+        return self.factory().table_button_object()
+    @property
+    def list_button_class(self):
         return self.factory().list_button_object()
 
     @property
-    def edit_button(self):
+    def edit_button_class(self):
         return self.factory().edit_button_object()
 
+    # 按钮弹出框底部按钮
     @property
-    def foot_button(self):
+    def foot_button_class(self):
         return self.factory().foot_button_object()
 
+    # 字段弹出框底部按钮
+    def foot_button_class2(self, pop_id):
+        return self.factory().foot_button_object2(pop_id)
+
+    # 提示信息框按钮
     @property
-    def messagebox_button(self):
+    def msgbox_button_class(self):
         return self.factory().messagebox_button_object()
+
+    @property
+    def drg_down_button_class(self):
+        return self.factory().dragwindow_down_button_object()
 
     '''
     input_box
     '''
+
+    # 列表页输入框
     @property
-    def edit_input(self):
+    def query_input_class(self):
+        return self.factory().query_input_box_object()
+
+    # 非标签编辑页输入框
+    @property
+    def edit_input_class(self):
         return self.factory().edit_input_box_object()
+
+    # 标签编辑页输入框
+    @property
+    def tab_edit_input_class(self):
+        return self.factory().tab_edit_input_box_object()
+
+    # 小弹出框按钮(弹出框：（状态变更，修改口令）)
+    @property
+    def table_input_class(self):
+        return self.factory().table_input_box_object()
+
+    # 工作流的输入框（输入框在下方mini-panel-body中table中的输入框）
+    @property
+    def drag_input_class(self):
+        return self.factory().drag_input_box_object()
+
     '''
     其他
     '''
@@ -236,7 +274,7 @@ class BasePageOperation:
     def workflow_submit(self, button_name):
         logging.info("开始执行提交流程操作")
         # iframe = sIframeNew(self.webdriver)
-        self.iframe.edit_button('流程操作')
+        self.edit_button_class.button('流程操作')
         self.iframe.menu_button(button_name).click()
 
     # 工作流弹出框输入,并输入信息，有的页面没有输入内容框直接就是提交
@@ -244,7 +282,7 @@ class BasePageOperation:
         self.webdriver.switch_to.default_content()
         if text:
             self.button_dragwindow.workflow_input(text)
-            self.button_dragwindow.workflow_button(button)
+            self.drg_down_button_class.button(button)
             msg = self.tip_message()
             return msg
         else:

@@ -95,17 +95,6 @@ class EditPage:
         self.new_driver.element_send_keys(element, text)
 
 
-    # def get_popup_num(self, field_id):
-    #     popups_num = self.base.iframe.mini_shadow1(require_elements=False)
-    #     print('点击下拉按钮前的下拉框数量', popups_num)
-    #     self.edit_page.edit_down_button(field_id)
-    #     popups_num2 = self.base.iframe.mini_shadow1(require_elements=True)
-    #     print('点击下拉按钮后的下拉框数量', popups_num2)
-    #     if popups_num==popups_num2:
-    #         return True
-    #     else:
-    #         return False
-
     def get_popup_num(self, field_id):
         self.edit_page.edit_down_button(field_id)
         popups_num2 = self.base.iframe.mini_popup2()
@@ -188,7 +177,7 @@ class EditPage:
         for i, j in query_data.items():
             new_dict = {i: j}
             # print(new_dict)
-            self.base.iframe.edit_button('保存')
+            self.base.iframe.edit_button_class('保存')
             error_msg = self.base.tip_message()
             # print(f'必填校验结果为：{error_msg}')
             results.append(error_msg)
@@ -201,7 +190,7 @@ class EditPage:
     #新增保存获取必填信息
     def edit_process_new(self,**query_data):
         results = []
-        self.base.iframe.edit_button('保存')
+        self.base.iframe.edit_button_class('保存')
         error_msg = self.base.tip_message()
         # print(f'必填校验结果为：{error_msg}')
         results.append(error_msg)
@@ -210,7 +199,7 @@ class EditPage:
         for i, j in query_data.items():
             new_dict = {i: j}
             # print(new_dict)
-            self.base.iframe.edit_button('保存')
+            self.base.iframe.edit_button_class('保存')
             error_msg = self.base.tip_message()
             # print(f'必填校验结果为：{error_msg}')
             results.append(error_msg)

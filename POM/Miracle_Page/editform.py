@@ -29,10 +29,6 @@ class EditFormNew:
         self.new_driver = Find(webdriver)
         self.p_element = p_element
 
-    # def p_element(self):
-    #     e_l = EditLayoutNew(self.webdriver)
-    #     p_element = e_l.edit_tabs()
-    #     return p_element
 
     def edit_form(self):
         xpath = './/form[@id="edit-form"]'
@@ -110,16 +106,16 @@ class EditFormNew:
     上面是元素，下面是操作
     '''
 
-    def submit_workflow(self, button_name):
-        logging.info("开始执行提交流程操作")
-        iframe = IframeNew(self.webdriver)
-        iframe.edit_button('流程操作')
-        iframe.menu_button(button_name).click()
+    # def submit_workflow(self, button_name):
+    #     logging.info("开始执行提交流程操作")
+    #     iframe = IframeNew(self.webdriver)
+    #     iframe.edit_button('流程操作')
+    #     iframe.menu_button(button_name).click()
 
 
 
-    # 弹出框按钮  class="mini-buttonedit-icon "
-    # 获取所有的字段   @class="field-label" mini-required
+    # # 弹出框按钮  class="mini-buttonedit-icon "
+    # # 获取所有的字段   @class="field-label" mini-required
     def edit_fields(self):
         xpath = f'.//li[@class="field-li"]/span[@class="field-item"]/label[contains(@class, "field-label")]'
         # field_li_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
@@ -134,122 +130,122 @@ class EditFormNew:
 
 
 
-    # 获取输入框的值
-    def get_input_text(self, field_id):
-        # xpath = f'.//input[@class="mini-textbox-input" and @name="{field_id}"]'
-        xpath = f'.//span[@id="{field_id}"]'
-        label_text_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
-        if label_text_element is None:
-            logging.warning(f"未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 text_input_element 元素")
-        logging.info(f"text_input_element 属性:{all_attributes(label_text_element)}")
-        js_script = "return arguments[0].innerText;"
-        text = self.webdriver.execute_script(js_script, label_text_element)
-        # print(f"text的值为：{text}")
-        return text
-
-    # 获取textarea的值
-    def get_textarea_text(self, field_id):
-        xpath = f'.//span[@id="{field_id}"]//span//textarea'
-        label_text_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
-        if label_text_element is None:
-            logging.warning(f"未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 text_input_element 元素")
-        logging.info(f"text_input_element 属性:{all_attributes(label_text_element)}")
-        js_script = "return arguments[0].value;"
-        text = self.webdriver.execute_script(js_script, label_text_element)
-        return text
-        # 获取普通元素的文本（如 div、span）js_script = "return arguments[0].innerText;"
-        # 获取包含隐藏文本的内容 js_script = "return arguments[0].textContent;"
-        # 获取 input/textarea 的值：js_script = "return arguments[0].value;"
-
-    # 点击编辑页面的弹出框按钮
-    def edit_pop_button(self, field_id):
-        xpath = f'.//span[@id="{field_id}"]//span[@class="mini-buttonedit-button mini-buttonedit-trigger" ]'
-        pop_up_button_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
-        if pop_up_button_element is None:
-            logging.warning(f"pop_up_button_element方法未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 menu_element 元素")
-        logging.info(f"list_button_element属性：{pop_up_button_element.get_attribute('class')}")
-        pop_up_button_element.click()
-
-    #下拉按钮
-    def edit_down_button(self, field_id):
-        xpath = f'.//span[@id="{field_id}"]//span[@class="mini-buttonedit-border"]//span[@class="mini-buttonedit-buttons"]'
-        choose_data_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
-        if choose_data_element is None:
-            logging.warning(f"choose_data_element方法未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到choose_data_element元素")
-        logging.info(f"choose_data_element属性：{choose_data_element.get_attribute('class')}")
-        choose_data_element.click()
-
-
-    #文本输入框元素
-    def edit_input_box(self, field_id):
-        xpath = f'.//span[@id="{field_id}"]//input[@id="{field_id}$text"]'
-        logging.info(f"xpath={xpath}")
-        # print("xpath=", xpath)
-        textbox_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
-        if textbox_element is None:
-            logging.warning(f"textbox_element方法未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 textbox_element 元素")
-        logging.info(f"textbox_element属性：{textbox_element.get_attribute('class')}")
-        return textbox_element
-
-    #文本输入框元素
-    def edit_textarea_box(self, field_id):
-        xpath = f'.//span[@id="{field_id}"]//textarea[@id="{field_id}$text"]'
-        logging.info(f"xpath={xpath}")
-        # print("xpath=", xpath)
-        textarea_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
-        if textarea_element is None:
-            logging.warning(f"textbox_element方法未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 textarea_element 元素")
-        logging.info(f"textarea_element：{textarea_element.get_attribute('class')}")
-        return textarea_element
-
-
-
-
-    #获取这个输入框的属性
-    def input_box_properties(self,field_id):
-        xpath = f'.//span[@id="{field_id}"]'
-        input_box_properties_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
-        if input_box_properties_element is None:
-            logging.warning(f"textbox_element方法未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 menu_element 元素")
-        logging.info(f"input_box_properties_element 属性: {all_attributes(input_box_properties_element)}")
-        return all_attributes(input_box_properties_element)
-
-
-    def all_input_box_properties(self, ):
-        xpath = './/li[@class="field-li" and not(contains(@style,"display: none;"))]'
-        items = self.fields_wrapper().find_elements(By.XPATH, xpath)
-        dict1 = {}
-        for i in items:
-            xpath = './/label[contains(@class,"field-label")]'
-            label_text_element = self.new_driver.find_e(By.XPATH, xpath, i)
-
-            # print(label_text_element.text)
-            xpath2 = './/span[@id]'
-            element2 = self.new_driver.find_e(By.XPATH, xpath2, i)
-            if not element2:
-                xpath3 = './/div[@id]'
-                element3 = self.new_driver.find_e(By.XPATH, xpath3, i)
-                a = all_attributes(element3)['id']
-                # print(all_attributes(element3)['id'])
-            else:
-                # print(all_attributes(element2)['id'])
-                a = all_attributes(element2)['id']
-            dict1[label_text_element.text] = {'ID': a}
-        return dict1
+    # # 获取输入框的值
+    # def get_input_text(self, field_id):
+    #     # xpath = f'.//input[@class="mini-textbox-input" and @name="{field_id}"]'
+    #     xpath = f'.//span[@id="{field_id}"]'
+    #     label_text_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
+    #     if label_text_element is None:
+    #         logging.warning(f"未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到 text_input_element 元素")
+    #     logging.info(f"text_input_element 属性:{all_attributes(label_text_element)}")
+    #     js_script = "return arguments[0].innerText;"
+    #     text = self.webdriver.execute_script(js_script, label_text_element)
+    #     # print(f"text的值为：{text}")
+    #     return text
+    #
+    # # 获取textarea的值
+    # def get_textarea_text(self, field_id):
+    #     xpath = f'.//span[@id="{field_id}"]//span//textarea'
+    #     label_text_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
+    #     if label_text_element is None:
+    #         logging.warning(f"未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到 text_input_element 元素")
+    #     logging.info(f"text_input_element 属性:{all_attributes(label_text_element)}")
+    #     js_script = "return arguments[0].value;"
+    #     text = self.webdriver.execute_script(js_script, label_text_element)
+    #     return text
+    #     # 获取普通元素的文本（如 div、span）js_script = "return arguments[0].innerText;"
+    #     # 获取包含隐藏文本的内容 js_script = "return arguments[0].textContent;"
+    #     # 获取 input/textarea 的值：js_script = "return arguments[0].value;"
+    #
+    # # 点击编辑页面的弹出框按钮
+    # def edit_pop_button(self, field_id):
+    #     xpath = f'.//span[@id="{field_id}"]//span[@class="mini-buttonedit-button mini-buttonedit-trigger" ]'
+    #     pop_up_button_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
+    #     if pop_up_button_element is None:
+    #         logging.warning(f"pop_up_button_element方法未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到 menu_element 元素")
+    #     logging.info(f"list_button_element属性：{pop_up_button_element.get_attribute('class')}")
+    #     pop_up_button_element.click()
+    #
+    # #下拉按钮
+    # def edit_down_button(self, field_id):
+    #     xpath = f'.//span[@id="{field_id}"]//span[@class="mini-buttonedit-border"]//span[@class="mini-buttonedit-buttons"]'
+    #     choose_data_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
+    #     if choose_data_element is None:
+    #         logging.warning(f"choose_data_element方法未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到choose_data_element元素")
+    #     logging.info(f"choose_data_element属性：{choose_data_element.get_attribute('class')}")
+    #     choose_data_element.click()
+    #
+    #
+    # #文本输入框元素
+    # def edit_input_box(self, field_id):
+    #     xpath = f'.//span[@id="{field_id}"]//input[@id="{field_id}$text"]'
+    #     logging.info(f"xpath={xpath}")
+    #     # print("xpath=", xpath)
+    #     textbox_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
+    #     if textbox_element is None:
+    #         logging.warning(f"textbox_element方法未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到 textbox_element 元素")
+    #     logging.info(f"textbox_element属性：{textbox_element.get_attribute('class')}")
+    #     return textbox_element
+    #
+    # #文本输入框元素
+    # def edit_textarea_box(self, field_id):
+    #     xpath = f'.//span[@id="{field_id}"]//textarea[@id="{field_id}$text"]'
+    #     logging.info(f"xpath={xpath}")
+    #     # print("xpath=", xpath)
+    #     textarea_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
+    #     if textarea_element is None:
+    #         logging.warning(f"textbox_element方法未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到 textarea_element 元素")
+    #     logging.info(f"textarea_element：{textarea_element.get_attribute('class')}")
+    #     return textarea_element
+    #
+    #
+    #
+    #
+    # #获取这个输入框的属性
+    # def input_box_properties(self,field_id):
+    #     xpath = f'.//span[@id="{field_id}"]'
+    #     input_box_properties_element = self.new_driver.find_e(By.XPATH, xpath, self.fields_wrapper())
+    #     if input_box_properties_element is None:
+    #         logging.warning(f"textbox_element方法未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到 menu_element 元素")
+    #     logging.info(f"input_box_properties_element 属性: {all_attributes(input_box_properties_element)}")
+    #     return all_attributes(input_box_properties_element)
+    #
+    #
+    # def all_input_box_properties(self, ):
+    #     xpath = './/li[@class="field-li" and not(contains(@style,"display: none;"))]'
+    #     items = self.fields_wrapper().find_elements(By.XPATH, xpath)
+    #     dict1 = {}
+    #     for i in items:
+    #         xpath = './/label[contains(@class,"field-label")]'
+    #         label_text_element = self.new_driver.find_e(By.XPATH, xpath, i)
+    #
+    #         # print(label_text_element.text)
+    #         xpath2 = './/span[@id]'
+    #         element2 = self.new_driver.find_e(By.XPATH, xpath2, i)
+    #         if not element2:
+    #             xpath3 = './/div[@id]'
+    #             element3 = self.new_driver.find_e(By.XPATH, xpath3, i)
+    #             a = all_attributes(element3)['id']
+    #             # print(all_attributes(element3)['id'])
+    #         else:
+    #             # print(all_attributes(element2)['id'])
+    #             a = all_attributes(element2)['id']
+    #         dict1[label_text_element.text] = {'ID': a}
+    #     return dict1
 
 
 

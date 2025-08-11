@@ -13,5 +13,5 @@ to_char(w.eq29,'YYYY-MM-DD HH24:MI')
 from wo_workorder w
 left join mf_station st on w.plan_person_dept = st.station_id
  where w.istask = 0 and exists (select 1 from sys_dic_pub where status = '活动' and dic_type = 'PTAIWORKTYPE' and domain_val = '维修' and dic_code = w.worktype)
- and w.asset_id = '0C00CB4F78884AC7962080A0D2DCB301'
+ and w.asset_id = :asset_id
  order by w.dormer_num desc

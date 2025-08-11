@@ -16,7 +16,7 @@
   },
   "单位": {
     "ID": "groupName",
-    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\计量单位字典.json"
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page\\基础弹框字典\\计量单位字典.json"
   },
   "检修标准": {
     "ID": "classstructureId"
@@ -98,11 +98,11 @@
   },
   "操作工": {
     "ID": "moveUserId",
-    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page\\基础弹框字典\\人员弹出框.json"
   },
   "维修工": {
     "ID": "incharge",
-    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page\\基础弹框字典\\人员弹出框.json"
 
   },
   "备注": {

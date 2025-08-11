@@ -116,7 +116,7 @@ class BaseFieldOperation(BasePageOperation):
                 self.pop_input('edit_form', edit_field_attributes[i][0], new_list_field, **j)
                 self.switch_to_drag_iframe()
 
-        self.iframe_form.edit_button('保存')
+        self.iframe_form.edit_button_class('保存')
 
     # 整行输入
     @time_decorator
@@ -252,7 +252,7 @@ class BaseFieldOperation(BasePageOperation):
         elif which_iframe == 'edit_iframe':
             self.switch_to_drag_iframe()
             self.switch_to_tab2_iframe(tab_name, choose)
-        self.list_form.list_button('查询')
+        self.list_form.list_button_class('查询')
 
     def list_process(self, field_attributes, which_iframe='main_list_iframe', tab_name=None, choose=False,
                      pop_name=None, **query_data):
@@ -270,13 +270,13 @@ class BaseFieldOperation(BasePageOperation):
     # 单个循环输入（用于编辑页面测试用例）
     def edit_process(self, field_attributes, **query_data):
         results = []
-        self.list_form.list_button('新增')
+        self.list_form.list_button_class('新增')
         # self.switch_to_drag_iframe()
         self.switch_to_drag_iframe()  # 返回到新增页面
         for i, j in query_data.items():
             new_dict = {i: j}
             # print(new_dict)
-            self.iframe_form.edit_button('保存')
+            self.iframe_form.edit_button_class('保存')
             error_msg = self.tip_message()
             results.append(error_msg)
             self.switch_to_drag_iframe()
@@ -286,7 +286,7 @@ class BaseFieldOperation(BasePageOperation):
     def delete_process(self, field_attributes, **query_data):
         try:
             self.list_input(field_attributes, pop_name=None, p_iframe=None, **query_data)
-            self.list_form.list_button('查询')
+            self.list_form.list_button_class('查询')
             count = self.list_form.data_count()
             try:
                 self.list_form.choose_row01()
@@ -294,7 +294,7 @@ class BaseFieldOperation(BasePageOperation):
                 print('没有找到数据')
                 logging.error(f'没有找到数据，请检查输入数据是否正确！')
                 logging.error(f'错误信息为：{e}')
-            self.list_form.list_button('删除')
+            self.list_form.list_button_class('删除')
             self.new_driver.webdriver.switch_to.default_content()
             d_m = DragMessageBox(self.new_driver)
             d_m.msg_button('确定')
@@ -306,14 +306,14 @@ class BaseFieldOperation(BasePageOperation):
     def not_delete_process(self, field_attributes, **query_data):
         try:
             self.list_input(field_attributes, pop_name=None, p_iframe=None, **query_data)
-            self.list_form.list_button('查询')
+            self.list_form.list_button_class('查询')
             count = self.list_form.data_count()
             try:
                 self.list_form.choose_row01()
             except Exception as e:
                 logging.error(f'没有找到数据，请检查输入查询条件是否正确！')
                 logging.error(f'错误信息为：{e}')
-            self.list_form.list_button('删除')
+            self.list_form.list_button_class('删除')
             msg = self.tip_message()
             return msg, count
         except Exception as e:
@@ -354,7 +354,7 @@ class BaseFieldOperation(BasePageOperation):
                 logging.info(f'list_query_input方法中获取的**j数据为：{j}')
                 self.pop_input(list_field_attributes[i][0], new_list_field, **j)
                 self.switch_to_main_list_iframe()
-        self.list_form.list_button("查询")
+        self.list_form.list_button_class("查询")
 
     # 舍弃
     def pop_input_old(self, pop_name, field_attributes, p_iframe=None, **query_data):

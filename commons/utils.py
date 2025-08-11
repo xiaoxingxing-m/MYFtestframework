@@ -124,6 +124,7 @@ def connect_oracle(sql):
 
 
 # 参数化连接数据库，参数sql_statement为sql语句，返回值cursor.fetchall()
+@contextmanager
 def connect_oracle_parameterization(sql_statement, parameterization):
     connection = None
     cursor = None
@@ -145,6 +146,30 @@ def connect_oracle_parameterization(sql_statement, parameterization):
         if connection is not None:
             connection.close()  # 确保连接关闭
 
+@contextmanager
+def connect_oracle_new(sql_statement, parameterization=None):
+    connection = None
+    cursor = None
+    try:
+        connection = cx_Oracle.connect("ptai/Aa#123456@172.16.80.101:1521/ptai")
+        # 创建游标对象
+        cursor = connection.cursor()
+        # 执行查询
+        if parameterization is None:
+            cursor.execute(sql_statement)
+        else:
+            cursor.execute(sql_statement, parameterization)
+        # 返回查询结果
+        yield cursor.fetchall()
+    except Exception as e:
+        print(f"Error: {e}")
+        # 根据需求，可以选择重新抛出异常，而不是返回 None
+        yield []
+    finally:
+        if cursor is not None:
+            cursor.close()  # 确保游标关闭
+        if connection is not None:
+            connection.close()  # 确保连接关闭
 
 # sql_query = "SELECT * FROM your_table"
 # 当使用 with 语句时，Python会自动调用生成器的 __next__() 方法（即执行到 yield 之前）

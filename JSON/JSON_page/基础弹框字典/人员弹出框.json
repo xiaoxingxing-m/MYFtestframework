@@ -22,7 +22,7 @@
   },
   "部门": {
     "ID": "deptId",
-    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\单位弹出框.json"
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page\\基础弹框字典\\单位弹出框.json"
   },
   "在职状态": {
     "ID": "statusId"

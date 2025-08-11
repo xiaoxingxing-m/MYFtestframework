@@ -5,7 +5,8 @@ from selenium.webdriver import ActionChains, Keys
 from POM.Base.Base_field_attribute import FieldAttribute
 from POM.Base.Base_find_element import Find
 from POM.Base.Base_page_operation import BasePageOperation
-from POM.Base.list_page_operation import QueryPage
+from POM.Base.query_page_operation2 import QueryPageNew
+
 from POM.Miracle_Page.input_box import InputBox
 
 
@@ -30,7 +31,7 @@ class EditPageNew:
     def edit_input(self, **query_data):
         for i, j in query_data.items():
             field_id = self.data[i]['ID']
-            field_type = self.edit_page.input_box_properties(field_id)['class']
+            field_type = self.edit_input_box.input_box_properties(field_id)['class']
             # print(f'{i}字段的clss属性:', field_type)
             if 'mini-combobox' in field_type:
                 self.edit_combobox(field_id, j)
@@ -42,7 +43,7 @@ class EditPageNew:
                 popup_field = self.data[i]["url"]
                 # new_field1 = FieldAttribute(data=popup_field)
                 # new_field = new_field1.data
-
+                # query_page = QueryPageNew(self.webdriver, popup_field)
                 self.list_pop(['edit'], popup_field, pop_name=field_id, is_edit=True, **j)
             else:
                 self.edit_text(field_id, j)
@@ -53,15 +54,15 @@ class EditPageNew:
         # print(f'list_pop【{pop_name}】字段属性为{field_attributes}')
         self.new_driver.clear_pop(pop_name)
         if is_edit:
-            self.edit_page.edit_pop_button(pop_name)
+            self.edit_input_box.input_box_button(pop_name)
         else:
             self.base.query_box_table.list_pop_button(pop_name)
         self.base.switch_to_pop_iframe(pop_name)
-        query_page = QueryPage(self.webdriver,field_attributes)
+        query_page = QueryPageNew(self.webdriver,field_attributes)
         for i, j in query_data.items():
             field_id = query_page.data[i]['ID']
             self.base.query_box_table.move_to_element(field_id)
-            field_type = self.base.query_box_table.input_box_properties(field_id)['class']
+            field_type = self.base.query_input_class.input_box_properties(field_id)['class']
             # print(f'{i}字段的clss属性:', field_type)
             if 'mini-combobox' in field_type:
                 query_page.list_combobox(field_id, j)
@@ -87,26 +88,28 @@ class EditPageNew:
             raise ValueError('没有查询到数据')
         else:
             self.base.list_table.choose_row01()
+        print(f'【{pop_name}】字段选择完成')
         query_page.footer_button(pop_name, '确定')
         logging.info(f'p_iframe= {p_iframe}')
         self.base.switch_target_iframe(targets, p_iframe)
 
     # 编辑页文本框输入
     def edit_text(self, field_id, text):
-        element = self.edit_page.edit_input_box(field_id)
+        element = self.edit_input_box.input_box(field_id)
         self.new_driver.element_send_keys(element, text)
 
     def edit_textarea(self, field_id, text):
-        element = self.edit_page.edit_textarea_box(field_id)
+        element = self.edit_input_box.textarea_box(field_id)
         self.new_driver.element_send_keys(element, text)
 
     def get_is_popup(self, field_id):
         #点击按钮
         self.edit_input_box.input_box_button(field_id)
-        time.sleep(0.1)
+        time.sleep(0.2)
         #获取元素属性
         properties= self.edit_input_box.is_popup(field_id)
-        if 'mini-buttonedit-popup' in properties:
+        print(f'properties属性为：{properties}')
+        if 'mini-buttonedit-popup' in properties['class']:
             print('下拉选择框')
             return True
         else:
@@ -124,20 +127,19 @@ class EditPageNew:
             self.base.drag_list_table.choose_row01_new()
             self.base.switch_to_edit_iframe()
 
-
     def edit_combotree(self, field_id, text):
-        if self.get_popup_num(field_id):
+        if self.get_is_popup(field_id):
             self.base.dropdown_treetable.combotree_choose(text)
 
     # 下拉弹出框
-    def edit_drag_combobox(self, field_id, text):
-        self.edit_page.edit_down_button(field_id)
-        self.webdriver.switch_to.default_content()
-        button_d = self.base.button_dragwindow
-        element = button_d.textbox()
-        self.new_driver.element_send_keys(element, text)
-        self.base.drag_list_table.choose_row01_new()
-        self.base.switch_to_edit_iframe()
+    # def edit_drag_combobox(self, field_id, text):
+    #     self.edit_page.edit_down_button(field_id)
+    #     self.webdriver.switch_to.default_content()
+    #     button_d = self.base.button_dragwindow
+    #     element = button_d.textbox()
+    #     self.new_driver.element_send_keys(element, text)
+    #     self.base.drag_list_table.choose_row01_new()
+    #     self.base.switch_to_edit_iframe()
 
     def edit_checkbox(self):
         print('😊功能开发中', self.edit_page)
@@ -168,12 +170,12 @@ class EditPageNew:
         for i in field_name:
             field_id = self.data[i]['ID']
             # print(field_id)
-            class_element= self.edit_page.input_box_properties(field_id)['class']
+            class_element= self.edit_input_box.input_box_properties(field_id)['class']
             if 'mini-textarea' in class_element:
-                text = self.edit_page.get_textarea_text(field_id)
+                text = self.edit_input_box.get_textarea_text(field_id)
                 text_new[i] = text
             else:
-                text = self.edit_page.get_input_text(field_id)
+                text = self.edit_input_box.get_input_text(field_id)
                 text_new[i] = text
         return text_new
 
@@ -184,7 +186,7 @@ class EditPageNew:
         for i, j in query_data.items():
             new_dict = {i: j}
             # print(new_dict)
-            self.base.iframe.edit_button('保存')
+            self.base.edit_button_class.button('保存')
             error_msg = self.base.tip_message()
             # print(f'必填校验结果为：{error_msg}')
             results.append(error_msg)
@@ -197,7 +199,7 @@ class EditPageNew:
     #新增保存获取必填信息
     def edit_process_new(self,**query_data):
         results = []
-        self.base.iframe.edit_button('保存')
+        self.base.edit_button_class.buttons('保存')
         error_msg = self.base.tip_message()
         # print(f'必填校验结果为：{error_msg}')
         results.append(error_msg)
@@ -206,7 +208,7 @@ class EditPageNew:
         for i, j in query_data.items():
             new_dict = {i: j}
             # print(new_dict)
-            self.base.iframe.edit_button('保存')
+            self.base.edit_button_class.buttons('保存')
             error_msg = self.base.tip_message()
             # print(f'必填校验结果为：{error_msg}')
             results.append(error_msg)

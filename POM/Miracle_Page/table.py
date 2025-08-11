@@ -12,7 +12,7 @@ from log.Log_Configuration import configure_logging
 
 configure_logging()
 class TableNew:
-    def __init__(self, webdriver, parent_element):
+    def __init__(self, webdriver, parent_element=None):
         self.webdriver = webdriver
         self.new_driver = Find(webdriver)
         self.parent_element = parent_element
@@ -34,9 +34,18 @@ class TableNew:
         if tbody_element is None:
             logging.warning(f"未能找到元素: {xpath}")
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 tbody_element 元素")
         logging.info(f"tbody_element 属性：{all_attributes(tbody_element)}")
         return tbody_element
+
+    #最后一个tr是按钮栏
+    def button_tr(self):
+        xpath = './/tr[last()]'
+        button_tr_element = self.new_driver.find_e(By.XPATH, xpath, self.tbody())
+        if button_tr_element is None:
+            logging.warning(f"未能找到元素: {xpath}")
+            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+        logging.info(f"button_tr_element 属性：{all_attributes(button_tr_element)}")
+        return button_tr_element
 
     '''
     用于下拉树table（class="mini-grid-table"）
@@ -239,27 +248,27 @@ class TableNew:
 
 
     # 获取文本框  class="mini-buttonedit-border"  class="mini-textbox-border"
-    def list_textbox(self, field_id):
-        xpath = f'.//span[@id="{field_id}"]//input'
-        textbox_element = self.new_driver.find_e(By.XPATH, xpath, self.table())
-        # logging.info(f"textbox_element：{field_id}是否可见：{textbox_element.is_displayed()}")
-        # logging.info(f"textbox_element：{field_id}是否可用：{textbox_element.is_enabled()}")
-        if textbox_element is None:
-            logging.warning(f"textbox_element方法未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"textbox_element 属性: {all_attributes(textbox_element)}")
-        return textbox_element
+    # def list_textbox(self, field_id):
+    #     xpath = f'.//span[@id="{field_id}"]//input'
+    #     textbox_element = self.new_driver.find_e(By.XPATH, xpath, self.table())
+    #     # logging.info(f"textbox_element：{field_id}是否可见：{textbox_element.is_displayed()}")
+    #     # logging.info(f"textbox_element：{field_id}是否可用：{textbox_element.is_enabled()}")
+    #     if textbox_element is None:
+    #         logging.warning(f"textbox_element方法未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"textbox_element 属性: {all_attributes(textbox_element)}")
+    #     return textbox_element
 
     # 获取这个输入框的属性
-    def input_box_properties(self,field_id):
-        xpath = f'.//span[@id="{field_id}"]'
-        input_box_properties_element = self.new_driver.find_e(By.XPATH, xpath, self.tbody())
-        if input_box_properties_element is None:
-            logging.warning(f"input_box_properties方法未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 input_box_properties_element 元素")
-        logging.info(f"input_box_properties_element 属性: {all_attributes(input_box_properties_element)}")
-        return all_attributes(input_box_properties_element)
+    # def input_box_properties(self,field_id):
+    #     xpath = f'.//span[@id="{field_id}"]'
+    #     input_box_properties_element = self.new_driver.find_e(By.XPATH, xpath, self.tbody())
+    #     if input_box_properties_element is None:
+    #         logging.warning(f"input_box_properties方法未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到 input_box_properties_element 元素")
+    #     logging.info(f"input_box_properties_element 属性: {all_attributes(input_box_properties_element)}")
+    #     return all_attributes(input_box_properties_element)
 
     '''
     移动元素用
@@ -307,15 +316,15 @@ class TableNew:
     table  id="edit-form" 保存按钮
     '''
     # 按钮
-    def table_button(self):
-        xpath = f'.//a[@class="mini-button mini-button-success"]'
-        edit_form_element = self.new_driver.find_e(By.XPATH, xpath, self.tbody())
-        if edit_form_element is None:
-            logging.warning(f"未能找到edit_form元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到edit_form元素")
-        logging.info(f"edit_form属性：{edit_form_element.get_attribute('class')}")
-        logging.info(f"edit_form属性：{edit_form_element.get_attribute('id')}")
-        edit_form_element.click()
+    # def table_button(self):
+    #     xpath = f'.//a[@class="mini-button mini-button-success"]'
+    #     edit_form_element = self.new_driver.find_e(By.XPATH, xpath, self.tbody())
+    #     if edit_form_element is None:
+    #         logging.warning(f"未能找到edit_form元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到edit_form元素")
+    #     logging.info(f"edit_form属性：{edit_form_element.get_attribute('class')}")
+    #     logging.info(f"edit_form属性：{edit_form_element.get_attribute('id')}")
+    #     edit_form_element.click()
 
 

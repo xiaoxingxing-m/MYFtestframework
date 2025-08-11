@@ -32,7 +32,7 @@ print(base.list_form.data_count())
 # json_path = 'D:\pycharm\MYFtestframework\JSON\JSON_page2\考勤\工作日志.json'
 # query_page = QueryPage(driver,json_path)
 # query_page.list_text('jxId','JX00554B0250600055')
-# base.list_form.list_button('查询')
+# base.list_form.list_button_class('查询')
 
 #获取页面数据
 # print(base.list_form.get_list_data())
@@ -53,7 +53,7 @@ print(base.list_form.data_count())
 '''
 #
 # base.switch_to_module_iframe('运用管理,调度综合管理,扣修管理,车统-23')
-# base.list_form.list_button('新增')
+# base.list_form.list_button_class('新增')
 # base.switch_to_edit_iframe()
 # #获取编辑页的按钮
 # print('编辑页按钮为：',base.iframe.edit_button_text())
@@ -64,7 +64,7 @@ print(base.list_form.data_count())
 #
 # #输入数据，并获取提示框信息
 # edit_page.edit_text('tId','01234')
-# base.iframe.edit_button('保存')
+# base.iframe.edit_button_class('保存')
 #
 # #获取提示框信息，点击提示框按钮
 # print('提示框信息为：',edit_page.edit_pop_message())
@@ -96,7 +96,7 @@ json_path = 'D:\pycharm\MYFtestframework\JSON\JSON_page2\考勤\工作日志.jso
 query_page = QueryPage(driver,json_path)
 query_page.list_combobox('tKindId','CA,GW')
 time.sleep(1)
-base.list_form.list_button('查询')
+base.list_form.list_button_class('查询')
 time.sleep(3)
 '''
 
@@ -110,12 +110,12 @@ base.switch_to_module_iframe('配属管理,客车封存,封存车管理')
 time.sleep(3)
 base.list_table.choose_row01_new()
 #获取提示信息
-base.list_form.list_button('上报')
+base.list_form.list_button_class('上报')
 print('点击上报后的提示信息为：'base.tip_message())
 
 
 base.switch_to_list_iframe()
-base.list_form.list_button('查看')
+base.list_form.list_button_class('查看')
 
 base.switch_to_edit_iframe()
 #获取编辑页的按钮和字段
@@ -135,7 +135,7 @@ print('封存车明细数据为：',base.list_form.get_list_data())
 
 base.switch_to_module_iframe('配属管理,客车新造,新配属交付')
 base.list_table.choose_row01()
-base.list_form.list_button('上报')
+base.list_form.list_button_class('上报')
 print('弹出框提示信息为：',base.drag_message(is_default=False))
 base.drag_message(button_name='取消',is_default=False)
 time.sleep(2)
@@ -153,7 +153,7 @@ time.sleep(1)
 print('列表页按钮权限为：',base.list_form.list_button_text())
 print('列表页按数据总数为：',base.list_form.data_count())
 
-base.list_form.list_button('查看')
+base.list_form.list_button_class('查看')
 print('不选择数据，点击查看的提示信息为',base.drag_message(is_default=False))
 time.sleep(2)
 #返回首页，演示switch_target_iframe功能
@@ -198,7 +198,7 @@ LayoutBorder
 *****************************************************************
 
 base.switch_to_module_iframe('运用管理,借用管理,借用情况查询,成组借用查询')
-base.list_form.list_button('查询')
+base.list_form.list_button_class('查询')
 time.sleep(1)
 list_form= base.iframe.list_form()
 element = base.list_table.row01_element()

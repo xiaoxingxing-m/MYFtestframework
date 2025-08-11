@@ -1,1 +1,0 @@
-{"name": "test_scrap_edit[case1]", "status": "passed", "description": "\n        主表编辑功能\n        ", "parameters": [{"name": "case", "value": "{'设备编号': {'设备编号': '724020001SX'}}"}], "start": 1753774067527, "stop": 1753774081025, "uuid": "da4736a7-d318-4d23-bbfc-4218144c17f6", "testCaseId": "79b99302bf8e2755a1a39dfb41bc89a3", "fullName": "test001.TestWoXj#test_scrap_edit"}

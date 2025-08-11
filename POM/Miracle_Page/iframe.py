@@ -173,40 +173,40 @@ class IframeNew:
 
     '''
 
-    @time_decorator
-    def edit_button(self, button_name):
-        # xpath = f'.//span[@class="mini-button-text  mini-button-icon-text " and text() = "{button_name}"]'
-        xpath = f'.//span[contains(@class,"mini-button-text") and text() = "{button_name}"]'
-        edit_button_element = self.new_driver.find_e(By.XPATH, xpath, self.edit_toolbar())
-        if edit_button_element is None:
-            logging.warning(f"edit_button方法未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 menu_element 元素")
-        logging.info(f"edit_button_element属性：{edit_button_element.get_attribute('class')}")
-        logging.info(f"edit_button_element属性：{edit_button_element.get_attribute('id')}")
-        edit_button_element.click()
+    # @time_decorator
+    # def edit_button_class(self, button_name):
+    #     # xpath = f'.//span[@class="mini-button-text  mini-button-icon-text " and text() = "{button_name}"]'
+    #     xpath = f'.//span[contains(@class,"mini-button-text") and text() = "{button_name}"]'
+    #     edit_button_element = self.new_driver.find_e(By.XPATH, xpath, self.edit_toolbar())
+    #     if edit_button_element is None:
+    #         logging.warning(f"edit_button方法未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到 menu_element 元素")
+    #     logging.info(f"edit_button_element属性：{edit_button_element.get_attribute('class')}")
+    #     logging.info(f"edit_button_element属性：{edit_button_element.get_attribute('id')}")
+    #     edit_button_element.click()
 
-    @time_decorator
-    def edit_button_text(self):
-        xpath = './/a'
-        # list_button_text_element = self.new_driver.find_e(By.XPATH, xpath, self.edit_toolbar())
-        list_button_text_element = self.edit_toolbar().find_elements(By.XPATH, xpath)
-        a = []
-        for i in list_button_text_element:
-            title = i.get_attribute("title")
-            text = i.text
-            # print(f'title = {title}')
-            # print(f'text = {text}')
-            # print('*'*100)
-            if text and text != ' ':
-                a.append(text)
-            elif title:
-                a.append(title)
-            # if title:  # 如果有 title 属性，则添加
-            #     a.append(title)
-            # elif text:  # 如果 title 为空但 text 不为空，则添加 text
-            #     a.append(text)
-        return a
+    # @time_decorator
+    # def edit_button_text(self):
+    #     xpath = './/a'
+    #     # list_button_text_element = self.new_driver.find_e(By.XPATH, xpath, self.edit_toolbar())
+    #     list_button_text_element = self.edit_toolbar().find_elements(By.XPATH, xpath)
+    #     a = []
+    #     for i in list_button_text_element:
+    #         title = i.get_attribute("title")
+    #         text = i.text
+    #         # print(f'title = {title}')
+    #         # print(f'text = {text}')
+    #         # print('*'*100)
+    #         if text and text != ' ':
+    #             a.append(text)
+    #         elif title:
+    #             a.append(title)
+    #         # if title:  # 如果有 title 属性，则添加
+    #         #     a.append(title)
+    #         # elif text:  # 如果 title 为空但 text 不为空，则添加 text
+    #         #     a.append(text)
+    #     return a
 
     # def mini_popups(self): #可以舍弃了，使用mini_shadow进行判断
     #     xpath = '//div[@class="mini-popup" and not(contains(@style, "display: none"))]'

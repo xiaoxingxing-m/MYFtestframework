@@ -55,7 +55,6 @@ class InputBox:
         logging.info(f"is_popup_element 属性: {all_attributes(is_popup_element)}")
         return all_attributes(is_popup_element)
 
-
     # 获取输入框的值
     def get_input_text(self, field_id):
         xpath = f'.//span[@id="{field_id}"]'

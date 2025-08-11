@@ -48,7 +48,7 @@ class QueryPage:
     # 移动到对应的输入框
 
     def list_text(self, field_id, text):
-        element = self.base.query_box_table.list_textbox(field_id)
+        element = self.base.query_input_class.input_box(field_id)
         self.new_driver.element_send_keys(element, text)
 
     # 下拉选择框 直接选择，不是输入后选择
@@ -96,7 +96,7 @@ class QueryPage:
             single_dict = {key: value}
             # print(f'single_dict属性为{single_dict}')
             self.list_input(targets, **single_dict)
-            self.base.list_form.list_button('查询')
+            self.base.list_button_class.button('查询')
             self.base.list_form.load_data()
             data = self.base.list_form.get_list_data()
             data_new = [i[2:] for i in data]
@@ -111,7 +111,7 @@ class QueryPage:
             single_dict = {key: value}
             # print(f'single_dict属性为{single_dict}')
             self.list_input(targets, **single_dict)
-        self.base.list_form.list_button('查询')
+        self.base.list_form.list_button_class('查询')
         counts = self.base.list_form.data_count()
         results.append(counts)
         self.base.list_form.reset_query()
@@ -124,7 +124,7 @@ class QueryPage:
             for key, value in i .items():
                 single_dict = {key: value}
                 self.list_input(targets, **single_dict)
-            self.base.list_form.list_button('查询')
+            self.base.list_form.list_button_class('查询')
             counts = self.base.list_form.data_count()
             results.append(counts)
             self.base.list_form.reset_query()
@@ -135,7 +135,7 @@ class QueryPage:
         for i, j in query_data.items():
             field_id = self.data[i]['ID']
             self.base.query_box_table.move_to_element(field_id)
-            field_type = self.base.query_box_table.input_box_properties(field_id)['class']
+            field_type = self.base.query_input_class.input_box_properties(field_id)['class']
             # print(f'{i}字段的clss属性:', field_type)
             if 'mini-combobox' in field_type:
                 self.list_combobox(field_id, j)
@@ -159,7 +159,7 @@ class QueryPage:
             field_id = field_attributes[i]['ID']
             # field_id = self.data[i]['ID']
             self.base.query_box_table.move_to_element(field_id)
-            field_type = self.base.query_box_table.input_box_properties(field_id)['class']
+            field_type = self.base.query_input_class.input_box_properties(field_id)['class']
             # print(f'{i}字段的clss属性:', field_type)
             if 'mini-combobox' in field_type:
                 self.list_combobox(field_id, j)
@@ -229,7 +229,7 @@ class QueryPage:
         self.webdriver.switch_to.default_content()
         logging.info('已经切换回主iframe')
         logging.info(f'当前输入的按钮为：{button_name}')
-        dra_win = self.base.pop_dragwindow(pop_name)
+        dra_win = self.base.pop_dragwindow(pop_name).f
         body_frame = dra_win.footer_button(button_name)
         body_frame.click()
 
@@ -260,7 +260,7 @@ class QueryPage:
     def delete_process(self,targets, **query_data):
         try:
             self.list_input(targets,**query_data)
-            self.base.list_form.list_button('查询')
+            self.base.list_form.list_button_class('查询')
             count = self.base.list_form.data_count()
             try:
                 self.base.list_table.choose_row01()
@@ -268,7 +268,7 @@ class QueryPage:
                 print('没有找到数据')
                 logging.error(f'没有找到数据，请检查输入数据是否正确！')
                 logging.error(f'错误信息为：{e}')
-            self.base.list_form.list_button('删除')
+            self.base.list_form.list_button_class('删除')
             self.webdriver.switch_to.default_content()
             self.drag_message('确定')
             # self.base.switch_target_page(targets)
@@ -281,14 +281,14 @@ class QueryPage:
     def not_delete_process(self, targets, **query_data):
         try:
             self.list_input(targets, **query_data)
-            self.base.list_form.list_button('查询')
+            self.base.list_form.list_button_class('查询')
             count = self.base.list_form.data_count()
             try:
                 self.base.list_table.choose_row01()
             except Exception as e:
                 logging.error(f'没有找到数据，请检查输入查询条件是否正确！')
                 logging.error(f'错误信息为：{e}')
-            self.base.list_form.list_button('删除')
+            self.base.list_form.list_button_class('删除')
             msg = self.base.tip_message()
             return msg, count
         except Exception as e:
@@ -360,7 +360,7 @@ class QueryPage:
     #             self.pop_input(field_id, new_field, targets, p_iframe=None, **j)
     #         else:
     #             self.list_text(field_id, j)
-    #     self.base.list_form.list_button('查询')
+    #     self.base.list_form.list_button_class('查询')
 
     # def list_pop_message(self, button_name=None):
     #     self.switch_to_main_page()

@@ -91,7 +91,7 @@ class BaseProcess(BasePageOperation):
     #             self.edit_form.combobox_button(i)
     #             self.input_choose_tree(j)
     #     # time.sleep(1)
-    #     self.edit_form.edit_button('搜索')
+    #     self.edit_form.edit_button_class('搜索')
     #
     # def query_process01(self, **query_data):
     #     fields = self.fields
@@ -111,8 +111,8 @@ class BaseProcess(BasePageOperation):
     #             self.edit_form.combobox_button(i)
     #             self.input_choose_tree(j)
     #         # time.sleep(1)
-    #         self.edit_form.edit_button('搜索')
-    #         self.edit_form.edit_button('重置')
+    #         self.edit_form.edit_button_class('搜索')
+    #         self.edit_form.edit_button_class('重置')
     #         data = self.get_all_data()
     #         # print(data)
     #         all_data.append(data)

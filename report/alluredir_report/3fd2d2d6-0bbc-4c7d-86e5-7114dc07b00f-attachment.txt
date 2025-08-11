@@ -1,5 +1,0 @@
-[32mINFO    [0m root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
-[32mINFO    [0m root:decorator.py:13 Function：find_user took 4.0572 seconds to execute
-[32mINFO    [0m root:main_fit.py:120 当前 mf.menuStyle 的值: bt-left
-[32mINFO    [0m root:main_fit.py:134 当前页面的menu_style为bt-left
-[32mINFO    [0m root:Base_page_operation.py:193 已经切换回主iframe

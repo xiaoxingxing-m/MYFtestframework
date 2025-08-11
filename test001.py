@@ -1,16 +1,14 @@
 import time
+
 import pytest
 from selenium.webdriver import ActionChains
 
-from selenium.webdriver.common.actions.action_builder import ActionBuilder
 from POM.Base.Base_assertion import Assertion
 from POM.Base.Base_page_operation import BasePageOperation
-from POM.Base.edit_page_operation import EditPage
-from POM.Base.list_page_operation import QueryPage
+from POM.Base.edit_page_operation2 import EditPageNew
+from POM.Base.query_page_operation2 import QueryPageNew
 from POM.Miracle_Page.log import LoginPageNew
-from POM.project.BaseAsset import Asset
-from POM.project.BaseUser import User
-from commons.utils import load_json, connect_oracle, find_user
+from commons.utils import load_json, connect_oracle, connect_oracle_new
 
 '''
 断言：预期结果==实际结果（不要写反了）expected_results==actual_results  assert actual_results == expected_results
@@ -27,9 +25,9 @@ page = self.enter_module(login_driver_new, dept_id, role)
 '''
 
 
-class TestWoXj:
-    q_json_path = 'D:\pycharm\MYFtestframework\JSON\JSON_page\巡检工单\巡检工单.json'
-    e_json_path = 'D:\pycharm\MYFtestframework\JSON\JSON_page\巡检工单\巡检工单_编辑页.json'
+class TestAsset:
+    json_path = r'D:\pycharm\MYFtestframework\JSON\JSON_page\设备基础管理\生产设备总账.json'
+    json_path2 = r'D:\pycharm\MYFtestframework\JSON\JSON_page\配件更换记录\配件更换记录.json'
 
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
@@ -37,68 +35,38 @@ class TestWoXj:
         login.json_login(dept_id, role, log_name)
         time.sleep(1)
         page = BasePageOperation(driver_fixture)
-        page.switch_to_module_iframe('设备日常管理,设备巡检工单')
+        page.switch_to_module_iframe('设备基础管理,设备台账,生产设备总台账')
         return page
 
-    # @pytest.mark.parametrize("case,asset_uid",
-    #                          [({'实际巡检人': {"登录名": '=陈建清'}, '设备编号': {"设备编号": '791990006YL'}},
-    #                           'D4BA8E38397250AFE0532A5B10AC0EDB'),
-    #                          ({'实际巡检人': {"登录名": '=陈建清'}, '设备编号': {"设备编号": '266060001SX'}},
-    #                           'E941AE1D523190B6E055C735AE381A3E')]
-    #                          )
-    def test_scrap_edit(self, login_driver_new):
+    @pytest.mark.parametrize('case,expected_results_sql', [
+        ['015990002CZ', {'asset_id': 'FF159C1835ED401584A2D900FDD4D6CE'}],
+        ['791020002CZ', {'asset_id': '6399DCA8D1AD4204A2A6F087F2BA1CCA'}],
+        ['425020031CZ', {'asset_id': '0C00CB4F78884AC7962080A0D2DCB301'}]])
+    def test_asset_edit_subtable_Workorder_permission(self, login_driver_new, case, expected_results_sql):
         """
-        主表编辑功能
-        选择的设备 巡检周期为一天的
+        子表【维修记录】 数据权限问题
         """
-        page = self.enter_module(login_driver_new, '0605004', '维修工')
-        # count = page.list_form.data_count()
-        time.sleep(0.2)
-        print(page.list_button.buttons())
-        page.list_button.button('新增')
-        page.switch_to_edit_iframe()
-        print(page.edit_button.buttons())
-        page.edit_button.button('保存')
-        time.sleep(2)
-        # page.list_form.list_button('新增')
-        # page.switch_to_edit_iframe()
-        # edit_page = EditPage(login_driver_new, self.e_json_path, '编辑')
-        # read_field = edit_page.get_only_read_text('工单类型', '工单状态', '操作方式', '临修类型')
-        # assert '巡检' == read_field['工单类型']
-        # assert '待巡检' == read_field['工单状态']
-        # assert '电脑端' == read_field['操作方式']
-        # assert '生产外临修' == read_field['临修类型']
-        # edit_page.edit_input(**case)
-        # page.iframe.edit_button('保存')
-        # read_field2 = edit_page.get_only_read_text('设备名称', '规格型号', '设备类型', '管理类型',
-        #                                            '设备状态', '使用分公司', '所处车间', '所处班组',
-        #                                            '所处具体位置',
-        #                                            '维修分公司', '维修车间', '维修班组', '操作工', '维修工', '检修标准')
-        # # print(f'只读字段：{read_field2}')
-        # # 通过Asset类获取设备信息
-        # asset_info = case['设备编号']['设备编号']
-        # asset_info = Asset(asset_info).get_asset_info()
-        # # 由于字段名称不同，需要重新组成字典
-        #
-        # # print(f'设备信息：{new_dict}')
-        # for i, j in read_field2.items():
-        #     assert asset_info[i] == j
-        # msg = page.tip_message()
-        # assert '已保存' == msg
-        # # 因为获取msg已经返回主页面，需要先返回弹出框，然后关闭页面
-        # page.switch_to_edit_iframe()
-        # page.iframe.edit_button('关闭')
-        # page.switch_to_list_iframe()
-        # page.list_form.list_button('查询')
-        # count_new = page.list_form.data_count()
-        # assert count_new - count == 1
-        # # 与数据库ast_asset_usage_status表中上一次巡检时间，下一次巡检时间是否发生变化
-        # from datetime import datetime, timedelta
-        # current_datetime = datetime.now() # 获取当前日期
-        # current_date_str = current_datetime.strftime("%Y-%m-%d")  # 格式化为字符串用于比较
-        # next_day = current_datetime + timedelta(days=1)# 计算第二天（巡检周期是一天，下一次巡检日期）
-        # next_day_str = next_day.strftime("%Y-%m-%d")  # 格式化为字符串用于比较
-        # sql = f"select to_char(a.lately_xj_date,'yyyy-mm-dd'),to_char(a.next_xj_date,'yyyy-mm-dd') from ast_asset_usage_status a where asset_uid = '{asset_uid}'"
-        # with connect_oracle(sql) as conn:
-        #     assert conn[0][0] == current_date_str
-        #     assert conn[0][1] == next_day_str
+        page = self.enter_module(login_driver_new, "050S", "分公司设备管理员")
+        query_page = QueryPageNew(login_driver_new, TestAsset.json_path)
+        query_page.list_input(['list'], 设备编号=case)
+        page.list_button_class.button('查询')
+        element = page.list_table.row01_element()
+        # 创建 ActionChains 实例并执行双击操作
+        actions = ActionChains(login_driver_new)
+        actions.double_click(element).perform()
+        page.switch_to_drag_iframe()
+        # 切换到右侧编辑页
+        page.edit_tabs.click_tabs('作业记录')
+        page.switch_to_main_tabs_iframe()
+        page.foot_tabs.click_tabs('维修记录')
+        page.switch_to_foot_tabs_iframe()
+        actual_results = page.list_form.get_list_data()
+        actual_result = [i[2:] for i in actual_results]
+        print('实际结果', actual_result)
+        sql_file = r'D:\pycharm\MYFtestframework\\assertion_sql\设备台账\作业记录-维修记录数据权限3sql'
+        parameterization = expected_results_sql
+        expected_results = Assertion.assertion_list(sql_file, parameterization=parameterization)
+        print('预期结果', expected_results)
+        for i, j in zip(sorted(actual_result), sorted(expected_results)):
+            for i1, i2 in zip(i, j):
+                assert sorted(i1) == sorted(i2)

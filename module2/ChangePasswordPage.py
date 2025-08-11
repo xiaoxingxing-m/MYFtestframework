@@ -7,7 +7,6 @@ from POM.Base.Base_page_operation import BasePageOperation
 from POM.Miracle_Page.table import TableNew
 
 
-
 class ChangePassword(BasePageOperation):
     # 将鼠标悬浮到登录名处
     element = (By.XPATH, '//*[@id="user-text"]')
@@ -17,7 +16,7 @@ class ChangePassword(BasePageOperation):
     def __init__(self, webdriver):
         super().__init__(webdriver)
 
-    def change_password(self,query_data):
+    def change_password(self, query_data):
         # 将鼠标悬浮到人名处
         element1 = self.new_driver.find_e(*self.element)
         ActionChains(self.webdriver).move_to_element(element1).perform()
@@ -26,12 +25,10 @@ class ChangePassword(BasePageOperation):
         # 切换到修改密码弹出框iframe
         self.switch_to_drag_iframe()
         logging.info('已经切换到修改口令弹出框')
-        edit_dict = {'原密码': {'ID':'oldPwd'},'新密码': {'ID':'newPwd'},'密码确认': {'ID':'newRePwd'}}
-        table = TableNew(self.webdriver, parent_element=None)
+        edit_dict = {'原密码': {'ID': 'oldPwd'}, '新密码': {'ID': 'newPwd'}, '密码确认': {'ID': 'newRePwd'}}
         for i, j in query_data.items():
-            element = table.list_textbox(edit_dict[i]['ID'])
+            element = self.table_input_class.input_box(edit_dict[i]['ID'])
             self.new_driver.element_send_keys(element, j)
-        table.table_button()
-        # tip_msg = TipMessageNew(self.webdriver)
+        self.table_button_class.button('保存')
         msg = self.tip_message()
         return msg

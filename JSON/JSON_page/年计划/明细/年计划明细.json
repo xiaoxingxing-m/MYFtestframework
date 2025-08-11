@@ -4,7 +4,7 @@
   },
   "设备编号": {
     "ID": "assetNum",
-    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\设备基础管理\\生产设备总账.json"
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page\\设备基础管理\\生产设备总账.json"
   },
   "设备名称": {
     "ID": "assetName"
