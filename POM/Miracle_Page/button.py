@@ -73,3 +73,14 @@ class Button:
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
         logging.info(f"reset_2_button 属性: {all_attributes(reset_2_button_element)}")
         reset_2_button_element.click()
+
+    # 上传数据按钮
+    def upload_files(self, file_path):
+        xpath = './/input[@id="select-file"]'
+        upload_element = self.new_driver.find_e(By.XPATH, xpath, self.start)
+        if upload_element is None:
+            logging.warning(f"upload_element方法未能找到元素: {xpath}")
+            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+        logging.info(f"成功获取到upload_element元素")
+        logging.info(f"upload_element 属性: {all_attributes(upload_element)}")
+        upload_element.send_keys(file_path)

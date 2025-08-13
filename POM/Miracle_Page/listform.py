@@ -257,54 +257,54 @@ class ListFormNew:
     上面是元素，下面是操作
     '''
 
-    # 列表页按钮
-    def list_button(self, module_name):
-        xpath = f'.//span[@class="mini-button-text  mini-button-icon-text " and text() = "{module_name}"]'
-        list_button_element = self.new_driver.find_e(By.XPATH, xpath, self.toolbar_button())
-        if list_button_element is None:
-            logging.warning(f"list_button方法未能找到元素: {xpath}")
-            raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f"成功获取到 list_button_element 元素")
-        logging.info(f"list_button_element 属性: {all_attributes(list_button_element)}")
-        list_button_element.click()
-
-    # 针对图片+文字按钮 没有文字的
-    def list_button_new(self, module_name, pic=False):
-        if not pic:
-            xpath = f'.//span[@class="mini-button-text  mini-button-icon-text " and text() = "{module_name}"]'
-            list_button_element = self.new_driver.find_e(By.XPATH, xpath, self.toolbar_button())
-            if list_button_element is None:
-                logging.warning(f"list_button方法未能找到元素: {xpath}")
-                raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-            logging.info(f"成功获取到 list_button_element 元素")
-            logging.info(f"list_button_element 属性: {all_attributes(list_button_element)}")
-            list_button_element.click()
-        else:
-            xpath = f'.//a[@title="{module_name}"]'
-            list_button_element = self.new_driver.find_e(By.XPATH, xpath, self.toolbar_button())
-            logging.info(f"成功获取到 list_button_element 元素")
-            logging.info(f"list_button_element 属性: {all_attributes(list_button_element)}")
-            list_button_element.click()
-
-    def list_button_text(self):
-        xpath = './/a[contains(@class, "mini-button")]'
-        list_button_text_element = self.toolbar_button().find_elements(By.XPATH, xpath)
-        a = []
-        for i in list_button_text_element:
-            title = i.get_attribute("title")
-            text = i.text
-            # print(f'title = {title}')
-            # print(f'text = {text}')
-            # print('*'*100)
-            if text and text != ' ':
-                a.append(text)
-            elif title:
-                a.append(title)
-            # if title:  # 如果有 title 属性，则添加
-            #     a.append(title)
-            # elif text:  # 如果 title 为空但 text 不为空，则添加 text
-            #     a.append(text)
-        return a
+    # # 列表页按钮
+    # def list_button(self, module_name):
+    #     xpath = f'.//span[@class="mini-button-text  mini-button-icon-text " and text() = "{module_name}"]'
+    #     list_button_element = self.new_driver.find_e(By.XPATH, xpath, self.toolbar_button())
+    #     if list_button_element is None:
+    #         logging.warning(f"list_button方法未能找到元素: {xpath}")
+    #         raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #     logging.info(f"成功获取到 list_button_element 元素")
+    #     logging.info(f"list_button_element 属性: {all_attributes(list_button_element)}")
+    #     list_button_element.click()
+    #
+    # # 针对图片+文字按钮 没有文字的
+    # def list_button_new(self, module_name, pic=False):
+    #     if not pic:
+    #         xpath = f'.//span[@class="mini-button-text  mini-button-icon-text " and text() = "{module_name}"]'
+    #         list_button_element = self.new_driver.find_e(By.XPATH, xpath, self.toolbar_button())
+    #         if list_button_element is None:
+    #             logging.warning(f"list_button方法未能找到元素: {xpath}")
+    #             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
+    #         logging.info(f"成功获取到 list_button_element 元素")
+    #         logging.info(f"list_button_element 属性: {all_attributes(list_button_element)}")
+    #         list_button_element.click()
+    #     else:
+    #         xpath = f'.//a[@title="{module_name}"]'
+    #         list_button_element = self.new_driver.find_e(By.XPATH, xpath, self.toolbar_button())
+    #         logging.info(f"成功获取到 list_button_element 元素")
+    #         logging.info(f"list_button_element 属性: {all_attributes(list_button_element)}")
+    #         list_button_element.click()
+    #
+    # def list_button_text(self):
+    #     xpath = './/a[contains(@class, "mini-button")]'
+    #     list_button_text_element = self.toolbar_button().find_elements(By.XPATH, xpath)
+    #     a = []
+    #     for i in list_button_text_element:
+    #         title = i.get_attribute("title")
+    #         text = i.text
+    #         # print(f'title = {title}')
+    #         # print(f'text = {text}')
+    #         # print('*'*100)
+    #         if text and text != ' ':
+    #             a.append(text)
+    #         elif title:
+    #             a.append(title)
+    #         # if title:  # 如果有 title 属性，则添加
+    #         #     a.append(title)
+    #         # elif text:  # 如果 title 为空但 text 不为空，则添加 text
+    #         #     a.append(text)
+    #     return a
 
     # 显示数据总数
     def data_count(self):

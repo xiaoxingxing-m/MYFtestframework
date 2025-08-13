@@ -22,7 +22,7 @@ def test_scrap_edit_required(login_driver_new, case, expected_results):
     time.sleep(1)
     page = BasePageOperation(login_driver_new)
     page.switch_to_module_iframe('设备基础管理,封存设备报废')
-    page.list_form.list_button('新增')
+    page.list_form.list_button_class('新增')
     page.switch_to_edit_iframe()
     json_path = 'D:\pycharm\MYFtestframework\JSON\JSON_page\封存设备报废\主表.json'
     edit = EditPage(login_driver_new, json_path)

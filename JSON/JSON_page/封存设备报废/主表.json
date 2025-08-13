@@ -13,7 +13,7 @@
   },
   "申请人": {
     "ID": "createUserId",
-    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\人员弹出框.json"
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page\\基础弹框字典\\人员弹出框.json"
 
   },
   "审批状态": {
@@ -24,7 +24,7 @@
   },
   "申请部门": {
     "ID": "createDeptId",
-    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page2\\基础弹框字典\\单位弹出框.json"
+    "url": "D:\\pycharm\\MYFtestframework\\JSON\\JSON_page\\基础弹框字典\\单位弹出框.json"
   },
   "申请分公司": {
     "ID": "createStationId"

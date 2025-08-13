@@ -66,7 +66,7 @@ class TestWoXj:
         actual_results = query_page.list_process_counts_new(['list'], case)
         print(f'页面上显示的实际结果是：{actual_results}')
         sql = "select count(*) from wo_workorder w where w.istask = 0 and w.worktype = '巡检'"
-        expected_results = Assertion.query_assertion_new(sql, case2, is_sql_path=False)
+        expected_results = Assertion.query_assertion_counts(sql, case2, is_sql_path=False)
         print(f'数据库查询出来的预期结果是：{expected_results}')
         assert expected_results == actual_results
 
@@ -83,7 +83,7 @@ class TestWoXj:
         编辑页校验字段用例
         """
         page = self.enter_module(login_driver_new, '0605004', '维修工')
-        page.list_form.list_button('新增')
+        page.list_form.list_button_class('新增')
         page.switch_to_edit_iframe()
         actual_results = page.tabs_edit_form('编辑').edit_fields()
         print(f'页面显示的实际字段为：{actual_results}')
@@ -96,7 +96,7 @@ class TestWoXj:
         功能：编辑页不同角色的功能按钮
         """
         page = self.enter_module(login_driver_new, dept_id, role)
-        page.list_form.list_button('查看')
+        page.list_form.list_button_class('查看')
         page.switch_to_edit_iframe()
         actual_results = page.iframe.edit_button_text()
         assert actual_results == expected_results
@@ -112,7 +112,7 @@ class TestWoXj:
         """
         page = self.enter_module(login_driver_new, '0605004', '维修工')
         time.sleep(0.2)
-        page.list_form.list_button('新增')
+        page.list_form.list_button_class('新增')
         page.switch_to_edit_iframe()
         edit_page = EditPage(login_driver_new, self.e_json_path, '编辑')
         actual_result = edit_page.edit_process(**case)
@@ -134,7 +134,7 @@ class TestWoXj:
         page = self.enter_module(login_driver_new, '0605004', '维修工')
         count = page.list_form.data_count()
         time.sleep(0.2)
-        page.list_form.list_button('新增')
+        page.list_form.list_button_class('新增')
         page.switch_to_edit_iframe()
         edit_page = EditPage(login_driver_new, self.e_json_path, '编辑')
         read_field = edit_page.get_only_read_text('工单类型', '工单状态', '操作方式', '临修类型')
@@ -143,7 +143,7 @@ class TestWoXj:
         assert '电脑端' == read_field['操作方式']
         assert '生产外临修' == read_field['临修类型']
         edit_page.edit_input(**case)
-        page.iframe.edit_button('保存')
+        page.iframe.edit_button_class('保存')
         read_field2 = edit_page.get_only_read_text('设备名称', '规格型号', '设备类型', '管理类型',
                                                    '设备状态', '使用分公司', '所处车间', '所处班组',
                                                    '所处具体位置',
@@ -161,9 +161,9 @@ class TestWoXj:
         assert '已保存' == msg
         # 因为获取msg已经返回主页面，需要先返回弹出框，然后关闭页面
         page.switch_to_edit_iframe()
-        page.iframe.edit_button('关闭')
+        page.iframe.edit_button_class('关闭')
         page.switch_to_list_iframe()
-        page.list_form.list_button('查询')
+        page.list_form.list_button_class('查询')
         count_new = page.list_form.data_count()
         assert count_new - count == 1
         # 与数据库ast_asset_usage_status表中上一次巡检时间，下一次巡检时间是否发生变化

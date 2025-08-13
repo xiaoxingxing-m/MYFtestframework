@@ -96,7 +96,7 @@ INFO     root:iframe.py:41 edit_toolbar_element属性：edit-toolbar
 INFO     root:iframe.py:191 成功获取到 menu_element 元素
 INFO     root:iframe.py:192 edit_button_element属性：mini-button-text  mini-button-icon-text 
 INFO     root:iframe.py:193 edit_button_element属性：
-INFO     root:decorator.py:13 Function：edit_button took 0.9087 seconds to execute
+INFO     root:decorator.py:13 Function：edit_button_class took 0.9087 seconds to execute
 INFO     root:iframe.py:50 成功获取到mini_fit_element元素
 INFO     root:iframe.py:51 mini_fit_element属性：mini-fit
 INFO     root:iframe.py:151 edit_layout_element属性：mini-layout-2
@@ -278,7 +278,7 @@ INFO     root:iframe.py:41 edit_toolbar_element属性：edit-toolbar
 INFO     root:iframe.py:191 成功获取到 menu_element 元素
 INFO     root:iframe.py:192 edit_button_element属性：mini-button-text  mini-button-icon-text 
 INFO     root:iframe.py:193 edit_button_element属性：
-INFO     root:decorator.py:13 Function：edit_button took 0.1205 seconds to execute
+INFO     root:decorator.py:13 Function：edit_button_class took 0.1205 seconds to execute
 INFO     root:AssetSealedScrap.py:56 获取的field_id为：设备名称
 INFO     root:iframe.py:50 成功获取到mini_fit_element元素
 INFO     root:iframe.py:51 mini_fit_element属性：mini-fit

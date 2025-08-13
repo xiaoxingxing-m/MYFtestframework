@@ -55,7 +55,7 @@ INFO     root:iframe.py:43 edit_toolbar_element属性：edit-toolbar
 INFO     root:iframe.py:193 成功获取到 menu_element 元素
 INFO     root:iframe.py:194 edit_button_element属性：mini-button-text  mini-button-icon-text 
 INFO     root:iframe.py:195 edit_button_element属性：
-INFO     root:decorator.py:13 Function：edit_button took 0.4926 seconds to execute
+INFO     root:decorator.py:13 Function：edit_button_class took 0.4926 seconds to execute
 INFO     root:mini_tips.py:26 成功获取到mini-tips_element元素
 INFO     root:mini_tips.py:27 mini-tips_element属性：mini-tips mini-tips-danger
 INFO     root:mini_tips.py:28 返回switch_to.default_content
@@ -92,14 +92,14 @@ INFO     root:iframe.py:43 edit_toolbar_element属性：edit-toolbar
 INFO     root:iframe.py:193 成功获取到 menu_element 元素
 INFO     root:iframe.py:194 edit_button_element属性：mini-button-text  mini-button-icon-text 
 INFO     root:iframe.py:195 edit_button_element属性：
-INFO     root:decorator.py:13 Function：edit_button took 0.4529 seconds to execute
+INFO     root:decorator.py:13 Function：edit_button_class took 0.4529 seconds to execute
 INFO     root:iframe.py:41 成功获取到edit_toolbar_element元素
 INFO     root:iframe.py:42 edit_toolbar_element属性：mini-toolbar
 INFO     root:iframe.py:43 edit_toolbar_element属性：edit-toolbar
 INFO     root:iframe.py:193 成功获取到 menu_element 元素
 INFO     root:iframe.py:194 edit_button_element属性：mini-button-text  mini-button-icon-text 
 INFO     root:iframe.py:195 edit_button_element属性：
-INFO     root:decorator.py:13 Function：edit_button took 0.2498 seconds to execute
+INFO     root:decorator.py:13 Function：edit_button_class took 0.2498 seconds to execute
 INFO     root:mini_tips.py:26 成功获取到mini-tips_element元素
 INFO     root:mini_tips.py:27 mini-tips_element属性：mini-tips mini-tips-danger
 INFO     root:mini_tips.py:28 返回switch_to.default_content
@@ -138,4 +138,4 @@ INFO     root:iframe.py:43 edit_toolbar_element属性：edit-toolbar
 INFO     root:iframe.py:193 成功获取到 menu_element 元素
 INFO     root:iframe.py:194 edit_button_element属性：mini-button-text  mini-button-icon-text 
 INFO     root:iframe.py:195 edit_button_element属性：
-INFO     root:decorator.py:13 Function：edit_button took 0.7902 seconds to execute
+INFO     root:decorator.py:13 Function：edit_button_class took 0.7902 seconds to execute

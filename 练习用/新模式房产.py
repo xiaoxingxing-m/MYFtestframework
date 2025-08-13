@@ -24,21 +24,21 @@ log.login('songjw', 'Aa.123qwe')
 
 base.switch_to_module_iframe('天窗管理,次日作业计划')
 
-base.list_form.list_button('新增')
+base.list_form.list_button_class('新增')
 
 base.switch_to_edit_iframe()
 json_path2 = 'D:\pycharm\MYFtestframework\JSON\JSON_page2\考勤\次日作业计划.json'
 edit = EditPage(driver, json_path2, '编辑')
 print(edit.edit_page.all_input_box_properties())
 
-edit.edit_input(作业日期='2025-07-01', 编制单位='郑州房建公寓段', 编制车间='安阳维修车间',
+edit.edit_input_class(作业日期='2025-07-01', 编制单位='郑州房建公寓段', 编制车间='安阳维修车间',
                 编制人={'用户名': '测试主管业务'},
                 编制日期='2025-07-02')
 time.sleep(1)
 # 展开/关闭总段页
 edit.edit_page.legend_label_button('车间审核')
 time.sleep(1)
-base.iframe.edit_button('保存')
+base.iframe.edit_button_class('保存')
 # edit.edit_page.submit_workflow('提交')
 
 # driver.switch_to.default_content()
@@ -56,7 +56,7 @@ base.workflow_input('提交')
 
 base.switch_to_module_iframe('天窗管理,天窗点外周计划作业表')
 base.list_table.choose_row01_new()
-base.list_form.list_button('查看')
+base.list_form.list_button_class('查看')
 
 base.switch_to_edit_iframe()
 

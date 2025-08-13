@@ -955,8 +955,8 @@
 2025-07-24 11:13:41 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:13:41 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:13:41 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:13:41 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:13:41 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:13:41 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:13:41 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:13:41 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 11:13:41 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-2o4Ey3mFNhNc', 'style': 'border-width: 0px; width: 1076px; height: 599px; z-index: 1001; position: absolute; left: 422px; top: 207px;', 'tabindex': '0'}
 2025-07-24 11:13:41 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -1230,8 +1230,8 @@
 2025-07-24 11:15:13 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:15:13 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:15:13 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:15:13 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:15:13 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:15:13 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:15:13 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:15:14 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 11:15:14 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-2o4Ey3mFNhNc', 'style': 'border-width: 0px; width: 1076px; height: 599px; z-index: 1001; position: absolute; left: 422px; top: 207px;', 'tabindex': '0'}
 2025-07-24 11:15:14 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -1346,8 +1346,8 @@
 2025-07-24 11:16:08 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:16:08 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:16:08 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:16:08 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:16:08 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:16:08 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:16:08 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:16:08 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 11:16:08 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 11:16:08 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -1424,8 +1424,8 @@
 2025-07-24 11:16:10 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:16:10 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:16:10 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:16:10 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:16:10 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:16:10 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:16:10 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:16:10 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 11:16:10 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 11:16:10 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -1497,8 +1497,8 @@
 2025-07-24 11:16:12 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:16:12 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:16:12 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:16:12 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:16:12 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:16:12 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:16:12 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:16:13 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 11:16:13 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 11:16:13 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -1595,8 +1595,8 @@
 2025-07-24 11:17:15 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:17:15 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:17:15 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:17:15 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:17:15 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:17:15 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:17:15 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:17:15 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 11:17:15 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 11:17:15 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -1673,8 +1673,8 @@
 2025-07-24 11:17:17 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:17:17 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:17:17 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:17:17 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:17:17 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:17:17 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:17:17 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:17:17 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 11:17:17 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 11:17:17 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -1746,8 +1746,8 @@
 2025-07-24 11:17:18 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:17:18 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:17:18 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:17:18 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:17:18 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:17:18 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:17:18 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:17:18 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 11:17:18 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 11:17:18 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -2422,8 +2422,8 @@
 2025-07-24 11:17:28 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:17:28 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:17:28 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:17:28 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:17:28 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:17:28 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:17:28 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:17:55 - Base_page_operation.py[line:193] - 调用的函数：switch_to_module_iframe - INFO - 已经切换回主iframe
 2025-07-24 11:17:55 - main_fit.py[line:36] - 调用的函数：splitter_pane1 - INFO - 成功获取到 splitter_pane1_element 元素
 2025-07-24 11:17:55 - main_fit.py[line:37] - 调用的函数：splitter_pane1 - INFO - splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 300px; height: 953px; top: 0px;'}
@@ -2496,8 +2496,8 @@
 2025-07-24 11:17:57 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:17:57 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:17:57 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:17:57 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:17:57 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:17:57 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:17:57 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:17:58 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 11:17:58 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 11:17:58 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -2574,8 +2574,8 @@
 2025-07-24 11:17:59 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:17:59 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:17:59 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:17:59 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:17:59 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:17:59 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:17:59 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:17:59 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 11:17:59 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 11:17:59 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -2647,8 +2647,8 @@
 2025-07-24 11:18:01 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:18:01 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:18:01 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:18:01 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:18:01 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:18:01 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:18:01 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:18:01 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 11:18:01 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 11:18:01 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -3323,8 +3323,8 @@
 2025-07-24 11:18:11 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:18:11 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:18:11 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:18:11 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:18:11 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:18:11 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:18:11 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:20:09 - Base_page_operation.py[line:193] - 调用的函数：switch_to_module_iframe - INFO - 已经切换回主iframe
 2025-07-24 11:20:09 - main_fit.py[line:36] - 调用的函数：splitter_pane1 - INFO - 成功获取到 splitter_pane1_element 元素
 2025-07-24 11:20:09 - main_fit.py[line:37] - 调用的函数：splitter_pane1 - INFO - splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 300px; height: 953px; top: 0px;'}
@@ -3369,8 +3369,8 @@
 2025-07-24 11:20:11 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:20:11 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:20:11 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:20:11 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:20:11 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:20:11 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:20:11 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:20:11 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 11:20:11 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-2o4Ey3mFNhNc', 'style': 'border-width: 0px; width: 1076px; height: 599px; z-index: 1001; position: absolute; left: 422px; top: 207px;', 'tabindex': '0'}
 2025-07-24 11:20:11 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -3585,8 +3585,8 @@
 2025-07-24 11:20:38 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:20:38 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:20:38 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:20:38 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:20:38 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:20:38 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:20:38 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:20:38 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 11:20:38 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-2o4Ey3mFNhNc', 'style': 'border-width: 0px; width: 1076px; height: 599px; z-index: 1001; position: absolute; left: 422px; top: 207px;', 'tabindex': '0'}
 2025-07-24 11:20:38 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -3793,10 +3793,10 @@
 2025-07-24 11:20:43 - iframe.py[line:38] - 调用的函数：edit_toolbar - INFO - 成功获取到edit_toolbar_element元素
 2025-07-24 11:20:43 - iframe.py[line:39] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：mini-toolbar
 2025-07-24 11:20:43 - iframe.py[line:40] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：edit-toolbar
-2025-07-24 11:20:44 - iframe.py[line:243] - 调用的函数：edit_button - INFO - 成功获取到 menu_element 元素
-2025-07-24 11:20:44 - iframe.py[line:244] - 调用的函数：edit_button - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text 
-2025-07-24 11:20:44 - iframe.py[line:245] - 调用的函数：edit_button - INFO - edit_button_element属性：
-2025-07-24 11:20:44 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button took 0.1125 seconds to execute
+2025-07-24 11:20:44 - iframe.py[line:243] - 调用的函数：edit_button_class - INFO - 成功获取到 menu_element 元素
+2025-07-24 11:20:44 - iframe.py[line:244] - 调用的函数：edit_button_class - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text
+2025-07-24 11:20:44 - iframe.py[line:245] - 调用的函数：edit_button_class - INFO - edit_button_element属性：
+2025-07-24 11:20:44 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button_class took 0.1125 seconds to execute
 2025-07-24 11:20:44 - mini_tips.py[line:26] - 调用的函数：get_reminder_msg - INFO - 成功获取到mini-tips_element元素
 2025-07-24 11:20:44 - mini_tips.py[line:27] - 调用的函数：get_reminder_msg - INFO - mini-tips_element属性：mini-tips mini-tips-danger
 2025-07-24 11:20:44 - mini_tips.py[line:28] - 调用的函数：get_reminder_msg - INFO - 返回switch_to.default_content
@@ -3847,8 +3847,8 @@
 2025-07-24 11:24:43 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:24:43 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:24:43 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:24:43 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:24:43 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:24:43 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:24:43 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:24:43 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 11:24:43 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-2o4Ey3mFNhNc', 'style': 'border-width: 0px; width: 1076px; height: 599px; z-index: 1001; position: absolute; left: 422px; top: 207px;', 'tabindex': '0'}
 2025-07-24 11:24:43 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -4119,8 +4119,8 @@
 2025-07-24 11:37:38 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:37:38 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:37:38 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:37:39 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:37:39 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:37:39 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:37:39 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:37:39 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 11:37:39 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-am5axIPoYZbrmK7n', 'style': 'border-width: 0px; width: 1175px; height: 608px; z-index: 1001; position: absolute; left: 372px; top: 202px;', 'tabindex': '0'}
 2025-07-24 11:37:39 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -4402,18 +4402,18 @@
 2025-07-24 11:37:45 - iframe.py[line:38] - 调用的函数：edit_toolbar - INFO - 成功获取到edit_toolbar_element元素
 2025-07-24 11:37:45 - iframe.py[line:39] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：mini-toolbar
 2025-07-24 11:37:45 - iframe.py[line:40] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：edit-toolbar
-2025-07-24 11:37:45 - iframe.py[line:243] - 调用的函数：edit_button - INFO - 成功获取到 menu_element 元素
-2025-07-24 11:37:45 - iframe.py[line:244] - 调用的函数：edit_button - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text 
-2025-07-24 11:37:45 - iframe.py[line:245] - 调用的函数：edit_button - INFO - edit_button_element属性：
-2025-07-24 11:37:45 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button took 0.2383 seconds to execute
+2025-07-24 11:37:45 - iframe.py[line:243] - 调用的函数：edit_button_class - INFO - 成功获取到 menu_element 元素
+2025-07-24 11:37:45 - iframe.py[line:244] - 调用的函数：edit_button_class - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text
+2025-07-24 11:37:45 - iframe.py[line:245] - 调用的函数：edit_button_class - INFO - edit_button_element属性：
+2025-07-24 11:37:45 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button_class took 0.2383 seconds to execute
 2025-07-24 11:37:45 - Base_page_operation.py[line:212] - 调用的函数：workflow_submit - INFO - 开始执行提交流程操作
 2025-07-24 11:37:46 - iframe.py[line:38] - 调用的函数：edit_toolbar - INFO - 成功获取到edit_toolbar_element元素
 2025-07-24 11:37:46 - iframe.py[line:39] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：mini-toolbar
 2025-07-24 11:37:46 - iframe.py[line:40] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：edit-toolbar
-2025-07-24 11:37:46 - iframe.py[line:243] - 调用的函数：edit_button - INFO - 成功获取到 menu_element 元素
-2025-07-24 11:37:46 - iframe.py[line:244] - 调用的函数：edit_button - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text 
-2025-07-24 11:37:46 - iframe.py[line:245] - 调用的函数：edit_button - INFO - edit_button_element属性：
-2025-07-24 11:37:46 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button took 0.1707 seconds to execute
+2025-07-24 11:37:46 - iframe.py[line:243] - 调用的函数：edit_button_class - INFO - 成功获取到 menu_element 元素
+2025-07-24 11:37:46 - iframe.py[line:244] - 调用的函数：edit_button_class - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text
+2025-07-24 11:37:46 - iframe.py[line:245] - 调用的函数：edit_button_class - INFO - edit_button_element属性：
+2025-07-24 11:37:46 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button_class took 0.1707 seconds to execute
 2025-07-24 11:37:46 - iframe.py[line:63] - 调用的函数：mini_menu - INFO - 成功获取到mini_menu_element元素
 2025-07-24 11:37:46 - iframe.py[line:64] - 调用的函数：mini_menu - INFO - mini_menu_element:class属性：mini-menu mini-menu-open
 2025-07-24 11:37:46 - iframe.py[line:65] - 调用的函数：mini_menu - INFO - mini_menu_element:id属性：menu-workflow
@@ -4494,8 +4494,8 @@
 2025-07-24 11:38:20 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 11:38:20 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 11:38:20 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 11:38:20 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 11:38:20 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 11:38:20 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 11:38:20 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 11:38:20 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 11:38:20 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-NtesbKrEodn6KFpL', 'style': 'border-width: 0px; width: 1537px; height: 912px; z-index: 1001; position: absolute; left: 191px; top: 50px;', 'tabindex': '0'}
 2025-07-24 11:38:20 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -4862,8 +4862,8 @@
 2025-07-24 12:53:08 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 12:53:08 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 12:53:08 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 12:53:08 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 12:53:08 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 12:53:08 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 12:53:08 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 12:53:08 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 12:53:08 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 12:53:08 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -5036,8 +5036,8 @@
 2025-07-24 12:53:35 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 12:53:35 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 12:53:35 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 12:53:35 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 12:53:35 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 12:53:35 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 12:53:35 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 12:53:36 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 12:53:36 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-GAavWUQwNbxbuJ8g', 'style': 'border-width: 0px; width: 1286px; height: 763px; z-index: 1001; position: absolute; left: 317px; top: 125px;', 'tabindex': '0'}
 2025-07-24 12:53:36 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -5085,10 +5085,10 @@
 2025-07-24 12:53:37 - iframe.py[line:38] - 调用的函数：edit_toolbar - INFO - 成功获取到edit_toolbar_element元素
 2025-07-24 12:53:37 - iframe.py[line:39] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：mini-toolbar
 2025-07-24 12:53:37 - iframe.py[line:40] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：edit-toolbar
-2025-07-24 12:53:37 - iframe.py[line:243] - 调用的函数：edit_button - INFO - 成功获取到 menu_element 元素
-2025-07-24 12:53:37 - iframe.py[line:244] - 调用的函数：edit_button - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text 
-2025-07-24 12:53:37 - iframe.py[line:245] - 调用的函数：edit_button - INFO - edit_button_element属性：
-2025-07-24 12:53:37 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button took 0.1847 seconds to execute
+2025-07-24 12:53:37 - iframe.py[line:243] - 调用的函数：edit_button_class - INFO - 成功获取到 menu_element 元素
+2025-07-24 12:53:37 - iframe.py[line:244] - 调用的函数：edit_button_class - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text
+2025-07-24 12:53:37 - iframe.py[line:245] - 调用的函数：edit_button_class - INFO - edit_button_element属性：
+2025-07-24 12:53:37 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button_class took 0.1847 seconds to execute
 2025-07-24 12:53:37 - drag_messagebox.py[line:26] - 调用的函数：message_box - INFO - 成功获取到message_box_element元素
 2025-07-24 12:53:37 - drag_messagebox.py[line:27] - 调用的函数：message_box - INFO - message_box_element 属性: {'class': 'mini-panel mini-window mini-window-drag mini-messagebox', 'id': 'mini-21', 'style': 'border-width: 0px; width: 178px; height: 139px; z-index: 1003; position: absolute; left: 871px; top: 437px;', 'tabindex': '0'}
 2025-07-24 12:53:37 - drag_messagebox.py[line:26] - 调用的函数：message_box - INFO - 成功获取到message_box_element元素
@@ -5369,8 +5369,8 @@
 2025-07-24 12:55:40 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 12:55:40 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 12:55:40 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 12:55:40 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 12:55:40 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 12:55:40 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 12:55:40 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 12:56:04 - main_fit.py[line:120] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left
 2025-07-24 12:56:04 - main_fit.py[line:134] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left
 2025-07-24 12:56:04 - Base_page_operation.py[line:193] - 调用的函数：switch_to_module_iframe - INFO - 已经切换回主iframe
@@ -5464,8 +5464,8 @@
 2025-07-24 12:56:07 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 12:56:07 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 12:56:07 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 12:56:07 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 12:56:07 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 12:56:07 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 12:56:07 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 12:56:33 - main_fit.py[line:120] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left
 2025-07-24 12:56:33 - main_fit.py[line:134] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left
 2025-07-24 12:56:33 - Base_page_operation.py[line:193] - 调用的函数：switch_to_module_iframe - INFO - 已经切换回主iframe
@@ -5529,8 +5529,8 @@
 2025-07-24 12:56:37 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 12:56:37 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 12:56:37 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 12:56:37 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 12:56:37 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 12:56:37 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 12:56:37 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 12:56:37 - mini_tips.py[line:26] - 调用的函数：get_reminder_msg - INFO - 成功获取到mini-tips_element元素
 2025-07-24 12:56:37 - mini_tips.py[line:27] - 调用的函数：get_reminder_msg - INFO - mini-tips_element属性：mini-tips mini-tips-warning
 2025-07-24 12:56:37 - mini_tips.py[line:28] - 调用的函数：get_reminder_msg - INFO - 返回switch_to.default_content
@@ -5564,8 +5564,8 @@
 2025-07-24 12:56:37 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 12:56:37 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 12:56:37 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 12:56:37 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 12:56:37 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 12:56:37 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 12:56:37 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 12:56:38 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 12:56:38 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-qZJAaAQHhYCafMQm', 'style': 'border-width: 0px; width: 1604px; height: 518px; z-index: 1002; position: absolute; left: 158px; top: 247px;', 'tabindex': '0'}
 2025-07-24 12:56:38 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -5711,8 +5711,8 @@
 2025-07-24 12:57:03 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 12:57:03 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 12:57:03 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 12:57:03 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 12:57:03 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 12:57:03 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 12:57:03 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 12:57:03 - mini_tips.py[line:26] - 调用的函数：get_reminder_msg - INFO - 成功获取到mini-tips_element元素
 2025-07-24 12:57:03 - mini_tips.py[line:27] - 调用的函数：get_reminder_msg - INFO - mini-tips_element属性：mini-tips mini-tips-warning
 2025-07-24 12:57:03 - mini_tips.py[line:28] - 调用的函数：get_reminder_msg - INFO - 返回switch_to.default_content
@@ -5746,8 +5746,8 @@
 2025-07-24 12:57:03 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 12:57:03 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 12:57:03 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 12:57:03 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 12:57:03 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 12:57:03 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 12:57:03 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 12:57:04 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-24 12:57:04 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-qZJAaAQHhYCafMQm', 'style': 'border-width: 0px; width: 1604px; height: 518px; z-index: 1002; position: absolute; left: 158px; top: 247px;', 'tabindex': '0'}
 2025-07-24 12:57:04 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -5898,8 +5898,8 @@
 2025-07-24 12:58:55 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 12:58:55 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 12:58:55 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 12:58:55 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 12:58:55 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 12:58:55 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 12:58:55 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 12:58:55 - drag_messagebox.py[line:26] - 调用的函数：message_box - INFO - 成功获取到message_box_element元素
 2025-07-24 12:58:55 - drag_messagebox.py[line:27] - 调用的函数：message_box - INFO - message_box_element 属性: {'class': 'mini-panel mini-window mini-window-drag mini-messagebox', 'id': 'mini-87', 'style': 'border-width: 0px; width: 250px; height: 139px; z-index: 1000; position: absolute; left: 688px; top: 363px;', 'tabindex': '0'}
 2025-07-24 12:58:55 - drag_messagebox.py[line:26] - 调用的函数：message_box - INFO - 成功获取到message_box_element元素
@@ -5996,8 +5996,8 @@
 2025-07-24 13:06:17 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:06:17 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:06:17 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:06:17 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:06:17 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:06:17 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:06:17 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:06:17 - drag_messagebox.py[line:26] - 调用的函数：message_box - INFO - 成功获取到message_box_element元素
 2025-07-24 13:06:17 - drag_messagebox.py[line:27] - 调用的函数：message_box - INFO - message_box_element 属性: {'class': 'mini-panel mini-window mini-window-drag mini-messagebox', 'id': 'mini-69', 'style': 'border-width: 0px; width: 250px; height: 139px; z-index: 1000; position: absolute; left: 687px; top: 315px;', 'tabindex': '0'}
 2025-07-24 13:06:19 - Base_page_operation.py[line:206] - 调用的函数：switch_to_list_iframe - INFO - 正在执行switch_to_main_list_iframe方法，已经切换回主iframe
@@ -6127,8 +6127,8 @@
 2025-07-24 13:07:16 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:07:16 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:07:16 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:07:16 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:07:16 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:07:16 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:07:16 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:07:17 - drag_messagebox.py[line:26] - 调用的函数：message_box - INFO - 成功获取到message_box_element元素
 2025-07-24 13:07:17 - drag_messagebox.py[line:27] - 调用的函数：message_box - INFO - message_box_element 属性: {'class': 'mini-panel mini-window mini-window-drag mini-messagebox', 'id': 'mini-69', 'style': 'border-width: 0px; width: 250px; height: 139px; z-index: 1000; position: absolute; left: 687px; top: 315px;', 'tabindex': '0'}
 2025-07-24 13:07:19 - Base_page_operation.py[line:206] - 调用的函数：switch_to_list_iframe - INFO - 正在执行switch_to_main_list_iframe方法，已经切换回主iframe
@@ -6258,8 +6258,8 @@
 2025-07-24 13:08:27 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:08:27 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:08:27 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:08:27 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:08:27 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:08:27 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:08:27 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:08:27 - drag_messagebox.py[line:26] - 调用的函数：message_box - INFO - 成功获取到message_box_element元素
 2025-07-24 13:08:27 - drag_messagebox.py[line:27] - 调用的函数：message_box - INFO - message_box_element 属性: {'class': 'mini-panel mini-window mini-window-drag mini-messagebox', 'id': 'mini-69', 'style': 'border-width: 0px; width: 250px; height: 139px; z-index: 1000; position: absolute; left: 687px; top: 315px;', 'tabindex': '0'}
 2025-07-24 13:08:29 - Base_page_operation.py[line:206] - 调用的函数：switch_to_list_iframe - INFO - 正在执行switch_to_main_list_iframe方法，已经切换回主iframe
@@ -6595,8 +6595,8 @@
 2025-07-24 13:18:41 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:18:41 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:18:41 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:18:41 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:18:41 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:18:41 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:18:41 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:18:41 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:18:41 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:18:41 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -6701,8 +6701,8 @@
 2025-07-24 13:18:59 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:18:59 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:18:59 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:18:59 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:18:59 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:18:59 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:18:59 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:18:59 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:18:59 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:18:59 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -6787,8 +6787,8 @@
 2025-07-24 13:19:32 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:19:32 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:19:32 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:19:32 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:19:32 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:19:32 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:19:32 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:19:32 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:19:32 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:19:32 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -6873,8 +6873,8 @@
 2025-07-24 13:19:54 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:19:54 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:19:54 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:19:54 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:19:54 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:19:54 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:19:54 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:19:55 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:19:55 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:19:55 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -6959,8 +6959,8 @@
 2025-07-24 13:20:20 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:20:20 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:20:20 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:20:20 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:20:20 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:20:20 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:20:20 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:20:21 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:20:21 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:20:21 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7045,8 +7045,8 @@
 2025-07-24 13:20:45 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:20:45 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:20:45 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:20:45 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:20:45 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:20:45 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:20:45 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:20:47 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:20:47 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:20:47 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7131,8 +7131,8 @@
 2025-07-24 13:21:28 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:21:28 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:21:28 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:21:28 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:21:28 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:21:28 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:21:28 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:21:29 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:21:29 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:21:29 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7217,8 +7217,8 @@
 2025-07-24 13:21:52 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:21:52 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:21:52 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:21:52 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:21:52 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:21:52 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:21:52 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:21:53 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:21:53 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:21:53 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7323,8 +7323,8 @@
 2025-07-24 13:23:06 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:23:06 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:23:06 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:23:06 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:23:06 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:23:06 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:23:06 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:23:07 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:23:07 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:23:07 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7409,8 +7409,8 @@
 2025-07-24 13:23:21 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:23:21 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:23:21 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:23:21 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:23:21 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:23:21 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:23:21 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:23:22 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:23:22 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:23:22 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7495,8 +7495,8 @@
 2025-07-24 13:25:44 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:25:44 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:25:44 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:25:44 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:25:44 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:25:44 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:25:44 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:25:45 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:25:45 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:25:45 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7581,8 +7581,8 @@
 2025-07-24 13:28:29 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:28:29 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:28:29 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:28:29 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:28:29 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:28:29 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:28:29 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:28:31 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:28:31 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:28:31 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7667,8 +7667,8 @@
 2025-07-24 13:28:57 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:28:57 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:28:57 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:28:57 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:28:57 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:28:57 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:28:57 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:28:58 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:28:58 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:28:58 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7753,8 +7753,8 @@
 2025-07-24 13:29:38 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:29:38 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:29:38 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:29:38 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:29:38 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:29:38 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:29:38 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:29:39 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:29:39 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:29:39 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7839,8 +7839,8 @@
 2025-07-24 13:31:31 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:31:31 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:31:31 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:31:32 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:31:32 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:31:32 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:31:32 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:31:33 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:31:33 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:31:33 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -7925,8 +7925,8 @@
 2025-07-24 13:32:42 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:32:42 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:32:42 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:32:42 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:32:42 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:32:42 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:32:42 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:32:44 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:32:44 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:32:44 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8011,8 +8011,8 @@
 2025-07-24 13:33:13 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:33:13 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:33:13 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:33:13 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:33:13 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:33:13 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:33:13 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:33:14 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:33:14 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:33:14 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8084,8 +8084,8 @@
 2025-07-24 13:34:36 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:34:36 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:34:36 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:34:36 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:34:37 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:34:36 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:34:37 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:34:38 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:34:38 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:34:38 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8157,8 +8157,8 @@
 2025-07-24 13:35:24 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:35:24 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:35:24 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:35:24 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:35:24 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:35:24 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:35:24 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:35:25 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:35:25 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:35:25 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8230,8 +8230,8 @@
 2025-07-24 13:36:06 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:36:06 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:36:06 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:36:06 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:36:06 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:36:06 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:36:06 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:36:07 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:36:07 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:36:08 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8303,8 +8303,8 @@
 2025-07-24 13:36:22 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:36:22 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:36:22 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:36:22 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:36:22 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:36:22 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:36:22 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:36:24 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:36:24 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:36:24 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8375,8 +8375,8 @@
 2025-07-24 13:36:44 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:36:44 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:36:44 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:36:44 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:36:44 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:36:44 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:36:44 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:36:45 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:36:45 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:36:45 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8448,8 +8448,8 @@
 2025-07-24 13:37:36 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:37:36 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:37:36 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:37:36 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:37:36 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:37:36 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:37:36 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:37:37 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:37:37 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:37:37 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8521,8 +8521,8 @@
 2025-07-24 13:37:51 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:37:51 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:37:51 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:37:51 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:37:51 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:37:51 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:37:51 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:37:52 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:37:52 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:37:52 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8594,8 +8594,8 @@
 2025-07-24 13:38:08 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:38:08 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:38:08 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:38:08 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:38:08 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:38:08 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:38:08 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:38:09 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:38:09 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:38:09 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8667,8 +8667,8 @@
 2025-07-24 13:38:40 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:38:40 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:38:40 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:38:40 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:38:40 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:38:40 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:38:40 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:38:41 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:38:41 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:38:41 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8740,8 +8740,8 @@
 2025-07-24 13:38:56 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:38:56 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:38:56 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:38:56 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:38:56 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:38:56 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:38:56 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:38:57 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:38:57 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:38:57 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8813,8 +8813,8 @@
 2025-07-24 13:39:14 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:39:14 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:39:14 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:39:14 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:39:14 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:39:14 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:39:14 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:39:16 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:39:16 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:39:16 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8886,8 +8886,8 @@
 2025-07-24 13:39:31 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:39:31 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:39:31 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:39:31 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:39:31 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:39:31 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:39:31 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:39:32 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:39:32 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:39:32 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -8972,8 +8972,8 @@
 2025-07-24 13:39:55 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-24 13:39:55 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-24 13:39:55 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-24 13:39:55 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-24 13:39:55 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-24 13:39:55 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-24 13:39:55 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-24 13:39:56 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-24 13:39:56 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-24 13:39:56 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -9213,8 +9213,8 @@
 2025-07-25 13:08:32 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-25 13:08:32 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-25 13:08:32 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-25 13:08:32 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-25 13:08:32 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-25 13:08:32 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-25 13:08:32 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-25 13:08:32 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-25 13:08:32 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-25 13:08:32 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -9432,8 +9432,8 @@
 2025-07-25 13:10:34 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-25 13:10:34 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-25 13:10:34 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-25 13:10:34 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-25 13:10:34 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-25 13:10:34 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-25 13:10:34 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-25 13:10:35 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-25 13:10:35 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-25 13:10:35 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -9857,8 +9857,8 @@
 2025-07-25 15:22:29 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-25 15:22:29 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-25 15:22:29 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-25 15:22:29 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-25 15:22:29 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-25 15:22:29 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-25 15:22:29 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-25 15:22:30 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-25 15:22:30 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-25 15:22:30 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -9949,8 +9949,8 @@
 2025-07-25 15:22:55 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-25 15:22:55 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-25 15:22:55 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-25 15:22:55 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-25 15:22:55 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-25 15:22:55 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-25 15:22:55 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-25 15:22:56 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-25 15:22:56 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-25 15:22:56 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -10041,8 +10041,8 @@
 2025-07-25 15:23:25 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-25 15:23:25 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-25 15:23:25 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-25 15:23:25 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-25 15:23:25 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-25 15:23:25 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-25 15:23:25 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-25 15:23:26 - iframe.py[line:203] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素
 2025-07-25 15:23:26 - iframe.py[line:204] - 调用的函数：list_form - INFO - list_form_element属性：list-form
 2025-07-25 15:23:26 - iframe.py[line:205] - 调用的函数：list_form - INFO - list_form_element属性：post
@@ -10133,8 +10133,8 @@
 2025-07-25 15:24:22 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}
 2025-07-25 15:24:22 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素
 2025-07-25 15:24:22 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}
-2025-07-25 15:24:22 - listform.py[line:267] - 调用的函数：list_button - INFO - 成功获取到 list_button_element 元素
-2025-07-25 15:24:22 - listform.py[line:268] - 调用的函数：list_button - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
+2025-07-25 15:24:22 - listform.py[line:267] - 调用的函数：list_button_class - INFO - 成功获取到 list_button_element 元素
+2025-07-25 15:24:22 - listform.py[line:268] - 调用的函数：list_button_class - INFO - list_button_element 属性: {'class': 'mini-button-text  mini-button-icon-text '}
 2025-07-25 15:24:22 - drag_window.py[line:45] - 调用的函数：__init__ - INFO - drag_window的xpath：((//*[contains(@class, 'mini-modal') and contains(@style, 'display: block')])/preceding-sibling::div[starts-with(@id, 'edit-dialog')])[last()]
 2025-07-25 15:24:22 - drag_window.py[line:46] - 调用的函数：__init__ - INFO - 【新增页面】的id属性为属性: {'class': 'mini-panel mini-window mini-window-drag', 'id': 'edit-dialog-GAavWUQwNbxbuJ8g', 'style': 'border-width: 0px; width: 1286px; height: 763px; z-index: 1001; position: absolute; left: 317px; top: 125px;', 'tabindex': '0'}
 2025-07-25 15:24:22 - drag_window.py[line:56] - 调用的函数：panel_viewport - INFO - 成功获取到panel_viewport_element元素
@@ -10182,10 +10182,10 @@
 2025-07-25 15:24:24 - iframe.py[line:38] - 调用的函数：edit_toolbar - INFO - 成功获取到edit_toolbar_element元素
 2025-07-25 15:24:24 - iframe.py[line:39] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：mini-toolbar
 2025-07-25 15:24:24 - iframe.py[line:40] - 调用的函数：edit_toolbar - INFO - edit_toolbar_element属性：edit-toolbar
-2025-07-25 15:24:24 - iframe.py[line:243] - 调用的函数：edit_button - INFO - 成功获取到 menu_element 元素
-2025-07-25 15:24:24 - iframe.py[line:244] - 调用的函数：edit_button - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text 
-2025-07-25 15:24:24 - iframe.py[line:245] - 调用的函数：edit_button - INFO - edit_button_element属性：
-2025-07-25 15:24:24 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button took 0.3475 seconds to execute
+2025-07-25 15:24:24 - iframe.py[line:243] - 调用的函数：edit_button_class - INFO - 成功获取到 menu_element 元素
+2025-07-25 15:24:24 - iframe.py[line:244] - 调用的函数：edit_button_class - INFO - edit_button_element属性：mini-button-text  mini-button-icon-text
+2025-07-25 15:24:24 - iframe.py[line:245] - 调用的函数：edit_button_class - INFO - edit_button_element属性：
+2025-07-25 15:24:24 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：edit_button_class took 0.3475 seconds to execute
 2025-07-25 15:24:24 - drag_messagebox.py[line:26] - 调用的函数：message_box - INFO - 成功获取到message_box_element元素
 2025-07-25 15:24:24 - drag_messagebox.py[line:27] - 调用的函数：message_box - INFO - message_box_element 属性: {'class': 'mini-panel mini-window mini-window-drag mini-messagebox', 'id': 'mini-21', 'style': 'border-width: 0px; width: 178px; height: 139px; z-index: 1003; position: absolute; left: 871px; top: 437px;', 'tabindex': '0'}
 2025-07-25 15:24:24 - drag_messagebox.py[line:26] - 调用的函数：message_box - INFO - 成功获取到message_box_element元素

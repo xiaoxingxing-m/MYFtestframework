@@ -258,7 +258,7 @@ INFO     root:iframe.py:41 edit_toolbar_element属性：edit-toolbar
 INFO     root:iframe.py:191 成功获取到 menu_element 元素
 INFO     root:iframe.py:192 edit_button_element属性：mini-button-text  mini-button-icon-text 
 INFO     root:iframe.py:193 edit_button_element属性：
-INFO     root:decorator.py:13 Function：edit_button took 0.2176 seconds to execute
+INFO     root:decorator.py:13 Function：edit_button_class took 0.2176 seconds to execute
 INFO     root:iframe.py:62 成功获取到mini_menu_element元素
 INFO     root:iframe.py:63 mini_menu_element:class属性：mini-menu mini-menu-open
 INFO     root:iframe.py:64 mini_menu_element:id属性：menu-workflow

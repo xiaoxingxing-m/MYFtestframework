@@ -1,1 +1,0 @@
-{"name": "test_asset_edit_unseal3[case1]", "status": "passed", "description": "\n    子表【更换配件记录】 编辑页字段和数据\n    ", "parameters": [{"name": "case", "value": "['更换配件记录']"}], "start": 1752742033100, "stop": 1752742033901, "uuid": "6786988c-5758-4b10-a38e-ea43e1d96820", "testCaseId": "ba5db0fbbcbaf6ddf9ea0e791526f6f9", "fullName": "test001#test_asset_edit_unseal3"}
