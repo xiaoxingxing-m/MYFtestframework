@@ -12,4 +12,5 @@ __pycache__/
 *.log
 *.tmp
 *.bak
-
+# 忽略 pytest 缓存目录（正确写法）
+pytest_cache/
