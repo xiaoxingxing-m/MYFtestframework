@@ -16,8 +16,8 @@ from commons.utils import load_json, connect_oracle
 
 
 class TestYearPlan:
-    json_path = r'D:\pycharm\MYFtestframework\JSON\JSON_page\年计划\年计划.json'
-    json_path2 = r'D:\pycharm\MYFtestframework\JSON\JSON_page\年计划\明细\年计划明细.json'
+    json_path = r'JSON\JSON_page\年计划\年计划.json'
+    json_path2 = r'JSON\JSON_page\年计划\明细\年计划明细.json'
 
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
@@ -29,7 +29,7 @@ class TestYearPlan:
         return page
 
     @pytest.mark.parametrize("dept_id, role,expected_results",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\年计划\登录功能权限.json'))
+                             load_json(r'JSON\JSON_case\年计划\登录功能权限.json'))
     def test_year_plan_list_button_permission(self, login_driver_new, dept_id, role, expected_results):
         """
         不同角色登录显示不同功能按钮权限
@@ -41,7 +41,7 @@ class TestYearPlan:
         assert expected_results == actual_results
 
     @pytest.mark.parametrize("dept_id, role,expected_results_sql",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\年计划\登录列表数据权限.json'))
+                             load_json(r'JSON\JSON_case\年计划\登录列表数据权限.json'))
     def test_year_plan_list_data_permission(self, login_driver_new, dept_id, role, expected_results_sql):
         """
         功能：不同角色登录显示不同的列表数据
@@ -60,7 +60,7 @@ class TestYearPlan:
 
     @pytest.mark.parametrize("case,case2",
                              load_json(
-                                 r'D:\pycharm\MYFtestframework\JSON\JSON_case\年计划\年计划列表页查询条件用例.json'))
+                                 r'JSON\JSON_case\年计划\年计划列表页查询条件用例.json'))
     def test_year_plan_list_query(self, login_driver_new, case, case2):
         """
         功能：列表页查询条件
@@ -69,7 +69,7 @@ class TestYearPlan:
         query_page = QueryPageNew(login_driver_new, TestYearPlan.json_path)
         actual_results = query_page.list_process(['list'], **case)
         # print(f'页面上显示的实际结果是：{actual_results}')
-        sql = r'D:\pycharm\MYFtestframework\assertion_sql\年计划\年计划sql.txt'
+        sql = r'assertion_sql\年计划\年计划sql.txt'
         expected_results = Assertion.query_assertion(sql, **case2)
         # print(f'数据库查询出来的预期结果是：{expected_results}')
         for list1, list2 in zip(expected_results, actual_results):
@@ -205,7 +205,7 @@ class TestYearPlan:
 
     @pytest.mark.parametrize("case,expected_results",
                              load_json(
-                                 r"D:\pycharm\MYFtestframework\JSON\JSON_case\年计划\小修功能按钮权限测试用例.json"))
+                                 r"JSON\JSON_case\年计划\小修功能按钮权限测试用例.json"))
     def test_year_plan_sublist_button_permission(self, login_driver_new, case, expected_results):
         """
         功能：子表按钮权限
@@ -225,7 +225,7 @@ class TestYearPlan:
 
     @pytest.mark.parametrize("case,case2",
                              load_json(
-                                 r'D:\pycharm\MYFtestframework\JSON\JSON_case\年计划\年计划-子表列表页查询条件用例.json'))
+                                 r'JSON\JSON_case\年计划\年计划-子表列表页查询条件用例.json'))
     def test_year_plan_sublist_list_query(self, login_driver_new, case, case2):
         """
         测试年计划子列表的查询功能。
@@ -241,7 +241,7 @@ class TestYearPlan:
         query_page2 = QueryPageNew(login_driver_new, TestYearPlan.json_path2)
         actual_results = query_page2.list_process(['list', 'foot'], **case)
         # print(f'页面上显示的实际结果是：{actual_results}')
-        sql = r'D:\pycharm\MYFtestframework\assertion_sql\年计划\年计划子表sql.txt'
+        sql = r'assertion_sql\年计划\年计划子表sql.txt'
         expected_results = Assertion.query_assertion(sql, **case2)
         # print(f'数据库查询出来的预期结果是：{expected_results}')
         # 数据查询出来的数据，需要进行转换
@@ -252,7 +252,7 @@ class TestYearPlan:
                 assert expected_result == actual_result
 
     @pytest.mark.parametrize("case, expected_results",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\年计划\小修所有字段用例.json')
+                             load_json(r'JSON\JSON_case\年计划\小修所有字段用例.json')
                              )
     def test_year_plan_edit_sublist_edit_fields(self, login_driver_new, case, expected_results):
         """
@@ -274,7 +274,7 @@ class TestYearPlan:
         assert expected_results == actual_results
 
     @pytest.mark.parametrize("case, expected_results",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\年计划\小修所有字段用例.json')
+                             load_json(r'JSON\JSON_case\年计划\小修所有字段用例.json')
                              )
     def test_year_plan_edit_sublist_asset_popup_data_check(self, login_driver_new, case, expected_results):
         """
@@ -468,7 +468,7 @@ class TestYearPlan:
         base.foot_tabs.click_tabs('明细')
         base.switch_to_foot_tabs_iframe()
         base.list_button_class.upload_files(
-            r"D:\pycharm\MYFtestframework\assertion_sql\年计划\小修设备导入测试用例.xlsx")
+            r"assertion_sql\年计划\小修设备导入测试用例.xlsx")
         # 如果需要，可以点击上传按钮
         base.list_button_class.button('设备导入')
         time.sleep(2)
@@ -478,7 +478,7 @@ class TestYearPlan:
 
     @pytest.mark.parametrize("case,expected_results",
                              load_json(
-                                 r"D:\pycharm\MYFtestframework\JSON\JSON_case\年计划\年计划小修异常文件导入提示用例.json")
+                                 r"JSON\JSON_case\年计划\年计划小修异常文件导入提示用例.json")
                              )
     def test_year_plan_edit_sublist_import2(self,login_driver_new, case, expected_results):
         """
@@ -523,7 +523,7 @@ class TestYearPlan:
         base.list_button_class.button("批量添加设备")
         base.switch_to_drag_iframe()
         # 批量添加设备
-        json_path2 = r"D:\pycharm\MYFtestframework\JSON\JSON_page\设备基础管理\生产设备总账.json"
+        json_path2 = r"JSON\JSON_page\设备基础管理\生产设备总账.json"
         query_page2 = QueryPageNew(login_driver_new, json_path2)
         query_page2.drag_input(['list', 'edit'], 设备编号="361990006CZ")
         last_eq20 = edit_page.get_only_read_text('需求数')

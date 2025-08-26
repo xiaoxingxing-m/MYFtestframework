@@ -25,48 +25,24 @@ page = self.enter_module(login_driver_new, dept_id, role)
 '''
 
 
-class TestAsset:
-    json_path = r'D:\pycharm\MYFtestframework\JSON\JSON_page\设备基础管理\生产设备总账.json'
-    json_path2 = r'D:\pycharm\MYFtestframework\JSON\JSON_page\配件更换记录\配件更换记录.json'
-
+class TestScrap:
+    json_path = r'JSON\JSON_page\封存设备报废\主表.json'
+    json_path2 = r'JSON\JSON_page\封存设备报废\子表\设备列表.json'
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
         login = LoginPageNew(driver_fixture)
         login.json_login(dept_id, role, log_name)
         time.sleep(1)
         page = BasePageOperation(driver_fixture)
-        page.switch_to_module_iframe('设备基础管理,设备台账,生产设备总台账')
+        page.switch_to_module_iframe('设备基础管理,封存设备报废')
         return page
-
-    @pytest.mark.parametrize('case,expected_results_sql', [
-        ['015990002CZ', {'asset_id': 'FF159C1835ED401584A2D900FDD4D6CE'}],
-        ['791020002CZ', {'asset_id': '6399DCA8D1AD4204A2A6F087F2BA1CCA'}],
-        ['425020031CZ', {'asset_id': '0C00CB4F78884AC7962080A0D2DCB301'}]])
-    def test_asset_edit_subtable_Workorder_permission(self, login_driver_new, case, expected_results_sql):
+    @pytest.mark.parametrize("dept_id, role,expected_results",
+                             load_json(r'JSON\JSON_case\封存设备报废\登录功能权限.json'))
+    def test_scrap_list_button_permission(self,login_driver_new, dept_id, role, expected_results):
         """
-        子表【维修记录】 数据权限问题
+        不同角色登录显示不同功能按钮权限
         """
-        page = self.enter_module(login_driver_new, "050S", "分公司设备管理员")
-        query_page = QueryPageNew(login_driver_new, TestAsset.json_path)
-        query_page.list_input(['list'], 设备编号=case)
-        page.list_button_class.button('查询')
-        element = page.list_table.row01_element()
-        # 创建 ActionChains 实例并执行双击操作
-        actions = ActionChains(login_driver_new)
-        actions.double_click(element).perform()
-        page.switch_to_drag_iframe()
-        # 切换到右侧编辑页
-        page.edit_tabs.click_tabs('作业记录')
-        page.switch_to_main_tabs_iframe()
-        page.foot_tabs.click_tabs('维修记录')
-        page.switch_to_foot_tabs_iframe()
-        actual_results = page.list_form.get_list_data()
-        actual_result = [i[2:] for i in actual_results]
-        print('实际结果', actual_result)
-        sql_file = r'D:\pycharm\MYFtestframework\\assertion_sql\设备台账\作业记录-维修记录数据权限3sql'
-        parameterization = expected_results_sql
-        expected_results = Assertion.assertion_list(sql_file, parameterization=parameterization)
-        print('预期结果', expected_results)
-        for i, j in zip(sorted(actual_result), sorted(expected_results)):
-            for i1, i2 in zip(i, j):
-                assert sorted(i1) == sorted(i2)
+        page=self.enter_module(login_driver_new, dept_id, role)
+        actual_results = page.list_button_class.buttons()
+        print(f"当前角色：{role}，实际结果：{actual_results}")
+        print(f"当前角色：{role}，预期结果：{expected_results}")

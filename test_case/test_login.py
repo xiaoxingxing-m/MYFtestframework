@@ -17,7 +17,7 @@ def test_login_wrong(login_driver_m):
     assert msg == "账号或密码错误"
 
 @pytest.mark.parametrize("dept_id, role,expected_results", load_json(
-    'D:\pycharm\MYFtestframework\JSON\JSON_case\登录功能\不同人员登录显示的不同模块_case.json'))
+    'JSON\JSON_case\登录功能\不同人员登录显示的不同模块_case.json'))
 def test_login_right(login_driver_m, dept_id, role,expected_results):
     #装备公司设备主管
     # new_driver = Find(login_driver_m)

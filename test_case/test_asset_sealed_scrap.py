@@ -15,8 +15,8 @@ from conftest import login_driver_new
 '设备基础管理,封存设备报废'
 '''
 class TestScrap:
-    json_path = r'D:\pycharm\MYFtestframework\JSON\JSON_page\封存设备报废\主表.json'
-    json_path2 = r'D:\pycharm\MYFtestframework\JSON\JSON_page\封存设备报废\子表\设备列表.json'
+    json_path = r'JSON\JSON_page\封存设备报废\主表.json'
+    json_path2 = r'JSON\JSON_page\封存设备报废\子表\设备列表.json'
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
         login = LoginPageNew(driver_fixture)
@@ -26,7 +26,7 @@ class TestScrap:
         page.switch_to_module_iframe('设备基础管理,封存设备报废')
         return page
     @pytest.mark.parametrize("dept_id, role,expected_results",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\封存设备报废\登录功能权限.json'))
+                             load_json(r'JSON\JSON_case\封存设备报废\登录功能权限.json'))
     def test_scrap_list_button_permission(self,login_driver_new, dept_id, role, expected_results):
         """
         不同角色登录显示不同功能按钮权限
@@ -37,7 +37,7 @@ class TestScrap:
         print(f"当前角色：{role}，预期结果：{expected_results}")
 
     @pytest.mark.parametrize("dept_id, role,expected_results_sql",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\封存设备报废\登录列表数据权限.json'))
+                             load_json(r'JSON\JSON_case\封存设备报废\登录列表数据权限.json'))
     def test_year_plan_list_data_permission(self,login_driver_new, dept_id, role, expected_results_sql):
         """
         功能：不同角色登录显示不同的列表数据
@@ -47,7 +47,7 @@ class TestScrap:
         actual_results = page.list_form.get_list_data()
         data_new = [i[2:] for i in actual_results]
         # print(f"当前角色：{role}，实际结果：{data_new}")
-        sql  = r'D:\pycharm\MYFtestframework\assertion_sql\封存设备报废\封存设备报废sql.txt'
+        sql  = r'assertion_sql\封存设备报废\封存设备报废sql.txt'
         expected_result = Assertion.assertion_lists(sql,expected_results_sql)
         # print(f"当前角色：{role}，预期结果：{expected_result}")
         for list1, list2 in zip(sorted(expected_result, key=str), sorted(data_new, key=str)):
@@ -58,7 +58,7 @@ class TestScrap:
 
 
     @pytest.mark.parametrize("case,case2",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\封存设备报废\主表列表页查询条件用例.json'))
+                             load_json(r'JSON\JSON_case\封存设备报废\主表列表页查询条件用例.json'))
     def test_scrap_list_query(self,login_driver_new, case, case2):
         """
         功能：列表页查询条件·······················
@@ -67,7 +67,7 @@ class TestScrap:
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
         actual_results = query_page.list_process(['list'], **case)
         print(f'页面上显示的实际结果是：{actual_results}')
-        sql = r'D:\pycharm\MYFtestframework\assertion_sql\封存设备报废\封存设备报废sql.txt'
+        sql = r'assertion_sql\封存设备报废\封存设备报废sql.txt'
         expected_results = Assertion.query_assertion(sql, **case2)
         print(f'数据库查询出来的预期结果是：{expected_results}')
         for list1, list2 in zip(expected_results, actual_results):
@@ -236,7 +236,7 @@ class TestScrap:
 
     @pytest.mark.parametrize("case,case2",
                              load_json(
-                                 r'D:\pycharm\MYFtestframework\JSON\JSON_case\封存设备报废\子表\子表列表页查询条件用例.json'))
+                                 r'JSON\JSON_case\封存设备报废\子表\子表列表页查询条件用例.json'))
     def test_scrap_sublist_list_query(self,login_driver_new, case, case2):
         """
         子表列表的查询功能。
@@ -253,7 +253,7 @@ class TestScrap:
         query_page2 = QueryPageNew(login_driver_new, TestScrap.json_path2)
         actual_results = query_page2.list_process(['list','foot'],**case)
         print(f'页面上显示的实际结果是：{actual_results}')
-        sql = r'D:\pycharm\MYFtestframework\assertion_sql\封存设备报废\子表设备列表sql.txt'
+        sql = r'assertion_sql\封存设备报废\子表设备列表sql.txt'
         expected_results = Assertion.query_assertion(sql, **case2)
         print(f'数据库查询出来的预期结果是：{expected_results}')
         for i, j in zip(expected_results,actual_results):

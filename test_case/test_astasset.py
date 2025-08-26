@@ -16,8 +16,8 @@ from commons.utils import load_json, connect_oracle
 
 
 class TestAsset:
-    json_path = r'D:\pycharm\MYFtestframework\JSON\JSON_page\设备基础管理\生产设备总账.json'
-    json_path2 = r'D:\pycharm\MYFtestframework\JSON\JSON_page\配件更换记录\配件更换记录.json'
+    json_path = r'JSON\JSON_page\设备基础管理\生产设备总账.json'
+    json_path2 = r'JSON\JSON_page\配件更换记录\配件更换记录.json'
 
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
@@ -29,7 +29,7 @@ class TestAsset:
         return page
 
     @pytest.mark.parametrize("dept_id, role,expected_results",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\生产设备总台账\登录功能权限.json'))
+                             load_json(r'JSON\JSON_case\生产设备总台账\登录功能权限.json'))
     def test_asset_list_button_permission(self, login_driver_new, dept_id, role, expected_results):
         """
         不同角色登录显示不同功能按钮权限
@@ -40,7 +40,7 @@ class TestAsset:
 
     @pytest.mark.parametrize("dept_id, role,expected_results_sql",
                              load_json(
-                                 r'D:\pycharm\MYFtestframework\JSON\JSON_case\生产设备总台账\登录列表数据权限.json'))
+                                 r'JSON\JSON_case\生产设备总台账\登录列表数据权限.json'))
     def test_asset_list_data_permission(self, login_driver_new, dept_id, role, expected_results_sql):
         """
         功能：不同角色登录显示不同的列表数据
@@ -59,7 +59,7 @@ class TestAsset:
 
     @pytest.mark.parametrize("case,case2",
                              load_json(
-                                 r'D:\pycharm\MYFtestframework\JSON\JSON_case\生产设备总台账\生产设备列表页查询条件用例.json'))
+                                 r'JSON\JSON_case\生产设备总台账\生产设备列表页查询条件用例.json'))
     def test_year_plan_list_query(self, login_driver_new, case, case2):
         """
         功能：列表页查询条件
@@ -68,7 +68,7 @@ class TestAsset:
         query_page = QueryPageNew(login_driver_new, TestAsset.json_path)
         actual_results = query_page.list_process_counts_new(['list'], case,button=True)
         print(f'页面上显示的实际结果是：{actual_results}')
-        sql = r'D:\pycharm\MYFtestframework\\assertion_sql\设备台账\包头分公司设备台账'
+        sql = r'assertion_sql\设备台账\包头分公司设备台账'
         expected_results = Assertion.assertion_counts(sql, case2)
         print(f'数据库查询出来的预期结果是：{expected_results}')
         assert expected_results == actual_results
@@ -104,7 +104,7 @@ class TestAsset:
         assert expected_results == new_a
 
     @pytest.mark.parametrize('dept_id,role,expected_results', load_json(
-        r"D:\pycharm\MYFtestframework\JSON\JSON_case\生产设备总台账\不同角色编辑页功能按钮.json"))
+        r"JSON\JSON_case\生产设备总台账\不同角色编辑页功能按钮.json"))
     def test_asset_edit_buttons(self, login_driver_new, dept_id, role, expected_results):
         """
         功能：编辑页不同角色的功能按钮
@@ -235,7 +235,7 @@ class TestAsset:
         assert expected_results == actual_results
 
     @pytest.mark.parametrize('case,expected_results_sql', load_json(
-        r'D:\pycharm\MYFtestframework\JSON\JSON_case\生产设备总台账\子表-更换配件记录查询条件用例.json'))
+        r'JSON\JSON_case\生产设备总台账\子表-更换配件记录查询条件用例.json'))
     def test_asset_edit_subtable_WoPtool_query(self, login_driver_new, case, expected_results_sql):
         """
         子表【更换配件记录】 查询条件，（由于没有重置查询按钮，需要单独些用例）
@@ -292,7 +292,7 @@ class TestAsset:
         actual_results = page.list_form.get_list_data()
         actual_result = [i[2:] for i in actual_results]
         print('实际结果', actual_result)
-        sql_file = r'D:\pycharm\MYFtestframework\\assertion_sql\设备台账\作业记录-维修记录数据权限3sql'
+        sql_file = r'assertion_sql\设备台账\作业记录-维修记录数据权限3sql'
         parameterization = expected_results_sql
         expected_results = Assertion.assertion_list(sql_file, parameterization=parameterization)
         print('预期结果', expected_results)
@@ -301,7 +301,7 @@ class TestAsset:
                 assert sorted(i1) == sorted(i2)
 
     @pytest.mark.parametrize('case,expected_results_sql', load_json(
-        r'D:\pycharm\MYFtestframework\JSON\JSON_case\生产设备总台账\子表-更换配件记录查询条件用例.json'))
+        r'JSON\JSON_case\生产设备总台账\子表-更换配件记录查询条件用例.json'))
     def test_asset_edit_subtable_Workorder_query(self, login_driver_new, case, expected_results_sql):
         """
         子表【更换配件记录】 查询条件

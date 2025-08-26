@@ -11,8 +11,8 @@ from commons.utils import load_json, connect_oracle
 
 
 class TestWoXj:
-    q_json_path = r'D:\pycharm\MYFtestframework\JSON\JSON_page\巡检工单\巡检工单.json'
-    e_json_path = r'D:\pycharm\MYFtestframework\JSON\JSON_page\巡检工单\巡检工单_编辑页.json'
+    q_json_path = r'JSON\JSON_page\巡检工单\巡检工单.json'
+    e_json_path = r'JSON\JSON_page\巡检工单\巡检工单_编辑页.json'
 
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
@@ -24,7 +24,7 @@ class TestWoXj:
         return page
 
     @pytest.mark.parametrize("dept_id, role,expected_results",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\巡检\列表页按钮权限用例.json'))
+                             load_json(r'JSON\JSON_case\巡检\列表页按钮权限用例.json'))
     def test_button_permission(self, login_driver_new, dept_id, role, expected_results):
         """
         不同角色登录显示不同功能按钮权限
@@ -35,7 +35,7 @@ class TestWoXj:
 
     @pytest.mark.parametrize("dept_id, role,expected_results_sql",
                              load_json(
-                                 r'D:\pycharm\MYFtestframework\JSON\JSON_case\巡检\列表页数据权限用例.json'))
+                                 r'JSON\JSON_case\巡检\列表页数据权限用例.json'))
     def test_data_permission(self, login_driver_new, dept_id, role, expected_results_sql):
         """
         功能：不同角色登录显示不同的列表数据
@@ -55,13 +55,13 @@ class TestWoXj:
 
     @pytest.mark.parametrize("case,case2",
                              load_json(
-                                 r'D:\pycharm\MYFtestframework\JSON\JSON_case\巡检\主表列表页查询条件用例.json'))
+                                 r'JSON\JSON_case\巡检\主表列表页查询条件用例.json'))
     def test_list_query(self,login_driver_new, case, case2):
         """
         功能：列表页查询条件
         """
         self.enter_module(login_driver_new, "00101", "装备公司设备工程部")
-        # json_path = 'D:\pycharm\MYFtestframework\JSON\JSON_page\巡检工单\巡检工单.json'
+
         query_page = QueryPage(login_driver_new, TestWoXj.q_json_path)
         actual_results = query_page.list_process_counts_new(['list'], case)
         print(f'页面上显示的实际结果是：{actual_results}')
@@ -90,7 +90,7 @@ class TestWoXj:
         assert expected_results == actual_results
 
     @pytest.mark.parametrize("dept_id,role,expected_results",
-                             load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\巡检\编辑页按钮权限用例.json'))
+                             load_json(r'JSON\JSON_case\巡检\编辑页按钮权限用例.json'))
     def test_edit_buttons(self, login_driver_new, dept_id, role, expected_results):
         """
         功能：编辑页不同角色的功能按钮

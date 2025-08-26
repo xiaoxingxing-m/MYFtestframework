@@ -9,7 +9,7 @@ from module2.ChangePasswordPage import ChangePassword
 
 # 个人信息-修改密码测试用例
 @pytest.mark.parametrize("psd,query_data,expected_results",
-                        load_json(r'D:\pycharm\MYFtestframework\JSON\JSON_case\修改口令\修改口令_case.json'))
+                        load_json(r'JSON\JSON_case\修改口令\修改口令_case.json'))
 def test_change_pwd(login_driver,psd, query_data, expected_results):
     login = LoginPageNew(login_driver)
     login.json_login('060S', '分公司设备管理员', '白应德', psd)
