@@ -1,5 +1,6 @@
 import time
 
+import allure
 import pytest
 
 from POM.Base.Base_assertion import Assertion
@@ -14,6 +15,9 @@ from conftest import login_driver_new
 '''
 '设备基础管理,封存设备报废'
 '''
+
+
+@allure.epic("封存设备报废")
 class TestScrap:
     json_path = r'JSON\JSON_page\封存设备报废\主表.json'
     json_path2 = r'JSON\JSON_page\封存设备报废\子表\设备列表.json'
@@ -25,30 +29,31 @@ class TestScrap:
         page = BasePageOperation(driver_fixture)
         page.switch_to_module_iframe('设备基础管理,封存设备报废')
         return page
+
+    @allure.feature("列表页")
+    @allure.story("权限")
+    @allure.title("角色：{role}登录显示的【功能按钮】")
     @pytest.mark.parametrize("dept_id, role,expected_results",
                              load_json(r'JSON\JSON_case\封存设备报废\登录功能权限.json'))
-    def test_scrap_list_button_permission(self,login_driver_new, dept_id, role, expected_results):
-        """
-        不同角色登录显示不同功能按钮权限
-        """
-        page=self.enter_module(login_driver_new, dept_id, role)
+    def test_scrap_list_button_permission(self, login_driver_new, dept_id, role, expected_results):
+        page = self.enter_module(login_driver_new, dept_id, role)
         actual_results = page.list_button_class.buttons()
         print(f"当前角色：{role}，实际结果：{actual_results}")
         print(f"当前角色：{role}，预期结果：{expected_results}")
 
+    @allure.feature("列表页")
+    @allure.story("权限")
+    @allure.title("角色：【{role}】登录显示的【列表数据】")
     @pytest.mark.parametrize("dept_id, role,expected_results_sql",
                              load_json(r'JSON\JSON_case\封存设备报废\登录列表数据权限.json'))
-    def test_year_plan_list_data_permission(self,login_driver_new, dept_id, role, expected_results_sql):
-        """
-        功能：不同角色登录显示不同的列表数据
-        """
+    def test_year_plan_list_data_permission(self, login_driver_new, dept_id, role, expected_results_sql):
         page = self.enter_module(login_driver_new, dept_id, role)
         page.list_form.load_data()
         actual_results = page.list_form.get_list_data()
         data_new = [i[2:] for i in actual_results]
         # print(f"当前角色：{role}，实际结果：{data_new}")
-        sql  = r'assertion_sql\封存设备报废\封存设备报废sql.txt'
-        expected_result = Assertion.assertion_lists(sql,expected_results_sql)
+        sql = r'assertion_sql\封存设备报废\封存设备报废sql.txt'
+        expected_result = Assertion.assertion_lists(sql, expected_results_sql)
         # print(f"当前角色：{role}，预期结果：{expected_result}")
         for list1, list2 in zip(sorted(expected_result, key=str), sorted(data_new, key=str)):
             if len(list1) != len(list2):
@@ -56,14 +61,13 @@ class TestScrap:
             else:
                 assert list1 == list2
 
-
+    @allure.feature("列表页")
+    @allure.story("数据查询功能")
+    @allure.title("【封存设备报废】列表页按照查询条件进行数据查询")
     @pytest.mark.parametrize("case,case2",
                              load_json(r'JSON\JSON_case\封存设备报废\主表列表页查询条件用例.json'))
-    def test_scrap_list_query(self,login_driver_new, case, case2):
-        """
-        功能：列表页查询条件·······················
-        """
-        self.enter_module(login_driver_new, "040S","分公司设备管理员")
+    def test_scrap_list_query(self, login_driver_new, case, case2):
+        self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
         actual_results = query_page.list_process(['list'], **case)
         print(f'页面上显示的实际结果是：{actual_results}')
@@ -76,15 +80,15 @@ class TestScrap:
             else:
                 assert sorted(list1) == sorted(list2)
 
-
+    @allure.feature("编辑页")
+    @allure.story("权限")
+    @allure.title("编辑页字段核对")
     @pytest.mark.parametrize("expected_results",
                              [
-                            ['报废类型', '申请类型', '报废日期', '申请时间', '申请人', '审批状态', '报废原因', '申请部门', '申请分公司']
+                                 ['报废类型', '申请类型', '报废日期', '申请时间', '申请人', '审批状态', '报废原因',
+                                  '申请部门', '申请分公司']
                              ])
-    def test_scrap_edit_fields(self,login_driver_new, expected_results):
-        """
-        编辑页校验字段用例
-        """
+    def test_scrap_edit_fields(self, login_driver_new, expected_results):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         page.list_button_class.button('新增')
         page.switch_to_edit_iframe()
@@ -94,7 +98,9 @@ class TestScrap:
         print(f'新增页面所有的预期字段为:{expected_results}')
         assert expected_results == actual_results
 
-
+    @allure.feature("编辑页")
+    @allure.story("新增")
+    @allure.title("编辑页新增数据")
     @pytest.mark.parametrize("case",
                              [({'报废类型': '正常报废设备',
                                 '报废日期': '2025-06-12 0810',
@@ -103,10 +109,7 @@ class TestScrap:
                               ({'报废类型': '非正常报废设备',
                                 '报废原因': '主要结构和部件损坏严重无法修复或修复费用超过设备原值百分之八十'}),
                               ])
-    def test_scrap_edit(self,login_driver_new, case):
-        """
-        主表编辑功能
-        """
+    def test_scrap_edit(self, login_driver_new, case):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         log_name = find_user("040S", "分公司设备管理员")
         user_name = User.user_name(log_name)
@@ -116,7 +119,7 @@ class TestScrap:
         page.list_button_class.button('新增')
         page.switch_to_edit_iframe()
         edit_page = EditPageNew(login_driver_new, TestScrap.json_path)
-        read_field = edit_page.get_only_read_text('申请类型','申请人','审批状态','申请部门','申请分公司')
+        read_field = edit_page.get_only_read_text('申请类型', '申请人', '审批状态', '申请部门', '申请分公司')
         assert '报废' == read_field['申请类型']
         assert user_name == read_field['申请人']
         assert '待提交' == read_field['审批状态']
@@ -135,16 +138,16 @@ class TestScrap:
         print(f'保存后的数据总数：{count_new}')
         assert count_new - count == 1
 
+    @allure.feature("编辑页")
+    @allure.story("新增")
+    @allure.title("编辑页新增数据,输入错误的格式，获取提示")
     @pytest.mark.parametrize("case",
                              [({'报废类型': '正常报废设备',
                                 '报废日期': '2025-06-12 0810',
                                 '申请时间': '2025-06-12 771010',
                                 '报废原因': '主要结构和部件损坏严重无法修复或修复费用超过设备原值百分之八十'})
                               ])
-    def test_scrap_edit_error(self,login_driver_new, case):
-        """
-        主表编辑填写错误的时间格式用例
-        """
+    def test_scrap_edit_error(self, login_driver_new, case):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         count = page.list_form.data_count()
         print(f'保存前的数据总数：{count}')
@@ -158,16 +161,16 @@ class TestScrap:
         print(error_msg)
         assert '申请时间: 请正确录入' == error_msg
 
+    @allure.feature("编辑页")
+    @allure.story("新增")
+    @allure.title("编辑页新增数据,获取必填校验提示信息")
     @pytest.mark.parametrize('case,expected_results',
                              [(
                                      {'报废类型': '正常报废设备',
                                       '报废原因': '因设备陈旧、技术性能低，无利用改造价值的'},
                                      ['报废类型: 不能为空', '报废原因: 不能为空']
                              )])
-    def test_scrap_edit_required(self,login_driver_new, case, expected_results):
-        """
-        年度计划编辑时必填项校验用例。
-        """
+    def test_scrap_edit_required(self, login_driver_new, case, expected_results):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         page.list_button_class.button('新增')
         page.switch_to_edit_iframe()
@@ -178,11 +181,10 @@ class TestScrap:
             print(f'实际结果：{actual_result}')
             assert expected_result == actual_result
 
-
-    def test_scrap_list_delete_data(self,login_driver_new):
-        """
-        删除数据用例
-        """
+    @allure.feature("列表页")
+    @allure.story("删除")
+    @allure.title("列表页删除数据，获取提示信息")
+    def test_scrap_list_delete_data(self, login_driver_new):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
         count = query_page.delete_process(['list'], 审批状态='待提交')
@@ -193,15 +195,13 @@ class TestScrap:
         print(f'删除后的数据总数：{count2}')
         assert int(count) - int(count2) == 1
 
-
-
-    def test_scrap_list_delete_data2(self,login_driver_new):
-        """
-        删除不符合条件的数据
-        """
+    @allure.feature("列表页")
+    @allure.story("删除")
+    @allure.title("列表页删除【不符合条件】的数据，获取提示信息")
+    def test_scrap_list_delete_data2(self, login_driver_new):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
-        actual_results, count = query_page.not_delete_process(['list'],审批状态='已提交')
+        actual_results, count = query_page.not_delete_process(['list'], 审批状态='已提交')
         page.switch_to_list_iframe()
         page.list_button_class.button('查询')
         count2 = page.list_form.data_count()
@@ -211,18 +211,18 @@ class TestScrap:
         assert '只能删除审批状态为待提交的记录！' == actual_results
         assert count == count2
 
+    @allure.feature("子表【设备列表】")
+    @allure.story("权限")
+    @allure.title("角色：{role}登录显示的【功能按钮】")
     @pytest.mark.parametrize("case,expected_results",
                              [
                                  ({'审批状态': '待提交'}, ['查询', '新增', '查看', '删除', '批量新增']),
-                              ({'审批状态': '已提交'}, ['查询', '新增', '查看', '删除'])
+                                 ({'审批状态': '已提交'}, ['查询', '新增', '查看', '删除'])
                              ])
-    def test_year_plan_sublist_button_permission(self,login_driver_new, case, expected_results):
-        """
-        功能：子表按钮权限
-        """
+    def test_year_plan_sublist_button_permission(self, login_driver_new, case, expected_results):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
-        query_page.list_input(['list'],**case)
+        query_page.list_input(['list'], **case)
         page.list_button_class.button('查询')
         page.list_button_class.button('查看')
         page.switch_to_edit_iframe()
@@ -233,30 +233,29 @@ class TestScrap:
         print(f'预期结果：{expected_results}')
         assert expected_results == actual_results
 
-
+    @allure.feature("子表【设备列表】")
+    @allure.story("数据查询功能")
+    @allure.title("子表【设备列表】列表页按照查询条件进行数据查询")
+    @allure.description("bug：无法按照【设备编号】【操作工】【维修工】查询到数据")
     @pytest.mark.parametrize("case,case2",
                              load_json(
                                  r'JSON\JSON_case\封存设备报废\子表\子表列表页查询条件用例.json'))
-    def test_scrap_sublist_list_query(self,login_driver_new, case, case2):
-        """
-        子表列表的查询功能。
-        bug：无法按照【设备编号】【操作工】【维修工】查询到数据
-        """
+    def test_scrap_sublist_list_query(self, login_driver_new, case, case2):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
-        query_page.list_input(['list'],报废日期='2025-06-12 08:10')
+        query_page.list_input(['list'], 报废日期='2025-06-12 08:10')
         page.list_button_class.button('查询')
         page.list_button_class.button('查看')
         page.switch_to_edit_iframe()
         page.foot_tabs.click_tabs('设备列表')
         page.switch_to_foot_tabs_iframe()
         query_page2 = QueryPageNew(login_driver_new, TestScrap.json_path2)
-        actual_results = query_page2.list_process(['list','foot'],**case)
+        actual_results = query_page2.list_process(['list', 'foot'], **case)
         print(f'页面上显示的实际结果是：{actual_results}')
         sql = r'assertion_sql\封存设备报废\子表设备列表sql.txt'
         expected_results = Assertion.query_assertion(sql, **case2)
         print(f'数据库查询出来的预期结果是：{expected_results}')
-        for i, j in zip(expected_results,actual_results):
+        for i, j in zip(expected_results, actual_results):
             for a, b in zip(i, j):
                 for e, f in zip(a, b):
                     if isinstance(e, str) and isinstance(f, str):
@@ -268,11 +267,10 @@ class TestScrap:
                     else:
                         assert (e == f)
 
-
-    def test_scrap_edit_sublist_edit_fields(self,login_driver_new):
-        """
-        功能：子表新增明细--编辑页所有字段是否符合需求
-        """
+    @allure.feature("子表【设备列表】")
+    @allure.story("权限")
+    @allure.title("子表【设备列表】编辑页字段核对")
+    def test_scrap_edit_sublist_edit_fields(self, login_driver_new):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         page.list_button_class.button('新增')
         page.switch_to_edit_iframe()
@@ -287,17 +285,18 @@ class TestScrap:
         time.sleep(1)
         # # 切换到子表的新增页面
         page.switch_to_edit_iframe()
-        expected_results = ['设备编号', '设备名称', '规格型号', '设备类型', '设备状态', '使用状态', '固资编号', '固资原值',
+        expected_results = ['设备编号', '设备名称', '规格型号', '设备类型', '设备状态', '使用状态', '固资编号',
+                            '固资原值',
                             '使用年月', '报废日期', '所属分公司', '使用分公司', '所处车间', '所处班组', '所处具体位置',
                             '操作工', '维修工', '备注']
         actual_results = page.edit_form.edit_fields()
         print(f'页面显示的实际字段为{actual_results}')
         assert expected_results == actual_results
 
-    def test_scrap_edit_sublist_asset(self,login_driver_new):
-        """
-        功能：子表新增明细--设备弹出框数据校验
-        """
+    @allure.feature("子表【设备列表】")
+    @allure.story("权限")
+    @allure.title("子表【设备列表】备弹出框数据校验")
+    def test_scrap_edit_sublist_asset(self, login_driver_new):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
         query_page.list_input(['list'], 审批状态='待提交', 申请时间='2025-06-11')
@@ -324,11 +323,10 @@ class TestScrap:
             print(f'查询出来的数据总数为：{expected_results}')
         assert len(expected_results) == actual_results
 
-
-    def test_scrap_edit_sublist_add(self,login_driver_new):
-        """
-        功能：子表新增明细--编辑页新增保存，并且校验所有【只读字段】数据内容是否符合需求
-        """
+    @allure.feature("子表【设备列表】")
+    @allure.story("新增")
+    @allure.title("子表【设备列表】新增，并校验只读字段")
+    def test_scrap_edit_sublist_add(self, login_driver_new):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         page.list_button_class.button('新增')
         page.switch_to_edit_iframe()
@@ -348,8 +346,10 @@ class TestScrap:
         list_01 = '设备名称', '规格型号', '设备类型', '设备状态', '使用状态', '固资编号', '固资原值', '使用年月', '报废日期', '所属分公司', '使用分公司', '所处车间', '所处班组', '所处具体位置', '操作工', '维修工'
         actual_results = edit_page2.get_only_read_text(*list_01)
         expected_results = {'设备名称': '交叉杆探伤机', '规格型号': 'CDW-2000', '设备类型': 'A', '设备状态': '封存',
-                            '使用状态': '未开机', '固资编号': '170000000763', '固资原值': '24.8', '使用年月': '2013-09-01',
-                            '报废日期': '', '所属分公司': '包头分公司', '使用分公司': '包头分公司', '所处车间': '段修车间',
+                            '使用状态': '未开机', '固资编号': '170000000763', '固资原值': '24.8',
+                            '使用年月': '2013-09-01',
+                            '报废日期': '', '所属分公司': '包头分公司', '使用分公司': '包头分公司',
+                            '所处车间': '段修车间',
                             '所处班组': '探伤组', '所处具体位置': '调车机库',
                             '操作工': '徐潇, 于良, 周呈飞, 王再辉, 张正龙02', '维修工': '高宏宇, 郝广龙'}
         assert expected_results == actual_results
@@ -362,11 +362,10 @@ class TestScrap:
         print(f'保存后的数据总数：{count2}')
         assert count2 - count == 1
 
-
-    def test_scrap_edit_workflow(self,login_driver_new):
-        """
-        功能：提交本人的工作流
-        """
+    @allure.feature("编辑页")
+    @allure.story("提交数据")
+    @allure.title("提交本人的草稿状态数据，获取提示信息")
+    def test_scrap_edit_workflow(self, login_driver_new):
         page = self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         page.list_button_class.button('新增')
         page.switch_to_edit_iframe()
@@ -393,15 +392,13 @@ class TestScrap:
         expected_results = '任务已处理,流程当前到达:公司设备专职【国能铁路装备有限责任公司:周元哲,国能铁路装备有限责任公司:胡志伟,国能铁路装备有限责任公司:高建,国能铁路装备有限责任公司:呼叫中心使用】'
         assert expected_results == msg
 
-
-
-    def test_scrap_edit_workflow2(self,login_driver_new):
-        """
-        功能：提交别人的工作流
-        """
-        page = self.enter_module(login_driver_new, "040S", "分公司设备管理员",'liujinxiu')
+    @allure.feature("编辑页")
+    @allure.story("提交数据")
+    @allure.title("提交非本人的草稿状态数据，获取提示信息")
+    def test_scrap_edit_workflow2(self, login_driver_new):
+        page = self.enter_module(login_driver_new, "040S", "分公司设备管理员", 'liujinxiu')
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
-        query_page.list_input(['list'], 申请人={'登录名':'梁建桐'}, 审批状态='待提交')
+        query_page.list_input(['list'], 申请人={'登录名': '梁建桐'}, 审批状态='待提交')
         page.list_button_class.button('查询')
         page.list_button_class.button('查看')
         page.switch_to_edit_iframe()
@@ -413,16 +410,16 @@ class TestScrap:
         page.workflow_input('提交', '同意提交')
         msg = page.tip_message()
         print(f'实际获取到的提示信息为：{msg}')
-        expected_results ='任务已处理,流程当前到达:公司设备专职【国能铁路装备有限责任公司:周元哲,国能铁路装备有限责任公司:胡志伟,国能铁路装备有限责任公司:高建,国能铁路装备有限责任公司:呼叫中心使用】'
+        expected_results = '任务已处理,流程当前到达:公司设备专职【国能铁路装备有限责任公司:周元哲,国能铁路装备有限责任公司:胡志伟,国能铁路装备有限责任公司:高建,国能铁路装备有限责任公司:呼叫中心使用】'
         assert expected_results == msg
 
-    def test_scrap_edit_workflow3(self,login_driver_new):
-        """
-        功能：驳回工作流，并校验状态
-        """
+    @allure.feature("编辑页")
+    @allure.story("提交数据")
+    @allure.title("驳回数据，获取提示信息")
+    def test_scrap_edit_workflow3(self, login_driver_new):
         page = self.enter_module(login_driver_new, "00101", "装备公司设备工程部")
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
-        query_page.list_input(['list'], 申请人={'登录名':'liujinxiu'},审批状态='已提交')
+        query_page.list_input(['list'], 申请人={'登录名': 'liujinxiu'}, 审批状态='已提交')
         page.list_button_class.button('查询')
         page.list_button_class.button('查看')
         page.switch_to_edit_iframe()
@@ -436,13 +433,12 @@ class TestScrap:
         edit_page = EditPageNew(login_driver_new, TestScrap.json_path)
         mag2 = edit_page.get_only_read_text('审批状态')
         print(f'实际获取到的审批状态为：{mag2}')
-        assert '已驳回'==mag2['审批状态']
+        assert '已驳回' == mag2['审批状态']
 
-
-    def test_scrap_edit_workflow4(self,login_driver_new):
-        """
-        功能：结束工作流，并校验状态
-        """
+    @allure.feature("编辑页")
+    @allure.story("提交数据")
+    @allure.title("结束工作流，获取提示信息")
+    def test_scrap_edit_workflow4(self, login_driver_new):
         page = self.enter_module(login_driver_new, "00101", "装备公司设备工程部")
         query_page = QueryPageNew(login_driver_new, TestScrap.json_path)
         query_page.list_input(['list'], 审批状态='已提交')
@@ -459,5 +455,3 @@ class TestScrap:
         mag2 = edit_page.get_only_read_text('审批状态')
         print(f'实际获取到的审批状态为：{mag2}')
         assert '已通过' == mag2['审批状态']
-
-

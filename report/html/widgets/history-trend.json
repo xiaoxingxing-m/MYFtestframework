@@ -1,10 +1,10 @@
 [ {
   "data" : {
-    "failed" : 7,
-    "broken" : 25,
-    "skipped" : 1,
-    "passed" : 59,
+    "failed" : 0,
+    "broken" : 0,
+    "skipped" : 0,
+    "passed" : 16,
     "unknown" : 0,
-    "total" : 92
+    "total" : 16
   }
 } ]

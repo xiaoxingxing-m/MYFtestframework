@@ -25,24 +25,26 @@ page = self.enter_module(login_driver_new, dept_id, role)
 '''
 
 
-class TestScrap:
-    json_path = r'JSON\JSON_page\封存设备报废\主表.json'
-    json_path2 = r'JSON\JSON_page\封存设备报废\子表\设备列表.json'
+class TestAsset:
+    json_path = r'JSON\JSON_page\设备基础管理\生产设备总账.json'
+    json_path2 = r'JSON\JSON_page\配件更换记录\配件更换记录.json'
+
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
         login = LoginPageNew(driver_fixture)
         login.json_login(dept_id, role, log_name)
         time.sleep(1)
         page = BasePageOperation(driver_fixture)
-        page.switch_to_module_iframe('设备基础管理,封存设备报废')
+        page.switch_to_module_iframe('设备基础管理,设备台账,生产设备总台账')
         return page
+
     @pytest.mark.parametrize("dept_id, role,expected_results",
-                             load_json(r'JSON\JSON_case\封存设备报废\登录功能权限.json'))
-    def test_scrap_list_button_permission(self,login_driver_new, dept_id, role, expected_results):
+                             load_json(r'JSON\JSON_case\生产设备总台账\登录功能权限.json'))
+    def test_asset_list_button_permission(self, login_driver_new, dept_id, role, expected_results):
         """
         不同角色登录显示不同功能按钮权限
         """
-        page=self.enter_module(login_driver_new, dept_id, role)
+        page = self.enter_module(login_driver_new, dept_id, role)
         actual_results = page.list_button_class.buttons()
-        print(f"当前角色：{role}，实际结果：{actual_results}")
-        print(f"当前角色：{role}，预期结果：{expected_results}")
+        assert expected_results == actual_results
+

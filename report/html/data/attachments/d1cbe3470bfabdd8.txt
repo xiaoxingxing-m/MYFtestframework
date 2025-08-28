@@ -1,5 +1,0 @@
-INFO     root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
-INFO     root:decorator.py:13 Function：find_user took 0.0070 seconds to execute
-INFO     root:log.py:57 当前登录用户为:白应德
-INFO     root:main_fit.py:77 当前 mf.menuStyle 的值: None
-ERROR    root:Base_find_element.py:41 🚀🚀❌❌超时，无法定位到 //*[@id="user-text"] 元素

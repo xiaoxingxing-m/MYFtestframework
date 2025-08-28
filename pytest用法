@@ -1,11 +1,11 @@
-pytest --collect-only #统计测试用例总数（仅收集不执行）
-pytest test_case/ --collect-only 仅统计 test_case/ 目录下的测试用例。
+pytest --collect-only                  #统计测试用例总数（仅收集不执行）
+pytest test_case/ --collect-only       #仅统计 test_case/ 目录下的测试用例。
 
 pytest -v --collect-only（更详细的收集信息）
 直接运行 pytest（默认执行所有用例）
 pytest -q（简洁模式）
 
-
+'''
 #使用webdriver-manager自动管理webdriver
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
@@ -28,8 +28,61 @@ from selenium import webdriver
 from webdriver_manager.chrome import ChromeDriverManager
 
 driver = webdriver.Chrome(ChromeDriverManager().install())
+'''
 
 
+
+'''
 命令行输入。快速生成依赖
 pip freeze > requirements.txt
 pip install -r requirements.txt
+'''
+
+'''
+BDD 风格标记（行为驱动开发）
+@allure.epic("电商系统")
+作用：定义史诗级需求（最高层级），通常对应产品大功能模块。
+
+@allure.feature("用户登录")
+作用：描述功能模块，属于 epic 的子集，可理解为测试类级别的模块划分。
+
+@allure.story("密码错误登录")
+作用：描述具体测试场景，属于 feature 的子集，对应单个测试用例的场景。
+
+严重性标记（优先级）
+@allure.severity(severity_level.BLOCKER)(severity_level.CRITICAL) (severity_level.NORMAL)
+# 只运行优先级为 normal 和 critical 的用例
+pytest --allure-severities=normal,critical
+
+基础信息标记
+@allure.title("用户登录-密码错误场景")
+作用：自定义测试用例标题（覆盖函数名）。
+
+@allure.description("验证密码错误时是否提示正确信息")
+作用：添加用例描述文本。
+
+@allure.testcase(url, name)
+作用：关联外部测试用例管理系统（如 Jira、TestRail）
+
+动态步骤标记
+通过 with allure.step() 描述测试步骤，增强报告可读性
+def test_user_registration():
+    with allure.step("1. 打开注册页面"):
+        open_registration_page()
+
+    with allure.step("2. 填写表单并提交"):
+        fill_form_and_submit()
+
+    with allure.step("3. 验证注册成功"):
+        assert user_registered_successfully()
+
+附件标记
+通过 allure.attach 添加截图、日志等附件
+def test_with_attachment():
+    # 模拟截图操作
+    screenshot = "screenshot.png"
+    with open(screenshot, "rb") as f:
+        allure.attach.file(
+            source=screenshot,
+            name="登录页面截图",
+            attachment_type=allure.attachment_type.PNG)

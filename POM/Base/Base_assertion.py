@@ -1,5 +1,5 @@
 import logging
-from commons.utils import connect_oracle, format_output, connect_oracle_parameterization, connect_oracle_new
+from commons.utils import connect_oracle, format_output, connect_oracle_new
 
 
 class Assertion:

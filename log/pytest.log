@@ -1,86 +1,292 @@
-'2025-08-26 16:52:37 - conftest.py[line:30] - 调用的函数：login_driver_new - INFO - ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do'
-'2025-08-26 16:52:37 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：find_user took 0.0030 seconds to execute'
-'2025-08-26 16:52:38 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
-'2025-08-26 16:52:38 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
-'2025-08-26 16:52:39 - Base_page_operation.py[line:256] - 调用的函数：switch_to_module_iframe - INFO - 已经切换回主iframe'
-'2025-08-26 16:52:39 - main_fit.py[line:36] - 调用的函数：splitter_pane1 - INFO - 成功获取到 splitter_pane1_element 元素'
-'2025-08-26 16:52:39 - main_fit.py[line:37] - 调用的函数：splitter_pane1 - INFO - splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}'
-'2025-08-26 16:52:39 - main_fit.py[line:69] - 调用的函数：menu_class - INFO - 成功获取到 menu_element 元素'
-'2025-08-26 16:52:39 - main_fit.py[line:84] - 调用的函数：menu_p - INFO - 成功获取到 menu_p_element 元素'
-'2025-08-26 16:52:39 - main_fit.py[line:85] - 调用的函数：menu_p - INFO - menu_p_element 属性：{'class': 'menu-item has-children item-left'}'
-'2025-08-26 16:52:39 - main_fit.py[line:36] - 调用的函数：splitter_pane1 - INFO - 成功获取到 splitter_pane1_element 元素'
-'2025-08-26 16:52:39 - main_fit.py[line:37] - 调用的函数：splitter_pane1 - INFO - splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}'
-'2025-08-26 16:52:39 - main_fit.py[line:69] - 调用的函数：menu_class - INFO - 成功获取到 menu_element 元素'
-'2025-08-26 16:52:39 - main_fit.py[line:94] - 调用的函数：menu_c - INFO - 成功获取到 menu_c_element 元素'
-'2025-08-26 16:52:39 - main_fit.py[line:95] - 调用的函数：menu_c - INFO - menu_c_element 属性：{'class': 'menu-item'}'
-'2025-08-26 16:52:39 - Base_page_operation.py[line:262] - 调用的函数：switch_to_module_iframe - INFO - 已经切换回主iframe'
-'2025-08-26 16:52:39 - main_fit.py[line:48] - 调用的函数：splitter_pane - INFO - 成功获取到 splitter_pane_element 元素'
-'2025-08-26 16:52:39 - main_fit.py[line:49] - 调用的函数：splitter_pane - INFO - splitter_pane_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane2', 'id': '', 'style': 'width: 1665px; height: 953px; left: 255px; top: 0px;'}'
-'2025-08-26 16:52:39 - main_fit.py[line:58] - 调用的函数：main_tabs - INFO - 成功获取到 main_tabs_element 元素'
-'2025-08-26 16:52:39 - main_fit.py[line:59] - 调用的函数：main_tabs - INFO - main_tabs_element 属性：{'class': 'mini-tabs mini-tabs-position-top', 'id': 'main-tabs', 'style': 'border-width: 0px; width: 100%; height: 100%; padding: 0px;'}'
-'2025-08-26 16:52:39 - tabstable.py[line:36] - 调用的函数：tabs_table - INFO - 成功获取到tabs_scroll_element元素'
-'2025-08-26 16:52:39 - tabstable.py[line:37] - 调用的函数：tabs_table - INFO - tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}'
-'2025-08-26 16:52:39 - tabstable.py[line:60] - 调用的函数：tabs_boys - INFO - 成功获取到tabs_boys_element元素'
-'2025-08-26 16:52:39 - tabstable.py[line:61] - 调用的函数：tabs_boys - INFO - tabs_boys_element 属性：{'class': 'mini-tabs-bodys mini-tabs-body-top', 'style': 'padding: 0px; width: 1663px; height: 915px;'}'
-'2025-08-26 16:52:39 - tabstable.py[line:72] - 调用的函数：tab_iframe - INFO - 成功获取到iframe_element元素'
-'2025-08-26 16:52:39 - tabstable.py[line:73] - 调用的函数：tab_iframe - INFO - tab_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiastchangestatus.do?themeId=ptaiAssetSealed&retrieve=true&_t=424673&_winid=w9353'
-'2025-08-26 16:52:39 - tabstable.py[line:74] - 调用的函数：tab_iframe - INFO - tab_iframe_element 属性：{'frameborder': '0', 'name': 'mini-iframe-10', 'src': 'http://172.16.80.101:8090/ptai/ptaiastchangestatus.do?themeId=ptaiAssetSealed&retrieve=true&_t=424673&_winid=w9353', 'style': 'width:100%;height:100%;'}'
-'2025-08-26 16:52:40 - Base_page_operation.py[line:265] - 调用的函数：switch_to_module_iframe - INFO - 已经切换到('设备基础管理,封存设备报废',)pane_iframe'
-'2025-08-26 16:52:40 - iframe.py[line:144] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素'
-'2025-08-26 16:52:40 - iframe.py[line:145] - 调用的函数：list_form - INFO - list_form_element属性：list-form'
-'2025-08-26 16:52:40 - iframe.py[line:146] - 调用的函数：list_form - INFO - list_form_element属性：post'
-'2025-08-26 16:52:41 - listform.py[line:62] - 调用的函数：datagrid - INFO - 成功获取到 datagrid_element 元素'
-'2025-08-26 16:52:41 - listform.py[line:63] - 调用的函数：datagrid - INFO - datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}'
-'2025-08-26 16:52:41 - listform.py[line:72] - 调用的函数：grid_border - INFO - 成功获取到 grid_border_element 元素'
-'2025-08-26 16:52:41 - listform.py[line:73] - 调用的函数：grid_border - INFO - grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}'
-'2025-08-26 16:52:41 - listform.py[line:82] - 调用的函数：grid_viewport - INFO - 成功获取到grid_viewport元素'
-'2025-08-26 16:52:41 - listform.py[line:83] - 调用的函数：grid_viewport - INFO - grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}'
-'2025-08-26 16:52:41 - listform.py[line:182] - 调用的函数：panel_toolbar - INFO - 成功获取到panel_toolbar元素'
-'2025-08-26 16:52:41 - listform.py[line:183] - 调用的函数：panel_toolbar - INFO - panel_toolbar_element 属性: {'class': 'mini-panel-toolbar', 'style': ''}'
-'2025-08-26 16:52:41 - listform.py[line:194] - 调用的函数：list_toolbar - INFO - 成功获取到list_toolbar_element元素'
-'2025-08-26 16:52:41 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}'
-'2025-08-26 16:52:41 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素'
-'2025-08-26 16:52:41 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}'
-'2025-08-26 16:52:50 - conftest.py[line:30] - 调用的函数：login_driver_new - INFO - ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do'
-'2025-08-26 16:52:50 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：find_user took 0.0020 seconds to execute'
-'2025-08-26 16:52:50 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
-'2025-08-26 16:52:50 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
-'2025-08-26 16:52:51 - Base_page_operation.py[line:256] - 调用的函数：switch_to_module_iframe - INFO - 已经切换回主iframe'
-'2025-08-26 16:52:51 - main_fit.py[line:36] - 调用的函数：splitter_pane1 - INFO - 成功获取到 splitter_pane1_element 元素'
-'2025-08-26 16:52:51 - main_fit.py[line:37] - 调用的函数：splitter_pane1 - INFO - splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}'
-'2025-08-26 16:52:51 - main_fit.py[line:69] - 调用的函数：menu_class - INFO - 成功获取到 menu_element 元素'
-'2025-08-26 16:52:51 - main_fit.py[line:84] - 调用的函数：menu_p - INFO - 成功获取到 menu_p_element 元素'
-'2025-08-26 16:52:51 - main_fit.py[line:85] - 调用的函数：menu_p - INFO - menu_p_element 属性：{'class': 'menu-item has-children item-left'}'
-'2025-08-26 16:52:52 - main_fit.py[line:36] - 调用的函数：splitter_pane1 - INFO - 成功获取到 splitter_pane1_element 元素'
-'2025-08-26 16:52:52 - main_fit.py[line:37] - 调用的函数：splitter_pane1 - INFO - splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}'
-'2025-08-26 16:52:52 - main_fit.py[line:69] - 调用的函数：menu_class - INFO - 成功获取到 menu_element 元素'
-'2025-08-26 16:52:52 - main_fit.py[line:94] - 调用的函数：menu_c - INFO - 成功获取到 menu_c_element 元素'
-'2025-08-26 16:52:52 - main_fit.py[line:95] - 调用的函数：menu_c - INFO - menu_c_element 属性：{'class': 'menu-item'}'
-'2025-08-26 16:52:52 - Base_page_operation.py[line:262] - 调用的函数：switch_to_module_iframe - INFO - 已经切换回主iframe'
-'2025-08-26 16:52:52 - main_fit.py[line:48] - 调用的函数：splitter_pane - INFO - 成功获取到 splitter_pane_element 元素'
-'2025-08-26 16:52:52 - main_fit.py[line:49] - 调用的函数：splitter_pane - INFO - splitter_pane_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane2', 'id': '', 'style': 'width: 1665px; height: 953px; left: 255px; top: 0px;'}'
-'2025-08-26 16:52:52 - main_fit.py[line:58] - 调用的函数：main_tabs - INFO - 成功获取到 main_tabs_element 元素'
-'2025-08-26 16:52:52 - main_fit.py[line:59] - 调用的函数：main_tabs - INFO - main_tabs_element 属性：{'class': 'mini-tabs mini-tabs-position-top', 'id': 'main-tabs', 'style': 'border-width: 0px; width: 100%; height: 100%; padding: 0px;'}'
-'2025-08-26 16:52:52 - tabstable.py[line:36] - 调用的函数：tabs_table - INFO - 成功获取到tabs_scroll_element元素'
-'2025-08-26 16:52:52 - tabstable.py[line:37] - 调用的函数：tabs_table - INFO - tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}'
-'2025-08-26 16:52:52 - tabstable.py[line:60] - 调用的函数：tabs_boys - INFO - 成功获取到tabs_boys_element元素'
-'2025-08-26 16:52:52 - tabstable.py[line:61] - 调用的函数：tabs_boys - INFO - tabs_boys_element 属性：{'class': 'mini-tabs-bodys mini-tabs-body-top', 'style': 'padding: 0px; width: 1663px; height: 915px;'}'
-'2025-08-26 16:52:52 - tabstable.py[line:72] - 调用的函数：tab_iframe - INFO - 成功获取到iframe_element元素'
-'2025-08-26 16:52:52 - tabstable.py[line:73] - 调用的函数：tab_iframe - INFO - tab_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiastchangestatus.do?themeId=ptaiAssetSealed&retrieve=true&_t=100391&_winid=w9281'
-'2025-08-26 16:52:52 - tabstable.py[line:74] - 调用的函数：tab_iframe - INFO - tab_iframe_element 属性：{'frameborder': '0', 'name': 'mini-iframe-10', 'src': 'http://172.16.80.101:8090/ptai/ptaiastchangestatus.do?themeId=ptaiAssetSealed&retrieve=true&_t=100391&_winid=w9281', 'style': 'width:100%;height:100%;'}'
-'2025-08-26 16:52:52 - Base_page_operation.py[line:265] - 调用的函数：switch_to_module_iframe - INFO - 已经切换到('设备基础管理,封存设备报废',)pane_iframe'
-'2025-08-26 16:52:52 - iframe.py[line:144] - 调用的函数：list_form - INFO - 成功获取到list_form_element元素'
-'2025-08-26 16:52:52 - iframe.py[line:145] - 调用的函数：list_form - INFO - list_form_element属性：list-form'
-'2025-08-26 16:52:52 - iframe.py[line:146] - 调用的函数：list_form - INFO - list_form_element属性：post'
-'2025-08-26 16:52:52 - listform.py[line:62] - 调用的函数：datagrid - INFO - 成功获取到 datagrid_element 元素'
-'2025-08-26 16:52:52 - listform.py[line:63] - 调用的函数：datagrid - INFO - datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}'
-'2025-08-26 16:52:52 - listform.py[line:72] - 调用的函数：grid_border - INFO - 成功获取到 grid_border_element 元素'
-'2025-08-26 16:52:52 - listform.py[line:73] - 调用的函数：grid_border - INFO - grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}'
-'2025-08-26 16:52:52 - listform.py[line:82] - 调用的函数：grid_viewport - INFO - 成功获取到grid_viewport元素'
-'2025-08-26 16:52:52 - listform.py[line:83] - 调用的函数：grid_viewport - INFO - grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}'
-'2025-08-26 16:52:52 - listform.py[line:182] - 调用的函数：panel_toolbar - INFO - 成功获取到panel_toolbar元素'
-'2025-08-26 16:52:52 - listform.py[line:183] - 调用的函数：panel_toolbar - INFO - panel_toolbar_element 属性: {'class': 'mini-panel-toolbar', 'style': ''}'
-'2025-08-26 16:52:52 - listform.py[line:194] - 调用的函数：list_toolbar - INFO - 成功获取到list_toolbar_element元素'
-'2025-08-26 16:52:52 - listform.py[line:195] - 调用的函数：list_toolbar - INFO - list_toolbar_element 属性: {'class': 'mini-toolbar', 'id': 'list-toolbar'}'
-'2025-08-26 16:52:52 - listform.py[line:205] - 调用的函数：toolbar_button - INFO - 成功获取到toolbar_button_element元素'
-'2025-08-26 16:52:52 - listform.py[line:206] - 调用的函数：toolbar_button - INFO - toolbar_button_element 属性: {'id': 'toolbar-items'}'
+'2025-08-27 15:37:59 - conftest.py[line:49] - 调用的函数：login_driver_m - INFO - ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do'
+'2025-08-27 15:38:00 - mini_tips.py[line:26] - 调用的函数：get_reminder_msg - INFO - 成功获取到mini-tips_element元素'
+'2025-08-27 15:38:00 - mini_tips.py[line:27] - 调用的函数：get_reminder_msg - INFO - mini-tips_element属性：mini-tips mini-tips-danger'
+'2025-08-27 15:38:00 - mini_tips.py[line:28] - 调用的函数：get_reminder_msg - INFO - 返回switch_to.default_content'
+'2025-08-27 15:38:00 - mini_tips.py[line:29] - 调用的函数：get_reminder_msg - INFO - 开始页面解析'
+'2025-08-27 15:38:00 - mini_tips.py[line:31] - 调用的函数：get_reminder_msg - INFO - 完成页面解析'
+'2025-08-27 15:38:00 - decorator.py[line:13] - 调用的函数：wrapper - INFO - Function：get_reminder_msg took 0.0410 seconds to execute'
+'2025-08-27 15:38:00 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '装备公司领导' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='00101'
+'
+'2025-08-27 15:38:00 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:装备公司领导'
+'2025-08-27 15:38:01 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:01 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:01 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '装备公司设备工程部' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='00101'
+'
+'2025-08-27 15:38:02 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:高建'
+'2025-08-27 15:38:02 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:02 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:02 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '分公司领导' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='040S'
+'
+'2025-08-27 15:38:03 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:张国彪'
+'2025-08-27 15:38:03 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:03 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:04 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '分公司副总经理' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='050L'
+'
+'2025-08-27 15:38:04 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:段世雄'
+'2025-08-27 15:38:05 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:05 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:05 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '分公司设备管理员' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='040S'
+'
+'2025-08-27 15:38:06 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:刘源'
+'2025-08-27 15:38:06 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:06 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:07 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '维修分公司设备管理员' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='060S'
+'
+'2025-08-27 15:38:07 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:zhangwei'
+'2025-08-27 15:38:08 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:08 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:08 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '车间设备专职' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0404'
+'
+'2025-08-27 15:38:09 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:王晓强'
+'2025-08-27 15:38:09 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:09 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:09 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '车间领导' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0404'
+'
+'2025-08-27 15:38:10 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:吕俊亮'
+'2025-08-27 15:38:10 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:10 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:10 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '维修车间设备专职' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0603'
+'
+'2025-08-27 15:38:11 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:邱波'
+'2025-08-27 15:38:11 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:11 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:12 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '维修车间负责人' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0600'
+'
+'2025-08-27 15:38:12 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:连义'
+'2025-08-27 15:38:13 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:13 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:13 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '操作工长' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0404001'
+'
+'2025-08-27 15:38:14 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:许强'
+'2025-08-27 15:38:14 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:14 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:14 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '维修工长' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0603006'
+'
+'2025-08-27 15:38:15 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:王鑫'
+'2025-08-27 15:38:15 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:15 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:16 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '操作工' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0404001'
+'
+'2025-08-27 15:38:16 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:许会'
+'2025-08-27 15:38:17 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:17 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:17 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '维修工' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0603006'
+'
+'2025-08-27 15:38:18 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:韩虎0669'
+'2025-08-27 15:38:18 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:18 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'
+'2025-08-27 15:38:18 - BaseUser.py[line:56] - 调用的函数：all_user - INFO - sql=select u.login_name,
+       (select wm_concat(distinct rt.role_name)
+          from mf_ref_user_role rut, mf_rbac_role rt
+          where rut.role_id = rt.role_id
+           and rut.user_id = u.user_id
+           and f_get_isleaf_role(rt.role_id) = 1) as role_name
+           from mf_user u where not exists 
+               (select 1 from mf_ref_user_role ru, mf_rbac_role r where r.role_name <> '库管' 
+               and ru.role_id = r.role_id 
+               and f_get_isleaf_role(ru.role_id) = 1
+               and r.is_enable = 1
+               and u.user_id = ru.user_id)
+           and exists (select 1 from mf_ref_user_role where user_id = u.user_id and f_get_isleaf_role(role_id) = 1)
+           and u.login_name is not null
+           and u.dept_id ='0600'
+'
+'2025-08-27 15:38:19 - log.py[line:53] - 调用的函数：login_optimize - INFO - 当前登录用户为:kuguan'
+'2025-08-27 15:38:19 - main_fit.py[line:112] - 调用的函数：menu_style - INFO - 当前 mf.menuStyle 的值: bt-left'
+'2025-08-27 15:38:19 - main_fit.py[line:126] - 调用的函数：menu_style - INFO - 当前页面的menu_style为bt-left'

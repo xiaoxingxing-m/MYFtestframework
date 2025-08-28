@@ -1,2 +1,0 @@
-INFO     root:decorator.py:13 Function：find_user took 0.0010 seconds to execute
-INFO     root:log.py:50 当前登录用户为:王鑫

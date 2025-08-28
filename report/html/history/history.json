@@ -1,5 +1,5 @@
 {
-  "9e409fc1cb696d412d994fd82a6e74a7" : {
+  "7aa87db847504acc3c1f8c4fdba780ee" : {
     "statistic" : {
       "failed" : 0,
       "broken" : 0,
@@ -9,32 +9,12 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "c529d5e05f83f4e",
+      "uid" : "c4605ede6fde6e1d",
       "status" : "passed",
       "time" : {
-        "start" : 1750580005468,
-        "stop" : 1750580009247,
-        "duration" : 3779
-      }
-    } ]
-  },
-  "e6f99a52c2e0414de30535cc8daf5623" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "6bc3202784a190fc",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: move_to requires a WebElement",
-      "time" : {
-        "start" : 1750581810957,
-        "stop" : 1750581821478,
-        "duration" : 10521
+        "start" : 1756280281570,
+        "stop" : 1756280282940,
+        "duration" : 1370
       }
     } ]
   },
@@ -48,109 +28,12 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "35cde633c2461832",
+      "uid" : "11ff27a7ebc0b5da",
       "status" : "passed",
       "time" : {
-        "start" : 1750579170165,
-        "stop" : 1750579173995,
-        "duration" : 3830
-      }
-    } ]
-  },
-  "750bdcf3271b110395aa29dfa63a4704" : {
-    "statistic" : {
-      "failed" : 1,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "edf331f955386b07",
-      "status" : "failed",
-      "statusDetails" : "AssertionError: assert 495 == 8",
-      "time" : {
-        "start" : 1750581399728,
-        "stop" : 1750581414463,
-        "duration" : 14735
-      }
-    } ]
-  },
-  "85c3c78a1c9ede6e81ccace9c5870290" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "c3b0d2697f4aa4c5",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582966380,
-        "stop" : 1750582981136,
-        "duration" : 14756
-      }
-    } ]
-  },
-  "95f854f0123f393fcf008d60cdc506af" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "2373d251b152a3f3",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581713608,
-        "stop" : 1750581730572,
-        "duration" : 16964
-      }
-    } ]
-  },
-  "1bc840e8a6c8b340fce604a8866a605d" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "2f92b1e99ed2c0b2",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
-      "time" : {
-        "start" : 1750582005760,
-        "stop" : 1750582036253,
-        "duration" : 30493
-      }
-    } ]
-  },
-  "5b1d5d90a8c4771779c9b294a4d2edce" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "4106390966f12366",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579954776,
-        "stop" : 1750579958580,
-        "duration" : 3804
+        "start" : 1756280284273,
+        "stop" : 1756280285427,
+        "duration" : 1154
       }
     } ]
   },
@@ -164,924 +47,12 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "d9f63520be8d79dd",
+      "uid" : "89bdac3e1985fc47",
       "status" : "passed",
       "time" : {
-        "start" : 1750579194975,
-        "stop" : 1750579197869,
-        "duration" : 2894
-      }
-    } ]
-  },
-  "4a56fdb6b006a7210b30ae8301c4955a" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "88c9b639499f4d7e",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579201524,
-        "stop" : 1750579205043,
-        "duration" : 3519
-      }
-    } ]
-  },
-  "2d8fdbaa792b4bbb599b151e79bdc5f9" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "efeece21c6983c3",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579167147,
-        "stop" : 1750579170152,
-        "duration" : 3005
-      }
-    } ]
-  },
-  "e674a80d0fca647843ff6c62b41290e5" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "28f79fd32e3966e1",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581859130,
-        "stop" : 1750581867984,
-        "duration" : 8854
-      }
-    } ]
-  },
-  "f9942bf37686b1871484b8a859137f7c" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "c2a4004177d7d721",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: move_to requires a WebElement",
-      "time" : {
-        "start" : 1750581740080,
-        "stop" : 1750581751089,
-        "duration" : 11009
-      }
-    } ]
-  },
-  "3425b35f1ecd5810c360d56d6a6fb505" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "833a307735041dd9",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: move_to requires a WebElement",
-      "time" : {
-        "start" : 1750580159470,
-        "stop" : 1750580170228,
-        "duration" : 10758
-      }
-    } ]
-  },
-  "de283ba51d4fc50d0ac1568b1f199fed" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "9f632a41c57a7434",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: move_to requires a WebElement",
-      "time" : {
-        "start" : 1750580030941,
-        "stop" : 1750580041840,
-        "duration" : 10899
-      }
-    } ]
-  },
-  "940b78a4fb01d716527ede14c7bc711b" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "72b17281eee30e4a",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582867887,
-        "stop" : 1750582882386,
-        "duration" : 14499
-      }
-    } ]
-  },
-  "f3090359432ebf5dcbc781d8a45d041e" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "2c83a3075ce46490",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579185431,
-        "stop" : 1750579188133,
-        "duration" : 2702
-      }
-    } ]
-  },
-  "d46e4881065652bfd18d9d765ac6eab6" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "ffd42cf867f3bac0",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: move_to requires a WebElement",
-      "time" : {
-        "start" : 1750581793497,
-        "stop" : 1750581804370,
-        "duration" : 10873
-      }
-    } ]
-  },
-  "07b9b6d9f5093ae9afc93b3d3488f208" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "1beaee33f1be0db2",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582761070,
-        "stop" : 1750582769734,
-        "duration" : 8664
-      }
-    } ]
-  },
-  "7c33efd70d2e76644f181872d4abd010" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "25b9fd9925314cb8",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581560225,
-        "stop" : 1750581576916,
-        "duration" : 16691
-      }
-    } ]
-  },
-  "41b126501ba22940f3dad970b305ae4b" : {
-    "statistic" : {
-      "failed" : 1,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "f2f8fc229da3b139",
-      "status" : "failed",
-      "statusDetails" : "AssertionError: assert 694 == 702",
-      "time" : {
-        "start" : 1750581371140,
-        "stop" : 1750581394225,
-        "duration" : 23085
-      }
-    } ]
-  },
-  "1c8e630e644a4e0a9d7f3899609e1418" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "1f8c78671446564e",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581586173,
-        "stop" : 1750581605908,
-        "duration" : 19735
-      }
-    } ]
-  },
-  "ff9803bf0c0748882847ee87ad8315eb" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "3c25d987e4310539",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
-      "time" : {
-        "start" : 1750581286468,
-        "stop" : 1750581318264,
-        "duration" : 31796
-      }
-    } ]
-  },
-  "acc70c955456e1754a7e07035616f262" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "6f69e5e2adb61378",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582706163,
-        "stop" : 1750582713793,
-        "duration" : 7630
-      }
-    } ]
-  },
-  "570d603f4f35fb27b0494be270980750" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "9f164ffc85cd36e7",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579929862,
-        "stop" : 1750579933231,
-        "duration" : 3369
-      }
-    } ]
-  },
-  "432e5fea31439c054c0a15c791977fb2" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "9059f2a095375e2d",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581687483,
-        "stop" : 1750581704224,
-        "duration" : 16741
-      }
-    } ]
-  },
-  "be3397dcf3a3f20ee9f02db10cb036e8" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "f6b7927ba756ea93",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582534649,
-        "stop" : 1750582578470,
-        "duration" : 43821
-      }
-    } ]
-  },
-  "5e7a16a732f528d8314632fdc5c35d96" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "6c5be26021549913",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581967729,
-        "stop" : 1750581977384,
-        "duration" : 9655
-      }
-    } ]
-  },
-  "5548a9e03d4d09195408e876d38f4987" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "5d56aef8ee196f06",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750580018079,
-        "stop" : 1750580022169,
-        "duration" : 4090
-      }
-    } ]
-  },
-  "ed779ed63431128c3170a1d51a08b65d" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "cd0e6f09e7e32cda",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579191536,
-        "stop" : 1750579194968,
-        "duration" : 3432
-      }
-    } ]
-  },
-  "14d6c976fd1283c6b5c210379d02c02d" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "9c1a2566953d1eff",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579993045,
-        "stop" : 1750579996602,
-        "duration" : 3557
-      }
-    } ]
-  },
-  "9b15bc80acfb0cfd4a3691a86e77526b" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "67baf43418e71f41",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582457558,
-        "stop" : 1750582463655,
-        "duration" : 6097
-      }
-    } ]
-  },
-  "6adbaf667428306834c1ca896c42a88f" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "772dfb07ccca5c11",
-      "status" : "broken",
-      "statusDetails" : "KeyError: '设备编号'",
-      "time" : {
-        "start" : 1750581535612,
-        "stop" : 1750581539229,
-        "duration" : 3617
-      }
-    } ]
-  },
-  "84a4aaec2d23fbd172a7a6f6dd323275" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "822f82415ba70ee3",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
-      "time" : {
-        "start" : 1750582036285,
-        "stop" : 1750582069989,
-        "duration" : 33704
-      }
-    } ]
-  },
-  "5d122a6b0132f60d8e5c1c83686bd439" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "dfb8657ffd52e005",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579205056,
-        "stop" : 1750579208723,
-        "duration" : 3667
-      }
-    } ]
-  },
-  "57a66d7213acdb24c09a85120d354ec8" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "7c4df54c827dbafa",
-      "status" : "broken",
-      "statusDetails" : "selenium.common.exceptions.UnexpectedAlertPresentException: Alert Text: 数据已变更, 要回去保存吗?\nMessage: unexpected alert open: {Alert text : 数据已变更, 要回去保存吗?}\n  (Session info: chrome=137.0.7151.104)\nStacktrace:\n\tGetHandleVerifier [0x0x7ff66afffea5+79173]\n\tGetHandleVerifier [0x0x7ff66affff00+79264]\n\t(No symbol) [0x0x7ff66adb9e5a]\n\t(No symbol) [0x0x7ff66ae61bc0]\n\t(No symbol) [0x0x7ff66ae38743]\n\t(No symbol) [0x0x7ff66ae014c1]\n\t(No symbol) [0x0x7ff66ae02253]\n\tGetHandleVerifier [0x0x7ff66b2ca2dd+3004797]\n\tGetHandleVerifier [0x0x7ff66b2c472d+2981325]\n\tGetHandleVerifier [0x0x7ff66b2e3380+3107360]\n\tGetHandleVerifier [0x0x7ff66b01aa2e+188622]\n\tGetHandleVerifier [0x0x7ff66b0222bf+219487]\n\tGetHandleVerifier [0x0x7ff66b008df4+115860]\n\tGetHandleVerifier [0x0x7ff66b008fa9+116297]\n\tGetHandleVerifier [0x0x7ff66afef558+11256]\n\tBaseThreadInitThunk [0x0x7ff80386e8d7+23]\n\tRtlUserThreadStart [0x0x7ff8055fc5dc+44]",
-      "time" : {
-        "start" : 1750582943536,
-        "stop" : 1750582961100,
-        "duration" : 17564
-      }
-    } ]
-  },
-  "bae26122c1c8ed51e68e4cb185f08072" : {
-    "statistic" : {
-      "failed" : 1,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "8dcc5050c680be0d",
-      "status" : "failed",
-      "statusDetails" : "AssertionError: assert 102 == 0",
-      "time" : {
-        "start" : 1750581508779,
-        "stop" : 1750581517176,
-        "duration" : 8397
-      }
-    } ]
-  },
-  "a7de96792989bcd402ccb1277ff57707" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "45e695f04137cb55",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579160146,
-        "stop" : 1750579164108,
-        "duration" : 3962
-      }
-    } ]
-  },
-  "1904dc5279d15fa3091a44feeca2776c" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "faed85d9e20cd789",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579197883,
-        "stop" : 1750579201515,
-        "duration" : 3632
-      }
-    } ]
-  },
-  "307dc0e69dd7ce7da93951ff6dbb0ea5" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "9f483b5bf1cc347a",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582722841,
-        "stop" : 1750582730650,
-        "duration" : 7809
-      }
-    } ]
-  },
-  "5ec07e8ede35b2d74cc83b7a8f0e5398" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "7360fd29bd8d65cb",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581321376,
-        "stop" : 1750581334500,
-        "duration" : 13124
-      }
-    } ]
-  },
-  "2b998ea54fec68764588cf23e41c6941" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "b911fbc3c9582b30",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581492422,
-        "stop" : 1750581499715,
-        "duration" : 7293
-      }
-    } ]
-  },
-  "ca692df3ad4de3f01dbbe2a81b05121c" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "565a4d923850f5fb",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579182178,
-        "stop" : 1750579185422,
-        "duration" : 3244
-      }
-    } ]
-  },
-  "26e9c9dd91d13f9843efb1bb79aa1f44" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "7bf0b0f055faf7f7",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581867992,
-        "stop" : 1750581880685,
-        "duration" : 12693
-      }
-    } ]
-  },
-  "28591817f822d64ee79df1da1254c7cb" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "217e733b4d000187",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579208730,
-        "stop" : 1750579211634,
-        "duration" : 2904
-      }
-    } ]
-  },
-  "1f54a4f640d50885ba8e2174628f4b17" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "900f9416b5ed5a60",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
-      "time" : {
-        "start" : 1750582500047,
-        "stop" : 1750582531435,
-        "duration" : 31388
-      }
-    } ]
-  },
-  "bd0ebdb47a761e8323ce63be2ca2bc56" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "a63c5b19cf6bc317",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
-      "time" : {
-        "start" : 1750581254673,
-        "stop" : 1750581286397,
-        "duration" : 31724
-      }
-    } ]
-  },
-  "62c4c0f3598ea203842573e1227a3ab4" : {
-    "statistic" : {
-      "failed" : 1,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "cf1d2eaa87b3f3a8",
-      "status" : "failed",
-      "statusDetails" : "AssertionError: assert {'设备名称': '上心盘液压铆钉机', '规格型号': 'YSM-D', '设备类型': 'C', '设备状态': '封存', '使用状态': '未开机', '固资编号': '170000000848', '固资原值': '14.5', '使用年月': '2014-01-01', '报废日期': '', '所属分公司': '包头分公司', '使用分公司': '包头分公司', '所处车间': '段修车间', '所处班组': '车体组', '所处具体位置': '北一库房', '操作工': '田顺朝, 仝高峰', '维修工': '杨杰, 王鑫'} == {'设备名称': '', '规格型号': '', '设备类型': '', '设备状态': '', '使用状态': '', '固资编号': '', '固资原值': '', '使用年月': '', '报废日期': '', '所属分公司': '', '使用分公司': '', '所处车间': '', '所处班组': '', '所处具体位置': '', '操作工': '', '维修工': ''}\n  \n  Common items:\n  {'报废日期': ''}\n  Differing items:\n  {'所处班组': '车体组'} != {'所处班组': ''}\n  {'维修工': '杨杰, 王鑫'} != {'维修工': ''}\n  {'所处车间': '段修车间'} != {'所处车间': ''}\n  {'所属分公司': '包头分公司'} != {'所属分公司': ''}\n  {'规格型号': 'YSM-D'} != {'规格型号': ''}\n  {'固资编号': '170000000848'} != {'固资编号': ''}\n  {'使用状态': '未开机'} != {'使用状态': ''}\n  {'使用分公司': '包头分公司'} != {'使用分公司': ''}\n  {'固资原值': '14.5'} != {'固资原值': ''}\n  {'设备名称': '上心盘液压铆钉机'} != {'设备名称': ''}\n  {'操作工': '田顺朝, 仝高峰'} != {'操作工': ''}\n  {'设备类型': 'C'} != {'设备类型': ''}\n  {'使用年月': '2014-01-01'} != {'使用年月': ''}\n  {'设备状态': '封存'} != {'设备状态': ''}\n  {'所处具体位置': '北一库房'} != {'所处具体位置': ''}\n  \n  Full diff:\n    {\n  -     '使用分公司': '',\n  +     '使用分公司': '包头分公司',\n  ?               +++++\n  -     '使用年月': '',\n  +     '使用年月': '2014-01-01',\n  ?              ++++++++++\n  -     '使用状态': '',\n  +     '使用状态': '未开机',\n  ?              +++\n  -     '固资原值': '',\n  +     '固资原值': '14.5',\n  ?              ++++\n  -     '固资编号': '',\n  +     '固资编号': '170000000848',\n  -     '所处具体位置': '',\n  +     '所处具体位置': '北一库房',\n  ?                ++++\n  -     '所处班组': '',\n  +     '所处班组': '车体组',\n  ?              +++\n  -     '所处车间': '',\n  +     '所处车间': '段修车间',\n  ?              ++++\n  -     '所属分公司': '',\n  +     '所属分公司': '包头分公司',\n  ?               +++++\n        '报废日期': '',\n  -     '操作工': '',\n  +     '操作工': '田顺朝, 仝高峰',\n  ?             ++++++++\n  -     '维修工': '',\n  +     '维修工': '杨杰, 王鑫',\n  ?             ++++++\n  -     '规格型号': '',\n  +     '规格型号': 'YSM-D',\n  ?              +++++\n  -     '设备名称': '',\n  +     '设备名称': '上心盘液压铆钉机',\n  ?              ++++++++\n  -     '设备状态': '',\n  +     '设备状态': '封存',\n  ?              ++\n  -     '设备类型': '',\n  +     '设备类型': 'C',\n  ?              +\n    }",
-      "time" : {
-        "start" : 1750582922008,
-        "stop" : 1750582938348,
-        "duration" : 16340
-      }
-    } ]
-  },
-  "ae68ffe86d934521ab71b20fc6881bc5" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "14daea2cec542856",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
-      "time" : {
-        "start" : 1750582603270,
-        "stop" : 1750582634246,
-        "duration" : 30976
-      }
-    } ]
-  },
-  "f6b0cf299f0d0b81aef62ab1061b6a1d" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "4a050c5b6d07777a",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
-      "time" : {
-        "start" : 1750581161381,
-        "stop" : 1750581192244,
-        "duration" : 30863
-      }
-    } ]
-  },
-  "33cb7dfb9f476131033bb421cb899780" : {
-    "statistic" : {
-      "failed" : 1,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "eb3cf65fa93bb125",
-      "status" : "failed",
-      "statusDetails" : "AssertionError: assert ['查询', '查询统计', '下载设备台账模板'] == ['查询：榆林分公司', '查询统计', '下载设备台账模板']\n  \n  At index 0 diff: '查询' != '查询：榆林分公司'\n  \n  Full diff:\n    [\n  -     '查询：榆林分公司',\n  ?        ------\n  +     '查询',\n        '查询统计',\n        '下载设备台账模板',\n    ]",
-      "time" : {
-        "start" : 1750581880693,
-        "stop" : 1750581892590,
-        "duration" : 11897
-      }
-    } ]
-  },
-  "34bbf1ae82528b6f20e6dbdeb31ea520" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "9ea4141b47fb03fa",
-      "status" : "broken",
-      "statusDetails" : "TypeError: expected str, bytes or os.PathLike object, not dict",
-      "time" : {
-        "start" : 1750582493570,
-        "stop" : 1750582499920,
-        "duration" : 6350
-      }
-    } ]
-  },
-  "1dff8a4f5f1a0ddce4cda09e8c376aec" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "bf3c64eddd8f2252",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: move_to requires a WebElement",
-      "time" : {
-        "start" : 1750581775685,
-        "stop" : 1750581786760,
-        "duration" : 11075
-      }
-    } ]
-  },
-  "bc64cfe209d4b66a5b8b9e9693ed1453" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "a253a40a26916e64",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581344102,
-        "stop" : 1750581362007,
-        "duration" : 17905
-      }
-    } ]
-  },
-  "d90f179b02d2858b7ca95601d227955c" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "9a661e065c8d642b",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582474820,
-        "stop" : 1750582482884,
-        "duration" : 8064
-      }
-    } ]
-  },
-  "ac12017dfa989bdd45907e5783e0c605" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "32fbdfbe5562d6db",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: move_to requires a WebElement",
-      "time" : {
-        "start" : 1750581758324,
-        "stop" : 1750581768812,
-        "duration" : 10488
+        "start" : 1756280293543,
+        "stop" : 1756280294723,
+        "duration" : 1180
       }
     } ]
   },
@@ -1095,36 +66,16 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "6b5e6926b3310ed4",
+      "uid" : "1b3dda30eab652b4",
       "status" : "passed",
       "time" : {
-        "start" : 1750579174017,
-        "stop" : 1750579177326,
-        "duration" : 3309
+        "start" : 1756280285434,
+        "stop" : 1756280287119,
+        "duration" : 1685
       }
     } ]
   },
-  "02337706bc321441cd0a9d45ce31c5c7" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "405301182224aaec",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
-      "time" : {
-        "start" : 1750581192287,
-        "stop" : 1750581223818,
-        "duration" : 31531
-      }
-    } ]
-  },
-  "522c1256ae3a9f3b2c2f0f074c0dd352" : {
+  "ed779ed63431128c3170a1d51a08b65d" : {
     "statistic" : {
       "failed" : 0,
       "broken" : 0,
@@ -1134,358 +85,12 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "c1f9ca39180c48a4",
+      "uid" : "e5e0818cd6c1343a",
       "status" : "passed",
       "time" : {
-        "start" : 1750581419359,
-        "stop" : 1750581430882,
-        "duration" : 11523
-      }
-    } ]
-  },
-  "14e3eda6a0440214107618fa9585592d" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "1e82aa27db03b1f",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
-      "time" : {
-        "start" : 1750582070007,
-        "stop" : 1750582100332,
-        "duration" : 30325
-      }
-    } ]
-  },
-  "d899aea5ad780234e8bceccd06383867" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "7acb86a4815edd4b",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579980713,
-        "stop" : 1750579984409,
-        "duration" : 3696
-      }
-    } ]
-  },
-  "e42c630389f3c774d19fa92118c8eeaf" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "20664375cbb11c9e",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581616904,
-        "stop" : 1750581628712,
-        "duration" : 11808
-      }
-    } ]
-  },
-  "123d233d0689ff0215223abd8cf3fcff" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "b49b8e4625c41229",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581639601,
-        "stop" : 1750581653327,
-        "duration" : 13726
-      }
-    } ]
-  },
-  "3a4849226ef3c182cec6e7731c3d0554" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "14f2d871119ab979",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582667065,
-        "stop" : 1750582675621,
-        "duration" : 8556
-      }
-    } ]
-  },
-  "f412760824a7067109ab462d6623cde8" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "123f487496abf973",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581977394,
-        "stop" : 1750581992211,
-        "duration" : 14817
-      }
-    } ]
-  },
-  "52cc4b61bb7084aa40ca5af72403f632" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "18717928021058bf",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579159634,
-        "stop" : 1750579160143,
-        "duration" : 509
-      }
-    } ]
-  },
-  "c1be74b4f22808ebb55d3dad490cc6b4" : {
-    "statistic" : {
-      "failed" : 1,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "687f37fd4e10a5aa",
-      "status" : "failed",
-      "statusDetails" : "AssertionError: assert 2778 == 2146",
-      "time" : {
-        "start" : 1750581441069,
-        "stop" : 1750581463534,
-        "duration" : 22465
-      }
-    } ]
-  },
-  "8b11c61fdc5c5589aa2fc0b524eae28e" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "253b4edffd9f3341",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582778816,
-        "stop" : 1750582857016,
-        "duration" : 78200
-      }
-    } ]
-  },
-  "ef420fb98217fde79821352fb8f8c4bb" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "81b7ceee625daa11",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581469083,
-        "stop" : 1750581480699,
-        "duration" : 11616
-      }
-    } ]
-  },
-  "7aa87db847504acc3c1f8c4fdba780ee" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "7db40fe02cd52d9c",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579164126,
-        "stop" : 1750579167117,
-        "duration" : 2991
-      }
-    } ]
-  },
-  "dca96545b245f8b8db1d5169ec46610d" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "81aad6437effc1e5",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582589839,
-        "stop" : 1750582596937,
-        "duration" : 7098
-      }
-    } ]
-  },
-  "b62f9bdf3e784289051df67b4eb8df76" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "15f8d36cebf63c30",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582687760,
-        "stop" : 1750582697361,
-        "duration" : 9601
-      }
-    } ]
-  },
-  "98fa7f719593e1e7fb5383ad2787bdec" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "576c0a9f60eb84af",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750579942045,
-        "stop" : 1750579945811,
-        "duration" : 3766
-      }
-    } ]
-  },
-  "b83f73ab411106c57fc54238bd44cf3d" : {
-    "statistic" : {
-      "failed" : 1,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "cfeb0881393754d1",
-      "status" : "failed",
-      "statusDetails" : "AssertionError: assert ['查询', '查询统计', '下载设备台账模板'] == ['查询：榆林分公司', '查询统计', '下载设备台账模板']\n  \n  At index 0 diff: '查询' != '查询：榆林分公司'\n  \n  Full diff:\n    [\n  -     '查询：榆林分公司',\n  ?        ------\n  +     '查询',\n        '查询统计',\n        '下载设备台账模板',\n    ]",
-      "time" : {
-        "start" : 1750581992221,
-        "stop" : 1750582005280,
-        "duration" : 13059
-      }
-    } ]
-  },
-  "6bd326a2cab47434f7a8baac7dd50b58" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "ac279ecb2a5a18d6",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750582892553,
-        "stop" : 1750582912552,
-        "duration" : 19999
-      }
-    } ]
-  },
-  "aeb32cd9e46d0e2d5ace719c48e54479" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 1,
-      "skipped" : 0,
-      "passed" : 0,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "8d0e206c675acf6b",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'get_attribute'. Did you mean: '__getattribute__'?",
-      "time" : {
-        "start" : 1750583016558,
-        "stop" : 1750583036496,
-        "duration" : 19938
-      }
-    } ]
-  },
-  "08cd510c5732a27593f587159abf5e36" : {
-    "statistic" : {
-      "failed" : 0,
-      "broken" : 0,
-      "skipped" : 0,
-      "passed" : 1,
-      "unknown" : 0,
-      "total" : 1
-    },
-    "items" : [ {
-      "uid" : "da4c6e632c6bcc4d",
-      "status" : "passed",
-      "time" : {
-        "start" : 1750581544130,
-        "stop" : 1750581551512,
-        "duration" : 7382
+        "start" : 1756280292248,
+        "stop" : 1756280293538,
+        "duration" : 1290
       }
     } ]
   },
@@ -1499,52 +104,69 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "45800f8582948ea8",
+      "uid" : "230baa599e5458f8",
       "status" : "passed",
       "time" : {
-        "start" : 1750579188148,
-        "stop" : 1750579191526,
-        "duration" : 3378
+        "start" : 1756280290959,
+        "stop" : 1756280292245,
+        "duration" : 1286
       }
     } ]
   },
-  "090aec39673e9eec125ae8e4f2b221ed" : {
+  "4a56fdb6b006a7210b30ae8301c4955a" : {
     "statistic" : {
       "failed" : 0,
-      "broken" : 1,
+      "broken" : 0,
       "skipped" : 0,
-      "passed" : 0,
+      "passed" : 1,
       "unknown" : 0,
       "total" : 1
     },
     "items" : [ {
-      "uid" : "7877b32394fffd48",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
+      "uid" : "531786fbf26ce187",
+      "status" : "passed",
       "time" : {
-        "start" : 1750581130419,
-        "stop" : 1750581161344,
-        "duration" : 30925
+        "start" : 1756280296162,
+        "stop" : 1756280297418,
+        "duration" : 1256
       }
     } ]
   },
-  "6fcea63872950d9c7274a1f65e0865d9" : {
+  "2d8fdbaa792b4bbb599b151e79bdc5f9" : {
     "statistic" : {
       "failed" : 0,
-      "broken" : 1,
+      "broken" : 0,
       "skipped" : 0,
-      "passed" : 0,
+      "passed" : 1,
       "unknown" : 0,
       "total" : 1
     },
     "items" : [ {
-      "uid" : "6ef5591dd4723ddf",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
+      "uid" : "2dbc57600632da62",
+      "status" : "passed",
       "time" : {
-        "start" : 1750581893013,
-        "stop" : 1750581924303,
-        "duration" : 31290
+        "start" : 1756280282946,
+        "stop" : 1756280284267,
+        "duration" : 1321
+      }
+    } ]
+  },
+  "5d122a6b0132f60d8e5c1c83686bd439" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "aa748a705dcf9519",
+      "status" : "passed",
+      "time" : {
+        "start" : 1756280297423,
+        "stop" : 1756280298895,
+        "duration" : 1472
       }
     } ]
   },
@@ -1558,16 +180,16 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "aa25a7525dd2140f",
+      "uid" : "4dd90ad7c6d5d757",
       "status" : "passed",
       "time" : {
-        "start" : 1750579177343,
-        "stop" : 1750579182170,
-        "duration" : 4827
+        "start" : 1756280287131,
+        "stop" : 1756280288653,
+        "duration" : 1522
       }
     } ]
   },
-  "deabaf08fa76435e27833979819e3b39" : {
+  "1904dc5279d15fa3091a44feeca2776c" : {
     "statistic" : {
       "failed" : 0,
       "broken" : 0,
@@ -1577,16 +199,16 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "ffdb102ff178491e",
+      "uid" : "a5f1432b5f7d5979",
       "status" : "passed",
       "time" : {
-        "start" : 1750581663286,
-        "stop" : 1750581678101,
-        "duration" : 14815
+        "start" : 1756280294726,
+        "stop" : 1756280296154,
+        "duration" : 1428
       }
     } ]
   },
-  "10c6bb5c72eecc7c22be401acb54d596" : {
+  "a7de96792989bcd402ccb1277ff57707" : {
     "statistic" : {
       "failed" : 0,
       "broken" : 0,
@@ -1596,72 +218,88 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "2874a1b5defe3f73",
+      "uid" : "5f4f1e9994dff9d2",
       "status" : "passed",
       "time" : {
-        "start" : 1750582742445,
-        "stop" : 1750582751124,
-        "duration" : 8679
+        "start" : 1756280280072,
+        "stop" : 1756280281562,
+        "duration" : 1490
       }
     } ]
   },
-  "64158230458255084ed1cce901725417" : {
+  "52cc4b61bb7084aa40ca5af72403f632" : {
     "statistic" : {
       "failed" : 0,
-      "broken" : 1,
+      "broken" : 0,
       "skipped" : 0,
-      "passed" : 0,
+      "passed" : 1,
       "unknown" : 0,
       "total" : 1
     },
     "items" : [ {
-      "uid" : "98a9fe199d653d98",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
+      "uid" : "fc38b2ae2a6ac8cb",
+      "status" : "passed",
       "time" : {
-        "start" : 1750582634268,
-        "stop" : 1750582664521,
-        "duration" : 30253
+        "start" : 1756280279669,
+        "stop" : 1756280280070,
+        "duration" : 401
       }
     } ]
   },
-  "d02a05019ed89674c8146f82fbfe15f5" : {
+  "f3090359432ebf5dcbc781d8a45d041e" : {
     "statistic" : {
       "failed" : 0,
-      "broken" : 1,
+      "broken" : 0,
       "skipped" : 0,
-      "passed" : 0,
+      "passed" : 1,
       "unknown" : 0,
       "total" : 1
     },
     "items" : [ {
-      "uid" : "70a66507c753b2d8",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'click'",
+      "uid" : "aaa5a5bd80a61f5d",
+      "status" : "passed",
       "time" : {
-        "start" : 1750581223874,
-        "stop" : 1750581254621,
-        "duration" : 30747
+        "start" : 1756280289859,
+        "stop" : 1756280290955,
+        "duration" : 1096
       }
     } ]
   },
-  "f16cce2f6424d3eb05bdf8cd62da39cd" : {
+  "ca692df3ad4de3f01dbbe2a81b05121c" : {
     "statistic" : {
       "failed" : 0,
-      "broken" : 1,
+      "broken" : 0,
       "skipped" : 0,
-      "passed" : 0,
+      "passed" : 1,
       "unknown" : 0,
       "total" : 1
     },
     "items" : [ {
-      "uid" : "84713dd8beff86dc",
-      "status" : "broken",
-      "statusDetails" : "AttributeError: 'NoneType' object has no attribute 'get_attribute'. Did you mean: '__getattribute__'?",
+      "uid" : "9ac3b5dba5f2f199",
+      "status" : "passed",
       "time" : {
-        "start" : 1750582989969,
-        "stop" : 1750583010005,
-        "duration" : 20036
+        "start" : 1756280288661,
+        "stop" : 1756280289852,
+        "duration" : 1191
+      }
+    } ]
+  },
+  "28591817f822d64ee79df1da1254c7cb" : {
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    },
+    "items" : [ {
+      "uid" : "3c6eb3a720dba30b",
+      "status" : "passed",
+      "time" : {
+        "start" : 1756280298899,
+        "stop" : 1756280300255,
+        "duration" : 1356
       }
     } ]
   }

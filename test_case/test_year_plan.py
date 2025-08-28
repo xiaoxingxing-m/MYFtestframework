@@ -1,5 +1,6 @@
 import time
 
+import allure
 import pytest
 
 from POM.Base.Base_assertion import Assertion
@@ -15,6 +16,7 @@ from commons.utils import load_json, connect_oracle
 '''
 
 
+@allure.epic("年计划")
 class TestYearPlan:
     json_path = r'JSON\JSON_page\年计划\年计划.json'
     json_path2 = r'JSON\JSON_page\年计划\明细\年计划明细.json'
@@ -28,24 +30,24 @@ class TestYearPlan:
         page.switch_to_module_iframe('项目管理,年计划提报')
         return page
 
+    @allure.feature("列表页")
+    @allure.story("权限")
+    @allure.title("角色：{role}登录显示的【功能按钮】")
     @pytest.mark.parametrize("dept_id, role,expected_results",
                              load_json(r'JSON\JSON_case\年计划\登录功能权限.json'))
     def test_year_plan_list_button_permission(self, login_driver_new, dept_id, role, expected_results):
-        """
-        不同角色登录显示不同功能按钮权限
-        """
         base = self.enter_module(login_driver_new, dept_id, role)
         actual_results = base.list_button_class.buttons()
         print(f"当前角色：{role}，实际结果：{actual_results}")
         print(f"当前角色：{role}，预期结果：{expected_results}")
         assert expected_results == actual_results
 
+    @allure.feature("列表页")
+    @allure.story("权限")
+    @allure.title("角色：【{role}】登录显示的【列表数据】")
     @pytest.mark.parametrize("dept_id, role,expected_results_sql",
                              load_json(r'JSON\JSON_case\年计划\登录列表数据权限.json'))
     def test_year_plan_list_data_permission(self, login_driver_new, dept_id, role, expected_results_sql):
-        """
-        功能：不同角色登录显示不同的列表数据
-        """
         base = self.enter_module(login_driver_new, dept_id, role)
         base.list_form.load_data()
         actual_results = base.list_form.get_list_data(choose_list=2)
@@ -58,6 +60,9 @@ class TestYearPlan:
         # print(f"当前角色：{role},预期结果{sorted(expected_results)}")
         assert sorted(expected_results) == sorted(actual_results)
 
+    @allure.feature("列表页")
+    @allure.story("数据查询功能")
+    @allure.title("【年计划】列表页数据查询")
     @pytest.mark.parametrize("case,case2",
                              load_json(
                                  r'JSON\JSON_case\年计划\年计划列表页查询条件用例.json'))
@@ -83,15 +88,15 @@ class TestYearPlan:
                     actual_result[6] = converted_item
                     assert expected_result == actual_result
 
+    @allure.feature("编辑页")
+    @allure.story("权限")
+    @allure.title("编辑页字段核对")
     @pytest.mark.parametrize("expected_results",
                              [
                                  ['年度', '计划名称', '申请公司', '计划类型', '计划状态', '计划总预算', '编制人',
                                   '备注']
                              ])
     def test_year_plan_edit_fields(self, login_driver_new, expected_results):
-        """
-        编辑页校验字段用例
-        """
         base = self.enter_module(login_driver_new, '060S', '维修分公司设备管理员', 'zhangwei')
         base.list_button_class.button('新增')
         base.switch_to_edit_iframe()
@@ -101,6 +106,9 @@ class TestYearPlan:
         # print(f'新增页面所有的预期字段为:{expected_results}')
         assert expected_results == actual_results
 
+    @allure.feature("编辑页")
+    @allure.story("新增")
+    @allure.title("编辑页新增数据")
     @pytest.mark.parametrize("case",
                              [({'年度': '2025',
                                 '计划名称': '测试数据-计划名称001',
@@ -112,9 +120,6 @@ class TestYearPlan:
                                 '备注': '自动化测试', })
                               ])
     def test_year_plan_edit(self, login_driver_new, case):
-        """
-        年计划编辑功能
-        """
         base = self.enter_module(login_driver_new, '060S', '维修分公司设备管理员', 'zhangwei')
         query_page = QueryPageNew(login_driver_new, TestYearPlan.json_path)
         query_page.list_text('planYear', 2025)
@@ -142,6 +147,9 @@ class TestYearPlan:
         print(f'保存后的数据总数：{count_new}')
         assert count_new - count == 1
 
+    @allure.feature("编辑页")
+    @allure.story("新增")
+    @allure.title("编辑页必填提示校验")
     @pytest.mark.parametrize('case,expected_results',
                              [(
                                      {'计划名称': '测试数据-计划名称001',
@@ -162,6 +170,9 @@ class TestYearPlan:
             print(f'实际结果：{actual_result}')
             assert expected_result == actual_result
 
+    @allure.feature("列表页")
+    @allure.story("删除")
+    @allure.title("删除列表页数据")
     def test_year_plan_list_delete_data(self, login_driver_new):
         """
         删除数据用例
@@ -177,6 +188,9 @@ class TestYearPlan:
         print(f'删除后的数据总数：{count2}')
         assert int(count) - count2 == 1
 
+    @allure.feature("列表页")
+    @allure.story("删除")
+    @allure.title("删除列表页【无法删除】的数据")
     @pytest.mark.parametrize('case,expected_results',
                              [
                                  ({'年度': '2025', '编制人': '白应德', '计划状态': "执行中", '计划类型': '小修'},
@@ -203,13 +217,13 @@ class TestYearPlan:
         assert actual_results == expected_results
         assert count == count2
 
+    @allure.feature("子表【年计划明细】")
+    @allure.story("权限")
+    @allure.title("角色：{role}显示的【功能按钮】")
     @pytest.mark.parametrize("case,expected_results",
                              load_json(
                                  r"JSON\JSON_case\年计划\小修功能按钮权限测试用例.json"))
     def test_year_plan_sublist_button_permission(self, login_driver_new, case, expected_results):
-        """
-        功能：子表按钮权限
-        """
         base = self.enter_module(login_driver_new, '060S', '分公司设备管理员', '白应德')
         query_page = QueryPageNew(login_driver_new, TestYearPlan.json_path)
         query_page.list_input(['list'], **case)
@@ -223,13 +237,13 @@ class TestYearPlan:
         print(f'预期结果：{expected_results}')
         assert expected_results == actual_results
 
+    @allure.feature("子表【年计划明细】")
+    @allure.story("查询功能")
+    @allure.title("子表【年计划明细】列表页按照查询条件进行数据查询")
     @pytest.mark.parametrize("case,case2",
                              load_json(
                                  r'JSON\JSON_case\年计划\年计划-子表列表页查询条件用例.json'))
     def test_year_plan_sublist_list_query(self, login_driver_new, case, case2):
-        """
-        测试年计划子列表的查询功能。
-        """
         base = self.enter_module(login_driver_new, '060S', '分公司设备管理员', '白应德')
         query_page = QueryPageNew(login_driver_new, TestYearPlan.json_path)
         query_page.list_input(['list'], 计划名称='小修测试数据-查询测试用', 年度='2025')
@@ -251,6 +265,9 @@ class TestYearPlan:
             for expected_result, actual_result in zip(sorted(list1, key=str), sorted(list2, key=str)):
                 assert expected_result == actual_result
 
+    @allure.feature("子表【年计划明细】")
+    @allure.story("权限")
+    @allure.title("子表【年计划明细】编辑页字段核对")
     @pytest.mark.parametrize("case, expected_results",
                              load_json(r'JSON\JSON_case\年计划\小修所有字段用例.json')
                              )
@@ -273,13 +290,13 @@ class TestYearPlan:
         print(f'新增页面所有的预期字段为:{expected_results}')
         assert expected_results == actual_results
 
+    @allure.feature("子表【年计划明细】")
+    @allure.story("权限")
+    @allure.title("子表【年计划明细】编辑页选择设备弹出框数据校验")
     @pytest.mark.parametrize("case, expected_results",
                              load_json(r'JSON\JSON_case\年计划\小修所有字段用例.json')
                              )
     def test_year_plan_edit_sublist_asset_popup_data_check(self, login_driver_new, case, expected_results):
-        """
-        功能：小修子表新增明细--编辑页选择设备弹出框数据校验
-        """
         base = self.enter_module(login_driver_new, '060S', '分公司设备管理员', '白应德')
         base.list_button_class.button('新增')
         base.switch_to_edit_iframe()
@@ -301,10 +318,10 @@ class TestYearPlan:
             print(f'查询出来的数据总数为：{expected_results}')
         assert len(expected_results) == actual_results
 
+    @allure.feature("子表【年计划明细】")
+    @allure.story("新增")
+    @allure.title("子表【年计划明细】编辑页新增数据")
     def test_year_plan_edit_sublist_add(self, login_driver_new):
-        """
-        功能：小修子表新增明细--编辑页新增
-        """
         base = self.enter_module(login_driver_new, '060S', '分公司设备管理员', '白应德')
         base.list_button_class.button('新增')
         base.switch_to_edit_iframe()
@@ -337,13 +354,12 @@ class TestYearPlan:
         count2 = base.list_form.data_count()
         print(f'保存后的数据总数：{count2}')
         assert count2 - count == 1
-
+    @allure.feature("子表【年计划明细】")
+    @allure.story("提交数据")
+    @allure.title("子表【年计划明细】提交“草稿”状态数据")
     @pytest.mark.parametrize('expected_results', [
         {'使用分公司': '沧州分公司', '所属分公司': '沧州分公司', '规格型号': 'ZX7-500S', '占现市场价比例': '40'}])
     def test_year_plan_edit_sublist_submit(self, login_driver_new, expected_results):
-        """
-        功能：测试年计划提交功能1
-        """
         base = self.enter_module(login_driver_new, '060S', '分公司设备管理员', '白应德')
         query_page = QueryPageNew(login_driver_new, TestYearPlan.json_path)
         query_page.list_input(['list'], 年度=2025, 计划状态='草稿', 计划类型='小修', 编制人='白应德', 需求数='=1')
@@ -365,12 +381,12 @@ class TestYearPlan:
         print(f'提交后计划状态为：{submit_state["计划状态"]}')
         assert '待发布' == submit_state["计划状态"]
 
+    @allure.feature("子表【年计划明细】")
+    @allure.story("提交数据")
+    @allure.title("子表【年计划明细】提交“待发布”状态数据")
     @pytest.mark.parametrize('expected_results', [
         {'使用分公司': '沧州分公司', '所属分公司': '沧州分公司', '规格型号': 'ZX7-500S', '占现市场价比例': '40'}])
     def test_year_plan_edit_sublist_submit2(self, login_driver_new, expected_results):
-        """
-        功能：测试年计划提交功能
-        """
         base = self.enter_module(login_driver_new, '00101', '装备公司设备工程部', '陈钊')
         query_page = QueryPageNew(login_driver_new, TestYearPlan.json_path)
         query_page.list_input(['list'], 年度=2025, 计划状态='待发布', 计划类型='小修', 编制人='白应德', 需求数=1)
@@ -392,6 +408,9 @@ class TestYearPlan:
         print(f'提交后计划状态为：{submit_state["计划状态"]}')
         assert '执行中' == submit_state["计划状态"]
 
+    @allure.feature("子表【年计划明细】")
+    @allure.story("提交数据")
+    @allure.title("子表【年计划明细】提交数据，子表没有维护完整，提交后获取提示信息")
     @pytest.mark.parametrize('expected_results', [
         {'使用分公司': '沧州分公司', '所属分公司': '沧州分公司', '规格型号': 'ZX7-500S', '占现市场价比例': '40'}])
     def test_year_plan_edit_sublist_submit3(self, login_driver_new, expected_results):
@@ -417,6 +436,10 @@ class TestYearPlan:
         print(f'提交后计划状态为：{submit_state["计划状态"]}')
         assert '草稿' == submit_state["计划状态"]
 
+
+    @allure.feature("子表【年计划明细】")
+    @allure.story("新增")
+    @allure.title("子表【年计划明细】新增必填校验")
     @pytest.mark.parametrize('case,expected_results',
                              [(
                                      {'设备编号': {'设备编号': '361990006CZ'}, '维修原因': '周期到期', '预算': '200',
@@ -424,10 +447,7 @@ class TestYearPlan:
                                      ['设备编号: 不能为空', '维修原因: 不能为空', '预算: 不能为空',
                                       '计划实施时间: 不能为空']
                              )])
-    def test_year_plan_edit_sublist_add_required(self,login_driver_new, case, expected_results):
-        """
-            功能：年计划子表必填校验
-            """
+    def test_year_plan_edit_sublist_add_required(self, login_driver_new, case, expected_results):
         base = self.enter_module(login_driver_new, '060S', '分公司设备管理员', '白应德')
         query_page = QueryPageNew(login_driver_new, TestYearPlan.json_path)
         query_page.list_input(['list'], 年度=2025, 计划状态='草稿', 计划类型='小修', 编制人='白应德',
@@ -447,6 +467,10 @@ class TestYearPlan:
             # print(f'实际结果：{actual_result}')
             assert expected_result == actual_result
 
+    @allure.feature("子表【年计划明细】")
+    @allure.story("导入")
+    @allure.title("子表【年计划明细】导入数据")
+    @allure.description("用例因为已经执行过，可能导致失败（数据无法重复导入）")
     @pytest.mark.parametrize('case,expected_results',
                              [(
                                      {'设备编号': {'设备编号': '361990006CZ'}, '维修原因': '周期到期', '预算': '200',
@@ -454,11 +478,7 @@ class TestYearPlan:
                                      ['设备编号: 不能为空', '维修原因: 不能为空', '预算: 不能为空',
                                       '计划实施时间: 不能为空']
                              )])
-    def test_year_plan_edit_sublist_import(self,login_driver_new, case, expected_results):
-        """
-        测试年计划编辑子列表导入功能。
-        #改用例因为已经执行过  可能导致失败（数据无法重复导入）
-        """
+    def test_year_plan_edit_sublist_import(self, login_driver_new, case, expected_results):
         base = self.enter_module(login_driver_new, '060S', '分公司设备管理员', '白应德')
         query_page = QueryPageNew(login_driver_new, TestYearPlan.json_path)
         query_page.list_input(['list'], 年度=2025, 计划状态='草稿', 计划类型='小修', 编制人='白应德', 需求数='is null')
@@ -476,11 +496,14 @@ class TestYearPlan:
         print(f'预期结果：{actual_result}')
         assert '导入成功7条' == actual_result
 
+    @allure.feature("子表【年计划明细】")
+    @allure.story("导入")
+    @allure.title("子表【年计划明细】导入错误的数据，获取提示")
     @pytest.mark.parametrize("case,expected_results",
                              load_json(
                                  r"JSON\JSON_case\年计划\年计划小修异常文件导入提示用例.json")
                              )
-    def test_year_plan_edit_sublist_import2(self,login_driver_new, case, expected_results):
+    def test_year_plan_edit_sublist_import2(self, login_driver_new, case, expected_results):
         """
         功能：年计划子表导入错误数据
         """
@@ -503,7 +526,10 @@ class TestYearPlan:
         print(f'预期结果：{expected_results}')
         assert expected_results == actual_result
 
-    def test_year_plan_edit_sublist_batch_add(self,login_driver_new):
+    @allure.feature("子表【年计划明细】")
+    @allure.story("批量新增")
+    @allure.title("子表【年计划明细】批量新增设备")
+    def test_year_plan_edit_sublist_batch_add(self, login_driver_new):
         """
         年计划子表批量新增功能用例。
         """

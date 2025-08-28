@@ -146,6 +146,7 @@ def connect_oracle_parameterization(sql_statement, parameterization):
         if connection is not None:
             connection.close()  # 确保连接关闭
 
+
 @contextmanager
 def connect_oracle_new(sql_statement, parameterization=None):
     connection = None
@@ -170,6 +171,7 @@ def connect_oracle_new(sql_statement, parameterization=None):
             cursor.close()  # 确保游标关闭
         if connection is not None:
             connection.close()  # 确保连接关闭
+
 
 # sql_query = "SELECT * FROM your_table"
 # 当使用 with 语句时，Python会自动调用生成器的 __next__() 方法（即执行到 yield 之前）
@@ -206,40 +208,6 @@ def load_json(file_path):
     except json.JSONDecodeError:
         raise "错误：用户数据文件格式不正确"
         # return None
-
-
-# def format_datatime(date_format):
-#     # 将json中的时间格式转换为strftime函数支持的常见格式
-#     if date_format == 'yyyy-MM-dd HH:mm':
-#         return "%Y-%m-%d %H:%M"
-#     elif date_format == 'yyyy-MM-dd HH:mm:ss':
-#         return '%Y-%m-%d %H:%M:%S'
-#     elif date_format == 'yyyy-MM-dd':
-#         return '%Y-%m-%d'
-#     elif date_format == 'yyyy':
-#         return '%Y'
-#     elif date_format == 'yyyy-MM':
-#         return '%Y-%m'
-
-
-def driver1():
-    driver = webdriver.Chrome()
-    driver.get("http://172.16.80.101:8090/ptai/login.do")
-    driver.maximize_window()
-    return driver
-
-
-# # 格式化数据库查询出来的日期格式
-# def query_assertion(sql, time_format=None):
-#     with connect_oracle(sql) as results:
-#         expected_result = []
-#         for row in results:
-#             if isinstance(row[0], datetime):
-#                 row_new = row[0].strftime(time_format)
-#                 expected_result.append(row_new)
-#             else:
-#                 expected_result.append(row[0])
-#         return expected_result
 
 
 @time_decorator
@@ -319,63 +287,6 @@ def dispatchEvent(login_driver_new, element):
         """, element)
 
 
-# 获取需求内容   将需求文档写在excel中，第一列为角色名，第二列为模块名
-def requirement_document_excel(excel_catalogue):
-    data_dict = {}
-    workbook = openpyxl.load_workbook(excel_catalogue)
-    sheet = workbook.active
-    # 遍历工作表中的行（从第一行开始，因为第一行通常是标题行）
-    # values_only=True：当设置为True时，迭代返回的将不再是单元格对象，而是单元格中的值。
-    # 这意味着每一行将是一个包含单元格值的元组（tuple），而不是包含单元格对象的元组。
-    # 这对于只需要数据而不关心单元格格式或类型的情况非常有用。
-    for row in sheet.iter_rows(min_row=1, values_only=True):
-        # row[0] 是第一列的值，作为字典的键
-        # row[1] 是第二列的值，作为字典的值
-        key = row[0]
-        value = row[1]
-        # 将键值对添加到字典中
-        data_dict[key] = value
-    # 打印字典以验证结果
-    return data_dict
-
-
-# 获取用例[(),(),()],针对*args用法
-# 元组里面的每一个元素也都是元组
-def excel_case(excel_path, num=None):
-    workbook = openpyxl.load_workbook(excel_path)
-    sheet = workbook.active
-    # 遍历工作表中的行（从第一行开始，如果第一行不是标题行）
-    # values_only=True：当设置为True时，迭代返回的将不再是单元格对象，而是单元格中的值。
-    # 这意味着每一行将是一个包含单元格值的元组（tuple），而不是包含单元格对象的元组。
-    excel_data = []
-    for row in sheet.iter_rows(min_row=1, values_only=True):
-        # 判断你有没有输入参数
-        if num:
-            row_list = list(row)
-            element = row_list[num - 1]
-            # 判断你选择的这个元素是不是需要解包*args
-            if isinstance(element, str) and ',' in element:
-                row_list[num - 1] = tuple(element.split(','))
-            else:
-                row_list[num - 1] = (element,)
-            excel_data.append(tuple(row_list))
-        else:
-            excel_data.append(row)
-    return excel_data
-
-
-def query_case(excel_path) -> list[list]:
-    """
-    功能:专门用于查询条件case
-    :param excel_path: 文件地址
-    :return: 一条测试用例[['字段名','查询内容','Sql语句'],['字段名','查询内容','Sql语句']]
-    """
-    workbook = openpyxl.load_workbook(excel_path)
-    sheet = workbook.active
-    row = [list(row) for row in sheet.iter_rows(min_row=1, values_only=True)]
-    return row
-
-
 def base64_api():
     with open('验证码.png', 'rb') as f:
         base64_data = base64.b64encode(f.read())
@@ -385,5 +296,87 @@ def base64_api():
     if result['success']:
         return result["data"]["result"]
     else:
-        #！！！！！！！注意：返回 人工不足等 错误情况 请加逻辑处理防止脚本卡死 继续重新 识别
+        # ！！！！！！！注意：返回 人工不足等 错误情况 请加逻辑处理防止脚本卡死 继续重新 识别
         return result["message"]
+
+# # 获取需求内容   将需求文档写在excel中，第一列为角色名，第二列为模块名
+# def requirement_document_excel(excel_catalogue):
+#     data_dict = {}
+#     workbook = openpyxl.load_workbook(excel_catalogue)
+#     sheet = workbook.active
+#     # 遍历工作表中的行（从第一行开始，因为第一行通常是标题行）
+#     # values_only=True：当设置为True时，迭代返回的将不再是单元格对象，而是单元格中的值。
+#     # 这意味着每一行将是一个包含单元格值的元组（tuple），而不是包含单元格对象的元组。
+#     # 这对于只需要数据而不关心单元格格式或类型的情况非常有用。
+#     for row in sheet.iter_rows(min_row=1, values_only=True):
+#         # row[0] 是第一列的值，作为字典的键
+#         # row[1] 是第二列的值，作为字典的值
+#         key = row[0]
+#         value = row[1]
+#         # 将键值对添加到字典中
+#         data_dict[key] = value
+#     # 打印字典以验证结果
+#     return data_dict
+
+
+# 获取用例[(),(),()],针对*args用法
+# 元组里面的每一个元素也都是元组
+# def excel_case(excel_path, num=None):
+#     workbook = openpyxl.load_workbook(excel_path)
+#     sheet = workbook.active
+#     # 遍历工作表中的行（从第一行开始，如果第一行不是标题行）
+#     # values_only=True：当设置为True时，迭代返回的将不再是单元格对象，而是单元格中的值。
+#     # 这意味着每一行将是一个包含单元格值的元组（tuple），而不是包含单元格对象的元组。
+#     excel_data = []
+#     for row in sheet.iter_rows(min_row=1, values_only=True):
+#         # 判断你有没有输入参数
+#         if num:
+#             row_list = list(row)
+#             element = row_list[num - 1]
+#             # 判断你选择的这个元素是不是需要解包*args
+#             if isinstance(element, str) and ',' in element:
+#                 row_list[num - 1] = tuple(element.split(','))
+#             else:
+#                 row_list[num - 1] = (element,)
+#             excel_data.append(tuple(row_list))
+#         else:
+#             excel_data.append(row)
+#     return excel_data
+
+
+# def query_case(excel_path) -> list[list]:
+#     """
+#     功能:专门用于查询条件case
+#     :param excel_path: 文件地址
+#     :return: 一条测试用例[['字段名','查询内容','Sql语句'],['字段名','查询内容','Sql语句']]
+#     """
+#     workbook = openpyxl.load_workbook(excel_path)
+#     sheet = workbook.active
+#     row = [list(row) for row in sheet.iter_rows(min_row=1, values_only=True)]
+#     return row
+
+# def format_datatime(date_format):
+#     # 将json中的时间格式转换为strftime函数支持的常见格式
+#     if date_format == 'yyyy-MM-dd HH:mm':
+#         return "%Y-%m-%d %H:%M"
+#     elif date_format == 'yyyy-MM-dd HH:mm:ss':
+#         return '%Y-%m-%d %H:%M:%S'
+#     elif date_format == 'yyyy-MM-dd':
+#         return '%Y-%m-%d'
+#     elif date_format == 'yyyy':
+#         return '%Y'
+#     elif date_format == 'yyyy-MM':
+#         return '%Y-%m'
+
+
+# # 格式化数据库查询出来的日期格式
+# def query_assertion(sql, time_format=None):
+#     with connect_oracle(sql) as results:
+#         expected_result = []
+#         for row in results:
+#             if isinstance(row[0], datetime):
+#                 row_new = row[0].strftime(time_format)
+#                 expected_result.append(row_new)
+#             else:
+#                 expected_result.append(row[0])
+#         return expected_result

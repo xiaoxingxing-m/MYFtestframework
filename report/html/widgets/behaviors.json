@@ -1,4 +1,15 @@
 {
-  "total" : 92,
-  "items" : [ ]
+  "total" : 1,
+  "items" : [ {
+    "uid" : "c025b94f7bdcf4101aea10d8f12de44b",
+    "name" : "登录页",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    }
+  } ]
 }
