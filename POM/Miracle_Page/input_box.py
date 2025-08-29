@@ -57,14 +57,14 @@ class InputBox:
 
     # 获取输入框的值
     def get_input_text(self, field_id):
-        xpath = f'.//span[@id="{field_id}"]'
-        label_text_element = self.new_driver.find_e(By.XPATH, xpath, self.start)
-        if label_text_element is None:
+        xpath = f'.//span[@id="{field_id}"]//input[@type="text"]'
+        input_text_element = self.new_driver.find_e(By.XPATH, xpath, self.start)
+        if input_text_element is None:
             logging.warning(f"未能找到元素: {xpath}")
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
-        logging.info(f" get_input_text 属性:{all_attributes(label_text_element)}")
-        js_script = "return arguments[0].innerText;"
-        text = self.webdriver.execute_script(js_script, label_text_element)
+        logging.info(f" get_input_text 属性:{all_attributes(input_text_element)}")
+        js_script = "return arguments[0].value;"
+        text = self.webdriver.execute_script(js_script, input_text_element)
         return text
 
     # 获取textarea的值

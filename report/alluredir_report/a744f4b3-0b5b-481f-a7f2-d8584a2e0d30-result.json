@@ -1,0 +1,1 @@
+{"name": "验证”['018050001CZ']“设备在该模块中【列表页】数据关联是否正确", "status": "passed", "parameters": [{"name": "case", "value": "['018050001CZ']"}], "start": 1756430318067, "stop": 1756430325397, "uuid": "a2b1cd85-8a39-42bb-b992-73aca1ee9dc5", "testCaseId": "2f02f3dd973fd1ea3d90daf161b3497e", "fullName": "test001.TestAsset#test_subtable_WoRhby_permission"}

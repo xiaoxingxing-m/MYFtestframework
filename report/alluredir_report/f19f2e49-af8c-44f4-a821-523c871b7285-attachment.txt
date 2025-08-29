@@ -1,0 +1,60 @@
+[32mINFO    [0m root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+[32mINFO    [0m root:decorator.py:13 Function：find_user took 0.0025 seconds to execute
+[32mINFO    [0m root:main_fit.py:112 当前 mf.menuStyle 的值: bt-left
+[32mINFO    [0m root:main_fit.py:126 当前页面的menu_style为bt-left
+[32mINFO    [0m root:Base_page_operation.py:256 已经切换回主iframe
+[32mINFO    [0m root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+[32mINFO    [0m root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+[32mINFO    [0m root:main_fit.py:69 成功获取到 menu_element 元素
+[32mINFO    [0m root:main_fit.py:84 成功获取到 menu_p_element 元素
+[32mINFO    [0m root:main_fit.py:85 menu_p_element 属性：{'class': 'menu-item has-children item-left'}
+[32mINFO    [0m root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+[32mINFO    [0m root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+[32mINFO    [0m root:main_fit.py:69 成功获取到 menu_element 元素
+[32mINFO    [0m root:main_fit.py:84 成功获取到 menu_p_element 元素
+[32mINFO    [0m root:main_fit.py:85 menu_p_element 属性：{'class': 'menu-item has-children'}
+[32mINFO    [0m root:main_fit.py:36 成功获取到 splitter_pane1_element 元素
+[32mINFO    [0m root:main_fit.py:37 splitter_pane1_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane1', 'id': 'main-sidebar', 'style': 'width: 250px; height: 953px; top: 0px;'}
+[32mINFO    [0m root:main_fit.py:69 成功获取到 menu_element 元素
+[32mINFO    [0m root:main_fit.py:94 成功获取到 menu_c_element 元素
+[32mINFO    [0m root:main_fit.py:95 menu_c_element 属性：{'class': 'menu-item'}
+[32mINFO    [0m root:Base_page_operation.py:262 已经切换回主iframe
+[32mINFO    [0m root:main_fit.py:48 成功获取到 splitter_pane_element 元素
+[32mINFO    [0m root:main_fit.py:49 splitter_pane_element 属性：{'class': 'mini-splitter-pane mini-splitter-pane2', 'id': '', 'style': 'width: 1665px; height: 953px; left: 255px; top: 0px;'}
+[32mINFO    [0m root:main_fit.py:58 成功获取到 main_tabs_element 元素
+[32mINFO    [0m root:main_fit.py:59 main_tabs_element 属性：{'class': 'mini-tabs mini-tabs-position-top', 'id': 'main-tabs', 'style': 'border-width: 0px; width: 100%; height: 100%; padding: 0px;'}
+[32mINFO    [0m root:tabstable.py:36 成功获取到tabs_scroll_element元素
+[32mINFO    [0m root:tabstable.py:37 tabs_table_element 属性：{'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-tabs-table'}
+[32mINFO    [0m root:tabstable.py:60 成功获取到tabs_boys_element元素
+[32mINFO    [0m root:tabstable.py:61 tabs_boys_element 属性：{'class': 'mini-tabs-bodys mini-tabs-body-top', 'style': 'padding: 0px; width: 1663px; height: 915px;'}
+[32mINFO    [0m root:tabstable.py:72 成功获取到iframe_element元素
+[32mINFO    [0m root:tabstable.py:73 tab_iframe_element属性：http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=ptaiAstAll&_t=791609&_winid=w7942
+[32mINFO    [0m root:tabstable.py:74 tab_iframe_element 属性：{'frameborder': '0', 'name': 'mini-iframe-10', 'src': 'http://172.16.80.101:8090/ptai/ptaiasset.do?retrieve=true&themeId=ptaiAstAll&_t=791609&_winid=w7942', 'style': 'width:100%;height:100%;'}
+[32mINFO    [0m root:Base_page_operation.py:265 已经切换到('设备基础管理,设备台账,生产设备总台账',)pane_iframe
+[32mINFO    [0m root:listform.py:62 成功获取到 datagrid_element 元素
+[32mINFO    [0m root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+[32mINFO    [0m root:listform.py:72 成功获取到 grid_border_element 元素
+[32mINFO    [0m root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+[32mINFO    [0m root:listform.py:82 成功获取到grid_viewport元素
+[32mINFO    [0m root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+[32mINFO    [0m root:listform.py:104 成功获取到filter_row元素
+[32mINFO    [0m root:listform.py:105 list_layout_element 属性: {'class': 'mini-grid-filterRow', 'style': 'display: block;'}
+[32mINFO    [0m root:listform.py:114 成功获取到 filter_row_view_element 元素
+[32mINFO    [0m root:listform.py:115 filter_row_view_element 属性: {'class': 'mini-grid-filterRow-view', 'style': 'margin-left: 0px; width: 100%;'}
+[32mINFO    [0m root:table.py:26 成功获取到 table_element 元素
+[32mINFO    [0m root:table.py:27 table_element 属性：{'border': '0', 'cellpadding': '0', 'cellspacing': '0', 'class': 'mini-grid-table', 'style': 'width: 2570px;'}
+[32mINFO    [0m root:table.py:37 tbody_element 属性：{}
+[32mINFO    [0m root:table.py:295 slider的xpath内容为:.//tr[1]//td[4]
+[32mINFO    [0m root:listform.py:62 成功获取到 datagrid_element 元素
+[32mINFO    [0m root:listform.py:63 datagrid_element 属性: {'class': 'mini-panel mini-grid mini-datagrid', 'id': 'datagrid', 'style': 'border: 0px; width: 100%; display: block; height: 100%; padding: 0px;', 'tabindex': '0'}
+[32mINFO    [0m root:listform.py:72 成功获取到 grid_border_element 元素
+[32mINFO    [0m root:listform.py:73 grid_border_element 属性: {'class': 'mini-panel-border mini-grid-border'}
+[32mINFO    [0m root:listform.py:82 成功获取到grid_viewport元素
+[32mINFO    [0m root:listform.py:83 grid_viewport_element 属性: {'class': 'mini-panel-viewport mini-grid-viewport', 'style': 'height: 913px;'}
+[32mINFO    [0m root:listform.py:129 成功获取到 menu_element 元素
+[32mINFO    [0m root:listform.py:130 list_layout_element 属性: {'class': 'mini-panel-body mini-grid-rows', 'style': 'height: 781px;'}
+[32mINFO    [0m root:listform.py:144 成功获取到mini_refresh_element元素
+[32mINFO    [0m root:listform.py:145 mini_refresh_element 属性: {'class': 'mini-grid-rows-view minirefresh-wrap minirefresh-theme-default', 'id': 'minirefresh', 'style': 'margin-left: 0px; width: 100%;'}
+[32mINFO    [0m root:listform.py:165 成功获取到rows_content_element元素
+[32mINFO    [0m root:listform.py:166 rows_content_element 属性: {'class': 'mini-grid-rows-content'}
+[32mINFO    [0m root:table.py:302 成功获取到slider_element元素

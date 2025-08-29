@@ -18,7 +18,8 @@ class Login:
     def login_right(self, dept_id, role):
         # 点击登录按钮
         log_page= LoginPageNew(self.webdriver)
-        log_page.login_optimize(dept_id, role)
+        # log_page.login_optimize(dept_id, role)
+        log_page.json_login(dept_id, role)
         # 存储登录cookie，使用cookie抓取menu菜单
         cookies = save_cookies(self.webdriver)
         url3 = "http://172.16.80.101:8090/ptai/json/menu.do"

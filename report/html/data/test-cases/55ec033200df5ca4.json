@@ -1,0 +1,119 @@
+{
+  "uid" : "55ec033200df5ca4",
+  "name" : "子表【设备列表】列表页按照查询条件进行数据查询",
+  "fullName" : "test_case.test_asset_sealed_scrap.TestScrap#test_scrap_sublist_list_query",
+  "historyId" : "bd644052115b55df498ae6f1d0974b15",
+  "time" : {
+    "start" : 1756366936977,
+    "stop" : 1756366968053,
+    "duration" : 31076
+  },
+  "description" : "bug：无法按照【设备编号】【操作工】【维修工】查询到数据",
+  "descriptionHtml" : "<p>bug：无法按照【设备编号】【操作工】【维修工】查询到数据</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_new",
+    "time" : {
+      "start" : 1756366934856,
+      "stop" : 1756366936976,
+      "duration" : 2120
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "testStage" : {
+    "description" : "bug：无法按照【设备编号】【操作工】【维修工】查询到数据",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "993ef80c6862d246",
+      "name" : "log",
+      "source" : "993ef80c6862d246.txt",
+      "type" : "text/plain",
+      "size" : 231325
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_new::0",
+    "time" : {
+      "start" : 1756366968056,
+      "stop" : 1756366970479,
+      "duration" : 2423
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "epic",
+    "value" : "封存设备报废"
+  }, {
+    "name" : "story",
+    "value" : "数据查询功能"
+  }, {
+    "name" : "feature",
+    "value" : "子表【设备列表】"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_asset_sealed_scrap"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestScrap"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "29412-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_asset_sealed_scrap"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'设备名称': '轴承轴向游隙装配高测量仪', '规格型号': 'CZY-II', '设备类型': 'C', '设备状态': '封存', '使用状态': '未开机', '固资编号': '170000000850', '固资原值': '25.5', '使用年月': '2014-01-01', '所属分公司': '包头分公司', '使用分公司': '包头分公司', '所处具体位置': '北一库房', '备注': '测试数据'}"
+  }, {
+    "name" : "case2",
+    "value" : "{'设备名称': \"and a.description like '%轴承轴向游隙装配高测量仪%'\", '规格型号': \"and a.eq1 like '%CZY-II%'\", '设备类型': \"and a.asset_type ='C'\", '设备状态': \"and a.status ='封存'\", '使用状态': \"and f_get_asset_usage_status(a.asset_uid)='未开机'\", '固资编号': \"and a.eq2 ='170000000850'\", '固资原值': \"and a.eq19 ='25.5'\", '使用年月': \"and a.eq4 ='2014-01-01'\", '所属分公司': \"and t1.station_name='包头分公司'\", '使用分公司': \"and t2.station_name='包头分公司'\", '所处具体位置': \"and a.location like '%北一库房%'\", '备注': \" and s.memo like '%测试数据%'\"}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "55ec033200df5ca4.json",
+  "parameterValues" : [ "{'设备名称': '轴承轴向游隙装配高测量仪', '规格型号': 'CZY-II', '设备类型': 'C', '设备状态': '封存', '使用状态': '未开机', '固资编号': '170000000850', '固资原值': '25.5', '使用年月': '2014-01-01', '所属分公司': '包头分公司', '使用分公司': '包头分公司', '所处具体位置': '北一库房', '备注': '测试数据'}", "{'设备名称': \"and a.description like '%轴承轴向游隙装配高测量仪%'\", '规格型号': \"and a.eq1 like '%CZY-II%'\", '设备类型': \"and a.asset_type ='C'\", '设备状态': \"and a.status ='封存'\", '使用状态': \"and f_get_asset_usage_status(a.asset_uid)='未开机'\", '固资编号': \"and a.eq2 ='170000000850'\", '固资原值': \"and a.eq19 ='25.5'\", '使用年月': \"and a.eq4 ='2014-01-01'\", '所属分公司': \"and t1.station_name='包头分公司'\", '使用分公司': \"and t2.station_name='包头分公司'\", '所处具体位置': \"and a.location like '%北一库房%'\", '备注': \" and s.memo like '%测试数据%'\"}" ]
+}

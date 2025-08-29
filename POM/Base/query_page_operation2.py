@@ -44,7 +44,7 @@ class QueryPageNew:
     # 下拉选择框 直接选择，不是输入后选择
     def list_combobox(self, field_id, text):
         if self.get_is_popup(field_id):
-            print('是下拉选择框，开始选择数据')
+            # print('是下拉选择框，开始选择数据')
             self.base.dropdown_table.combobox_choose(text)
 
     def list_combotree(self, field_id, text):

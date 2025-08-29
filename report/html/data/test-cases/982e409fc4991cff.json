@@ -1,0 +1,113 @@
+{
+  "uid" : "982e409fc4991cff",
+  "name" : "编辑页新增数据",
+  "fullName" : "test_case.test_asset_sealed_scrap.TestScrap#test_scrap_edit",
+  "historyId" : "6668f4008a16861346ee852d5287f571",
+  "time" : {
+    "start" : 1756366836448,
+    "stop" : 1756366843212,
+    "duration" : 6764
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_new",
+    "time" : {
+      "start" : 1756366834216,
+      "stop" : 1756366836447,
+      "duration" : 2231
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "8385df2357af29b1",
+      "name" : "log",
+      "source" : "8385df2357af29b1.txt",
+      "type" : "text/plain",
+      "size" : 32112
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_new::0",
+    "time" : {
+      "start" : 1756366843213,
+      "stop" : 1756366845474,
+      "duration" : 2261
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "epic",
+    "value" : "封存设备报废"
+  }, {
+    "name" : "story",
+    "value" : "新增"
+  }, {
+    "name" : "feature",
+    "value" : "编辑页"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_asset_sealed_scrap"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestScrap"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "29412-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_asset_sealed_scrap"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'报废类型': '非正常报废设备', '报废原因': '主要结构和部件损坏严重无法修复或修复费用超过设备原值百分之八十'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "982e409fc4991cff.json",
+  "parameterValues" : [ "{'报废类型': '非正常报废设备', '报废原因': '主要结构和部件损坏严重无法修复或修复费用超过设备原值百分之八十'}" ]
+}

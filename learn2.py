@@ -3,7 +3,7 @@ import time
 import pytest
 
 from POM.Base.Base_page_operation import BasePageOperation
-from POM.Base.edit_page_operation import EditPage
+from 练习用.edit_page_operation import EditPage
 from POM.Miracle_Page.log import LoginPageNew
 
 

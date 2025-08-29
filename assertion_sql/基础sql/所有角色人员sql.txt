@@ -1,0 +1,33 @@
+SELECT
+    t.dept_id,
+    t.user_id,
+    t.user_name,
+    (
+        SELECT rt.role_name
+        FROM mf_ref_user_role rut
+        JOIN mf_rbac_role rt ON rut.role_id = rt.role_id
+        WHERE rut.user_id = t.user_id
+          AND f_get_isleaf_role(rt.role_id) = 1
+        GROUP BY rt.role_name
+    ) AS role_name,
+    t.login_name
+FROM (
+    SELECT
+        ru.user_id,
+        ut.user_name,
+        ut.login_name,
+        ut.dept_id
+    FROM mf_ref_user_role ru
+    JOIN mf_rbac_role r ON ru.role_id = r.role_id
+    JOIN mf_user ut ON ut.user_id = ru.user_id
+    WHERE f_get_isleaf_role(ru.role_id) = 1
+      AND ut.login_name IS NOT NULL
+      AND ut.dept_id IN (
+          SELECT station_id
+          FROM mf_station
+          START WITH station_id = '00000'
+          CONNECT BY PARENT_STATION_ID = PRIOR station_id
+      )
+    GROUP BY ru.user_id, ut.user_name,ut.login_name, ut.dept_id
+    HAVING COUNT(DISTINCT ru.role_id) = 1
+) t

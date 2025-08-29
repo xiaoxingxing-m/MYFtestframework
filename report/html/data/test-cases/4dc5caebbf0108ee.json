@@ -1,0 +1,113 @@
+{
+  "uid" : "4dc5caebbf0108ee",
+  "name" : "编辑页字段核对",
+  "fullName" : "test_case.test_asset_sealed_scrap.TestScrap#test_scrap_edit_fields",
+  "historyId" : "b93bef061b01efeb67ffe78a1646a5da",
+  "time" : {
+    "start" : 1756366806918,
+    "stop" : 1756366811849,
+    "duration" : 4931
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_new",
+    "time" : {
+      "start" : 1756366804622,
+      "stop" : 1756366806918,
+      "duration" : 2296
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "2027cbe530e71bd6",
+      "name" : "log",
+      "source" : "2027cbe530e71bd6.txt",
+      "type" : "text/plain",
+      "size" : 7914
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_new::0",
+    "time" : {
+      "start" : 1756366811850,
+      "stop" : 1756366814114,
+      "duration" : 2264
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "epic",
+    "value" : "封存设备报废"
+  }, {
+    "name" : "feature",
+    "value" : "编辑页"
+  }, {
+    "name" : "story",
+    "value" : "权限"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_asset_sealed_scrap"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestScrap"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "29412-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_asset_sealed_scrap"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "expected_results",
+    "value" : "['报废类型', '申请类型', '报废日期', '申请时间', '申请人', '审批状态', '报废原因', '申请部门', '申请分公司']"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "4dc5caebbf0108ee.json",
+  "parameterValues" : [ "['报废类型', '申请类型', '报废日期', '申请时间', '申请人', '审批状态', '报废原因', '申请部门', '申请分公司']" ]
+}

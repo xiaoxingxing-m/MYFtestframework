@@ -123,28 +123,28 @@ def connect_oracle(sql):
             connection.close()  # 确保连接关闭
 
 
-# 参数化连接数据库，参数sql_statement为sql语句，返回值cursor.fetchall()
-@contextmanager
-def connect_oracle_parameterization(sql_statement, parameterization):
-    connection = None
-    cursor = None
-    try:
-        connection = cx_Oracle.connect("ptai/Aa#123456@172.16.80.101:1521/ptai")
-        # 创建游标对象
-        cursor = connection.cursor()
-        # 执行查询
-        cursor.execute(sql_statement, **parameterization)
-        # 返回查询结果
-        yield cursor.fetchall()
-    except Exception as e:
-        print(f"Error: {e}")
-        # 根据需求，可以选择重新抛出异常，而不是返回 None
-        yield []
-    finally:
-        if cursor is not None:
-            cursor.close()  # 确保游标关闭
-        if connection is not None:
-            connection.close()  # 确保连接关闭
+# # 参数化连接数据库，参数sql_statement为sql语句，返回值cursor.fetchall()
+# @contextmanager
+# def connect_oracle_parameterization(sql_statement, parameterization):
+#     connection = None
+#     cursor = None
+#     try:
+#         connection = cx_Oracle.connect("ptai/Aa#123456@172.16.80.101:1521/ptai")
+#         # 创建游标对象
+#         cursor = connection.cursor()
+#         # 执行查询
+#         cursor.execute(sql_statement, **parameterization)
+#         # 返回查询结果
+#         yield cursor.fetchall()
+#     except Exception as e:
+#         print(f"Error: {e}")
+#         # 根据需求，可以选择重新抛出异常，而不是返回 None
+#         yield []
+#     finally:
+#         if cursor is not None:
+#             cursor.close()  # 确保游标关闭
+#         if connection is not None:
+#             connection.close()  # 确保连接关闭
 
 
 @contextmanager
@@ -212,23 +212,23 @@ def load_json(file_path):
 
 @time_decorator
 # 将数据库查询出来的人员，创建为用户json文件
-def create_user_json():
-    from POM.project.BaseUser import User
-    c = (User.all_role_user())
-    users_list = []
-    for i in c:
-        # 创建一个新的字典
-        user_dict = {'单位ID': i[0], '角色': i[1], '登录名': i[2]}
-        users_list.append(user_dict)
-    # 将整个列表写入 JSON 文件
-    file_path = r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_json.json'
-    with open(file_path, 'w', encoding='utf-8') as file:
-        json.dump(users_list, file, ensure_ascii=False, indent=4)
-        print(r"人员初始化完毕，用户数据已保存为 JSON 文件：{file_path}")
-
+# def create_user_json():
+#     from POM.project.BaseUser import User
+#     c = (User.all_role_user())
+#     users_list = []
+#     for i in c:
+#         # 创建一个新的字典
+#         user_dict = {'单位ID': i[0], '角色': i[1], '登录名': i[2]}
+#         users_list.append(user_dict)
+#     # 将整个列表写入 JSON 文件
+#     file_path = r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_json.json'
+#     with open(file_path, 'w', encoding='utf-8') as file:
+#         json.dump(users_list, file, ensure_ascii=False, indent=4)
+#         print(r"人员初始化完毕，用户数据已保存为 JSON 文件：{file_path}")
 
 @time_decorator
 # 获取用户ID{"umkq4SVHCiAI3X1I": {"用户名": "刘宏","登录名": "刘宏"}}
+# 适用于人员有多角色
 def get_user_id():
     sql2 = 'select m.user_id,m.user_name,m.login_name from mf_user m'
     with connect_oracle(sql2) as results:
@@ -243,21 +243,6 @@ def get_user_id():
         file_path = r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_id.json'  # 使用原始字符串
         with open(file_path, 'w', encoding='utf-8') as file:
             file.write(json.dumps(result, ensure_ascii=False, indent=4))  # ensure_ascii=False 支持中文
-
-
-@time_decorator
-# 在用户json文件中根据部门ID和角色，查找用户
-def find_user(dept_id, role, log_name=None):
-    data = load_json(r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_json.json')
-    matching_users = []
-    for user in data:
-        if log_name:
-            if user['单位ID'] == dept_id and user['角色'] == role and user['登录名'] == log_name:
-                return user['登录名']
-        else:
-            if user['单位ID'] == dept_id and user['角色'] == role:
-                matching_users.append(user['登录名'])
-    return matching_users[0] if matching_users else print("未找到匹配的用户")
 
 
 # 获取元素的所有属性
@@ -380,3 +365,18 @@ def base64_api():
 #             else:
 #                 expected_result.append(row[0])
 #         return expected_result
+
+
+# @time_decorator
+# # 在用户json文件中根据部门ID和角色，查找用户
+# def find_user(dept_id, role, log_name=None):
+#     data = load_json(r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_json.json')
+#     matching_users = []
+#     for user in data:
+#         if log_name:
+#             if user['单位ID'] == dept_id and user['角色'] == role and user['登录名'] == log_name:
+#                 return user['登录名']
+#         else:
+#             if user['单位ID'] == dept_id and user['角色'] == role:
+#                 matching_users.append(user['登录名'])
+#     return matching_users[0] if matching_users else print("未找到匹配的用户")

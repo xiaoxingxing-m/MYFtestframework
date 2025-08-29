@@ -1,0 +1,3 @@
+[32mINFO    [0m root:conftest.py:30 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
+[32mINFO    [0m root:decorator.py:13 Function：find_user took 0.0020 seconds to execute
+[31m[1mERROR   [0m root:log.py:70 当前沧州分公司设备管理员下的角色沧州分公司设备管理员没有用户

@@ -6,7 +6,6 @@ from POM.Base.Base_field_attribute import FieldAttribute
 from POM.Base.Base_find_element import Find
 from POM.Base.Base_page_operation import BasePageOperation
 from POM.Base.query_page_operation2 import QueryPageNew
-
 from POM.Miracle_Page.input_box import InputBox
 
 
@@ -28,7 +27,11 @@ class EditPageNew:
         input_box = InputBox(self.webdriver, edit_input)
         return input_box
 
-    def edit_input(self, **query_data):
+    def edit_input(self, is_drag=False,**query_data):
+        """
+        :param is_drag: 判断这个编辑页面是edit属性，还是drag属性
+        :param query_data: 输入框输入的内容
+        """
         for i, j in query_data.items():
             field_id = self.data[i]['ID']
             field_type = self.edit_input_box.input_box_properties(field_id)['class']
@@ -44,7 +47,10 @@ class EditPageNew:
                 # new_field1 = FieldAttribute(data=popup_field)
                 # new_field = new_field1.data
                 # query_page = QueryPageNew(self.webdriver, popup_field)
-                self.list_pop(['edit'], popup_field, pop_name=field_id, is_edit=True, **j)
+                if not is_drag:
+                    self.list_pop(['edit'], popup_field, pop_name=field_id, is_edit=True, **j)
+                else:
+                    self.list_pop(['drag'], popup_field, pop_name=field_id, is_edit=True, **j)
             else:
                 self.edit_text(field_id, j)
         # print(f'切换到目标iframe成功', self.base.iframe.edit_button_text())
@@ -88,7 +94,7 @@ class EditPageNew:
             raise ValueError('没有查询到数据')
         else:
             self.base.list_table.choose_row01()
-        print(f'【{pop_name}】字段选择完成')
+        # print(f'【{pop_name}】字段选择完成')
         query_page.footer_button(pop_name, '确定')
         logging.info(f'p_iframe= {p_iframe}')
         self.base.switch_target_iframe(targets, p_iframe)
@@ -108,12 +114,12 @@ class EditPageNew:
         time.sleep(0.2)
         #获取元素属性
         properties= self.edit_input_box.is_popup(field_id)
-        print(f'properties属性为：{properties}')
+        # print(f'properties属性为：{properties}')
         if 'mini-buttonedit-popup' in properties['class']:
-            print('下拉选择框')
+            # print('下拉选择框')
             return True
         else:
-            print('下拉弹出框')
+            # print('下拉弹出框')
             return False
 
     def edit_combobox(self, field_id, text):

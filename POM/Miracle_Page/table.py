@@ -141,9 +141,6 @@ class TableNew:
             logging.warning(f"未能找到元素: {xpath}")
             raise NoSuchElementException(f"🚀🚀元素未找到：{xpath}.")
         logging.info(f"成功获取到 dropdown_tr_element 元素")
-        # print(xpath)
-        # print(f"成功获取到 dropdown_tr_element 元素")
-        # print(f"dropdown_tr_element 属性：{all_attributes(dropdown_tr_element)}")
         logging.info(f"dropdown_tr_element 属性：{all_attributes(dropdown_tr_element)}")
         return dropdown_tr_element
 
@@ -151,6 +148,8 @@ class TableNew:
         texts = texts.split(',')
         for text in texts:
             tr_class_attribute =all_attributes(self.dropdown_tr_attributes(text))
+            # print(f'{text}属性为',tr_class_attribute)
+            #土改改为if 'mini-listbox-item-selected' in tr_class_attribute[class]
             if 'mini-listbox-item-selected' in tr_class_attribute:
                 print(f"数据已经已经被选择")
             else :

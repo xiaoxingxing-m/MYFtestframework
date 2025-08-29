@@ -47,7 +47,9 @@ END AS 是否状态修,
        end) as is_bound_standard, --是否绑定标准
        (select c.classstructure_name from ast_classstructure c where c.use_class_indesc = '1' and substr(c.classstructure_name, 0, 2) = (case when substr(a.asset_id, 0, 1) in ('0', '1', '2', '3', '4', '5', '6', '7', '8', '9') then substr(a.asset_id, 0, 1) else '9' end) || '类') as ast_class_type ,--0~9类
        /*(case when not exists (select 1 from ast_rfid where asset_uid = a.asset_uid and eq9 = 1) then 1 else 0 end) as UN_BIND_RFID*/
-       (select to_char(wm_concat(rfid_code)) from ast_rfid where asset_uid = a.asset_uid and eq9 = 1) as rfid_code
+       (select to_char(wm_concat(rfid_code)) from ast_rfid where asset_uid = a.asset_uid and eq9 = 1) as rfid_code,
+       a.asset_uid
+
 from ast_asset a
 LEFT JOIN ast_classstructure cl ON a.classstructure_id = cl.classstructure_id
 LEFT JOIN ast_classstructure c2 ON a.condition_code = c2.classstructure_id

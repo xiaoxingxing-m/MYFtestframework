@@ -1,0 +1,110 @@
+{
+  "uid" : "7f620aa1e5bb5ff4",
+  "name" : "列表页删除【不符合条件】的数据，获取提示信息",
+  "fullName" : "test_case.test_asset_sealed_scrap.TestScrap#test_scrap_list_delete_data2",
+  "historyId" : "30b23246fea556e1570efde8386fa60d",
+  "time" : {
+    "start" : 1756366895623,
+    "stop" : 1756366900544,
+    "duration" : 4921
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_new",
+    "time" : {
+      "start" : 1756366893615,
+      "stop" : 1756366895623,
+      "duration" : 2008
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "57c577568a96e53d",
+      "name" : "log",
+      "source" : "57c577568a96e53d.txt",
+      "type" : "text/plain",
+      "size" : 24966
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_new::0",
+    "time" : {
+      "start" : 1756366900544,
+      "stop" : 1756366902774,
+      "duration" : 2230
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "epic",
+    "value" : "封存设备报废"
+  }, {
+    "name" : "feature",
+    "value" : "列表页"
+  }, {
+    "name" : "story",
+    "value" : "删除"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_asset_sealed_scrap"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestScrap"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "29412-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_asset_sealed_scrap"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "7f620aa1e5bb5ff4.json",
+  "parameterValues" : [ ]
+}

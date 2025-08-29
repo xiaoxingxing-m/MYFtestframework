@@ -1,0 +1,108 @@
+{
+  "uid" : "2a8296d2db0336ef",
+  "name" : "使用错误的密码登录",
+  "fullName" : "test_case.test_login#test_login_wrong",
+  "historyId" : "52cc4b61bb7084aa40ca5af72403f632",
+  "time" : {
+    "start" : 1756280128091,
+    "stop" : 1756280128529,
+    "duration" : 438
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "login_driver_m",
+    "time" : {
+      "start" : 1756280125945,
+      "stop" : 1756280128090,
+      "duration" : 2145
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "24fb7911107a569b",
+      "name" : "log",
+      "source" : "24fb7911107a569b.txt",
+      "type" : "text/plain",
+      "size" : 551
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "login_driver_m::0",
+    "time" : {
+      "start" : 1756280147398,
+      "stop" : 1756280149702,
+      "duration" : 2304
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "系统登录功能"
+  }, {
+    "name" : "epic",
+    "value" : "登录页"
+  }, {
+    "name" : "story",
+    "value" : "异常流程"
+  }, {
+    "name" : "tag",
+    "value" : "test"
+  }, {
+    "name" : "parentSuite",
+    "value" : "test_case"
+  }, {
+    "name" : "suite",
+    "value" : "test_login"
+  }, {
+    "name" : "host",
+    "value" : "mayaofeng"
+  }, {
+    "name" : "thread",
+    "value" : "3564-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_case.test_login"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "test" ]
+  },
+  "source" : "2a8296d2db0336ef.json",
+  "parameterValues" : [ ]
+}
