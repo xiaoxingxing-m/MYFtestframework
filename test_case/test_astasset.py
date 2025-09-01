@@ -10,24 +10,26 @@ from POM.Base.query_page_operation2 import QueryPageNew
 
 from POM.Miracle_Page.log import LoginPageNew
 from POM.project.BaseAsset import Asset
+from POM.project.BaseUser2 import User
 from commons.utils import load_json, connect_oracle
 
 '''
 '设备基础管理', '设备台账','生产设备总台账'
 '''
+
+
 class TestAsset:
     json_path = r'JSON\JSON_page\设备基础管理\生产设备总账.json'
     json_path2 = r'JSON\JSON_page\配件更换记录\配件更换记录.json'
-    user_name = None
+
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
         login = LoginPageNew(driver_fixture)
-        TestAsset.user_name = login.json_login(dept_id, role, log_name)
+        login.json_login(dept_id, role, log_name)
         time.sleep(1)
         page = BasePageOperation(driver_fixture)
         page.switch_to_module_iframe('设备基础管理,设备台账,生产设备总台账')
         return page
-
 
     @allure.feature("列表页")
     @allure.story("权限")
@@ -65,15 +67,14 @@ class TestAsset:
                              load_json(
                                  r'JSON\JSON_case\生产设备总台账\生产设备列表页查询条件用例.json'))
     def test_list_query(self, login_driver_new, case, case2):
-        self.enter_module(login_driver_new,"040S", "分公司设备管理员")
+        self.enter_module(login_driver_new, "040S", "分公司设备管理员")
         query_page = QueryPageNew(login_driver_new, TestAsset.json_path)
-        actual_results = query_page.list_process_counts_new(['list'], case,button=True)
+        actual_results = query_page.list_process_counts_new(['list'], case, button=True)
         print(f'页面上显示的实际结果是：{actual_results}')
         sql = r'assertion_sql\设备台账\包头分公司设备台账'
         expected_results = Assertion.assertion_counts(sql, case2)
         print(f'数据库查询出来的预期结果是：{expected_results}')
         assert expected_results == actual_results
-
 
     @allure.feature("编辑页")
     @allure.story("权限")
@@ -91,7 +92,7 @@ class TestAsset:
 
                              ])
     def test_edit_fields(self, login_driver_new, expected_results):
-        page= self.enter_module(login_driver_new, "060S", "维修分公司设备管理员",'zhangwei')
+        page = self.enter_module(login_driver_new, "060S", "维修分公司设备管理员", 'zhangwei')
         element = page.list_table.row01_element()
         # 创建 ActionChains 实例并执行双击操作
         actions = ActionChains(login_driver_new)
@@ -104,7 +105,6 @@ class TestAsset:
             c = i.replace('\n', '')
             new_a.append(c)
         assert expected_results == new_a
-
 
     @allure.feature("编辑页")
     @allure.story("权限")
@@ -120,7 +120,6 @@ class TestAsset:
         page.switch_to_drag_iframe()
         actual_results = page.edit_button_class.buttons()
         assert expected_results == actual_results
-
 
     @allure.feature("编辑页")
     @allure.story("功能按钮-【封存设备报废】")
@@ -193,7 +192,6 @@ class TestAsset:
         expected_results = ['保存', '新增', '流程操作', '上一条', '下一条', '关闭']
         assert expected_results == actual_results
 
-
     @allure.feature("编辑页")
     @allure.story("功能-【各子表】")
     @allure.title("【{case}】子表【设备编号】【设备名称】【规格型号】【所属分公司】与主表数据关联")
@@ -215,7 +213,7 @@ class TestAsset:
         actions.double_click(element).perform()
         page.switch_to_drag_iframe()
         # 获取当前设备的信息
-        edit_page1 = EditPageNew(login_driver_new, TestAsset.json_path,tabs=True)
+        edit_page1 = EditPageNew(login_driver_new, TestAsset.json_path, tabs=True)
         expected_results = edit_page1.get_only_read_text('设备编号', '设备名称', '规格型号', '所属分公司')
         # 切换到右侧编辑页
         page.edit_tabs.click_tabs(case)
@@ -223,7 +221,6 @@ class TestAsset:
         edit_page = EditPageNew(login_driver_new, TestAsset.json_path)
         actual_results = edit_page.get_only_read_text('设备编号', '设备名称', '规格型号', '所属分公司')
         assert expected_results == actual_results
-
 
     @allure.feature("子表【更换配件记录】")
     @allure.story("权限")
@@ -251,7 +248,6 @@ class TestAsset:
         with connect_oracle(sql=sql) as conn:
             expected_results = conn[0][0]
         assert expected_results == actual_results
-
 
     @allure.feature("子表【更换配件记录】")
     @allure.story("数据查询功能")
@@ -288,7 +284,6 @@ class TestAsset:
             # print(conn[0][0])
             expected_results = conn[0][0]
         assert expected_results == actual_results
-
 
     @allure.feature("子表【作业记录】")
     @allure.story("【维修记录】权限")
@@ -346,12 +341,12 @@ class TestAsset:
         page.foot_tabs.click_tabs('润滑保养记录')
         page.switch_to_foot_tabs_iframe()
         actual_results = page.list_form.data_count()
-        sql  ="select count(*) from wo_workorder w where w.asset_id =:asset_id and w.istask = 0 and w.worktype = '润滑保养' order by w.dormer_num desc "
+        sql = "select count(*) from wo_workorder w where w.asset_id =:asset_id and w.istask = 0 and w.worktype = '润滑保养' order by w.dormer_num desc "
         a = Asset(case[0])
         u_id = a.get_asset_info()['Uid']
-        parameterization= {'asset_id': u_id}
-        expected_results=Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
-        assert actual_results== expected_results
+        parameterization = {'asset_id': u_id}
+        expected_results = Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
+        assert actual_results == expected_results
 
     @allure.feature("子表【作业记录】")
     @allure.story("【加注机油记录】权限")
@@ -408,15 +403,14 @@ class TestAsset:
         page.foot_tabs.click_tabs('巡检记录')
         page.switch_to_foot_tabs_iframe()
         actual_results = page.list_form.data_count()
-        print('页面显示的实际结果是：',actual_results)
+        print('页面显示的实际结果是：', actual_results)
         sql = "select count(*) from wo_workorder w where w.asset_id =:asset_id and w.istask = 0 and w.worktype = '巡检' order by w.dormer_num desc "
         a = Asset(case[0])
         u_id = a.get_asset_info()['Uid']
-        parameterization= {'asset_id': u_id}
-        expected_results=Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
-        print('数据库查询的预期结果是：',expected_results)
-        assert actual_results== expected_results
-
+        parameterization = {'asset_id': u_id}
+        expected_results = Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
+        print('数据库查询的预期结果是：', expected_results)
+        assert actual_results == expected_results
 
     @allure.feature("子表【作业记录】")
     @allure.story("【点检记录】权限")
@@ -441,14 +435,14 @@ class TestAsset:
         page.foot_tabs.click_tabs('点检记录')
         page.switch_to_foot_tabs_iframe()
         actual_results = page.list_form.data_count()
-        print('页面显示的实际结果是：',actual_results)
+        print('页面显示的实际结果是：', actual_results)
         sql = "select count(*) from wo_workorder w where w.asset_id =:asset_id and w.istask = 0 and w.worktype = '点检' order by w.dormer_num desc "
         a = Asset(case[0])
         u_id = a.get_asset_info()['Uid']
-        parameterization= {'asset_id': u_id}
-        expected_results=Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
-        print('数据库查询的预期结果是：',expected_results)
-        assert actual_results== expected_results
+        parameterization = {'asset_id': u_id}
+        expected_results = Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
+        print('数据库查询的预期结果是：', expected_results)
+        assert actual_results == expected_results
 
     @allure.feature("子表【故障记录】")
     @allure.story("【相关故障】权限")
@@ -473,15 +467,14 @@ class TestAsset:
         page.foot_tabs.click_tabs('相关故障')
         page.switch_to_foot_tabs_iframe()
         actual_results = page.list_form.data_count()
-        print('页面显示的实际结果是：',actual_results)
+        print('页面显示的实际结果是：', actual_results)
         sql = "select count(*) from  wo_problem  p where p.pro_equipment_num = :asset_id"
         a = Asset(case[0])
         u_id = a.get_asset_info()['Uid']
-        parameterization= {'asset_id': u_id}
-        expected_results=Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
-        print('数据库查询的预期结果是：',expected_results)
-        assert actual_results== expected_results
-
+        parameterization = {'asset_id': u_id}
+        expected_results = Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
+        print('数据库查询的预期结果是：', expected_results)
+        assert actual_results == expected_results
 
     @allure.feature("子表【设备变更记录】")
     @allure.story("【设备变更记录】权限")
@@ -506,14 +499,14 @@ class TestAsset:
         page.foot_tabs.click_tabs('设备变更记录')
         page.switch_to_foot_tabs_iframe()
         actual_results = page.list_form.data_count()
-        print('页面显示的实际结果是：',actual_results)
+        print('页面显示的实际结果是：', actual_results)
         sql = "select * from ast_assettrans where tran_stype = '设备台账变更' and asset_id =:asset_id order by create_date desc, asset_id"
         a = Asset(case[0])
         u_id = a.get_asset_info()['Uid']
-        parameterization= {'asset_id': u_id}
-        expected_results=Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
-        print('数据库查询的预期结果是：',expected_results)
-        assert actual_results== expected_results
+        parameterization = {'asset_id': u_id}
+        expected_results = Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
+        print('数据库查询的预期结果是：', expected_results)
+        assert actual_results == expected_results
 
     @allure.feature("子表【设备变更记录】")
     @allure.story("【设备变更记录】数据关联是否正确")
@@ -529,20 +522,21 @@ class TestAsset:
         actions = ActionChains(login_driver_new)
         actions.double_click(element).perform()
         page.switch_to_drag_iframe()
-        #获取修改前的列表页数据数量
+        # 获取修改前的列表页数据数量
         page.edit_tabs.click_tabs('设备变更记录')
         page.switch_to_main_tabs_iframe()
         page.foot_tabs.click_tabs('设备变更记录')
         page.switch_to_foot_tabs_iframe()
         count_old = page.list_form.data_count()
-        print('修改前的数量:',count_old)
-        #返回编辑页进行数据修改
+        print('修改前的数量:', count_old)
+        # 返回编辑页进行数据修改
         page.switch_to_drag_iframe()
         page.edit_tabs.click_tabs('编辑')
         edit_page = EditPageNew(login_driver_new, self.json_path, '编辑')
-        fields_before = edit_page.get_only_read_text('设备类型', '管理类型', '使用分公司', '所处车间', '所处班组', '维修班组',
-                                           '操作工', '维修工', '所处具体位置', '备注')
-        print('变更前字段值:',fields_before)
+        fields_before = edit_page.get_only_read_text('设备类型', '管理类型', '使用分公司', '所处车间', '所处班组',
+                                                     '维修班组',
+                                                     '操作工', '维修工', '所处具体位置', '备注')
+        print('变更前字段值:', fields_before)
         case1 = {'设备类型': 'A',
                  '管理类型': '机车检修设备',
                  '使用分公司': '包头分公司',
@@ -571,11 +565,12 @@ class TestAsset:
             case = case1
         edit_page.edit_input(is_drag=True, **case)
         page.edit_button_class.button('保存')
-        fields_after = edit_page.get_only_read_text('设备类型', '管理类型', '使用分公司', '所处车间', '所处班组', '维修班组',
-                                           '操作工', '维修工', '所处具体位置', '备注')
-        print('变更后字段值:',fields_after)
+        fields_after = edit_page.get_only_read_text('设备类型', '管理类型', '使用分公司', '所处车间', '所处班组',
+                                                    '维修班组',
+                                                    '操作工', '维修工', '所处具体位置', '备注')
+        print('变更后字段值:', fields_after)
         msg = page.tip_message()
-        print('保存后的提示信息:',msg)
+        print('保存后的提示信息:', msg)
         assert '已保存' == msg
         page.switch_to_drag_iframe()
         page.edit_tabs.click_tabs('设备变更记录')
@@ -585,11 +580,13 @@ class TestAsset:
         count_new = page.list_form.data_count()
         print('修改后的数量:', count_new)
         assert count_new == count_old + 10
-        actual_results =page.list_form.get_list_data()
-        actual_result = [{'变更项': i[2], '变更前值': i[3], '变更后值': i[4], '变更人': i[5]} for i in actual_results[0:10]]
-        print('优化后的结果:',actual_result)
+        actual_results = page.list_form.get_list_data()
+        actual_result = [{'变更项': i[2], '变更前值': i[3], '变更后值': i[4], '变更人': i[5]} for i in
+                         actual_results[0:10]]
+        print('优化后的结果:', actual_result)
         for i in actual_result:
-            assert fields_before[i['变更项']]==i['变更前值']
-            assert fields_after[i['变更项']]==i['变更后值']
-            #张涵林
-            assert i['变更人']==TestAsset.user_name
+            assert fields_before[i['变更项']] == i['变更前值']
+            assert fields_after[i['变更项']] == i['变更后值']
+            # 张涵林
+            user_name = User.find_user("050S", "沧州分公司设备管理员")
+            assert i['变更人'] == user_name

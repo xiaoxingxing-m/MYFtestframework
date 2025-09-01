@@ -46,6 +46,7 @@ class TestAsset:
     json_path = r'JSON\JSON_page\设备基础管理\生产设备总账.json'
     json_path2 = r'JSON\JSON_page\配件更换记录\配件更换记录.json'
     user_name = None
+
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
         login = LoginPageNew(driver_fixture)
@@ -55,13 +56,6 @@ class TestAsset:
         page.switch_to_module_iframe('设备基础管理,设备台账,生产设备总台账')
         return page
 
-    # @allure.feature("子表【作业记录】-【加注机油记录】")
-    # @allure.story("权限")
-    # @allure.title("验证”{case}“设备在该模块中【列表页】数据关联是否正确")
-    # @pytest.mark.parametrize('case', [
-    #     ['015990002CZ'],
-    #     ['018050002CZ'],
-    #     ['018050001CZ']])
     def test_subtable_WoRhby_permission(self, login_driver_new):
         page = self.enter_module(login_driver_new, "050S", "沧州分公司设备管理员")
         query_page = QueryPageNew(login_driver_new, TestAsset.json_path)
@@ -72,20 +66,21 @@ class TestAsset:
         actions = ActionChains(login_driver_new)
         actions.double_click(element).perform()
         page.switch_to_drag_iframe()
-        #获取修改前的列表页数据数量
+        # 获取修改前的列表页数据数量
         page.edit_tabs.click_tabs('设备变更记录')
         page.switch_to_main_tabs_iframe()
         page.foot_tabs.click_tabs('设备变更记录')
         page.switch_to_foot_tabs_iframe()
         count_old = page.list_form.data_count()
-        print('修改前的数量:',count_old)
-        #返回编辑页进行数据修改
+        print('修改前的数量:', count_old)
+        # 返回编辑页进行数据修改
         page.switch_to_drag_iframe()
         page.edit_tabs.click_tabs('编辑')
         edit_page = EditPageNew(login_driver_new, self.json_path, '编辑')
-        fields_before = edit_page.get_only_read_text('设备类型', '管理类型', '使用分公司', '所处车间', '所处班组', '维修班组',
-                                           '操作工', '维修工', '所处具体位置', '备注')
-        print('变更前字段值:',fields_before)
+        fields_before = edit_page.get_only_read_text('设备类型', '管理类型', '使用分公司', '所处车间', '所处班组',
+                                                     '维修班组',
+                                                     '操作工', '维修工', '所处具体位置', '备注')
+        print('变更前字段值:', fields_before)
         case1 = {'设备类型': 'A',
                  '管理类型': '机车检修设备',
                  '使用分公司': '包头分公司',
@@ -114,11 +109,12 @@ class TestAsset:
             case = case1
         edit_page.edit_input(is_drag=True, **case)
         page.edit_button_class.button('保存')
-        fields_after = edit_page.get_only_read_text('设备类型', '管理类型', '使用分公司', '所处车间', '所处班组', '维修班组',
-                                           '操作工', '维修工', '所处具体位置', '备注')
-        print('变更后字段值:',fields_after)
+        fields_after = edit_page.get_only_read_text('设备类型', '管理类型', '使用分公司', '所处车间', '所处班组',
+                                                    '维修班组',
+                                                    '操作工', '维修工', '所处具体位置', '备注')
+        print('变更后字段值:', fields_after)
         msg = page.tip_message()
-        print('保存后的提示信息:',msg)
+        print('保存后的提示信息:', msg)
         assert '已保存' == msg
         page.switch_to_drag_iframe()
         page.edit_tabs.click_tabs('设备变更记录')
@@ -128,29 +124,11 @@ class TestAsset:
         count_new = page.list_form.data_count()
         print('修改后的数量:', count_new)
         assert count_new == count_old + 10
-        actual_results =page.list_form.get_list_data()
-        actual_result = [{'变更项': i[2], '变更前值': i[3], '变更后值': i[4], '变更人': i[5]} for i in actual_results[0:10]]
-        print('优化后的结果:',actual_result)
+        actual_results = page.list_form.get_list_data()
+        actual_result = [{'变更项': i[2], '变更前值': i[3], '变更后值': i[4], '变更人': i[5]} for i in
+                         actual_results[0:10]]
+        print('优化后的结果:', actual_result)
         for i in actual_result:
-            assert fields_before[i['变更项']]==i['变更前值']
-            assert fields_after[i['变更项']]==i['变更后值']
-            assert i['变更人']==TestAsset.user_name
-
-
-
-
-
-        # 切换到右侧编辑页
-        # page.edit_tabs.click_tabs('设备变更记录')
-        # page.switch_to_main_tabs_iframe()
-        # page.foot_tabs.click_tabs('设备变更记录')
-        # page.switch_to_foot_tabs_iframe()
-        # actual_results = page.list_form.data_count()
-        # print('页面显示的实际结果是：',actual_results)
-        # sql = "select * from ast_assettrans where tran_stype = '设备台账变更' and asset_id =:asset_id order by create_date desc, asset_id"
-        # a = Asset(case[0])
-        # u_id = a.get_asset_info()['Uid']
-        # parameterization= {'asset_id': u_id}
-        # expected_results=Assertion.assertion_count(sql, parameterization=parameterization, is_sql_path=False)
-        # print('数据库查询的预期结果是：',expected_results)
-        # assert actual_results== expected_results
+            assert fields_before[i['变更项']] == i['变更前值']
+            assert fields_after[i['变更项']] == i['变更后值']
+            assert i['变更人'] == TestAsset.user_name

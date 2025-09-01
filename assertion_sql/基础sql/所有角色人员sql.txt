@@ -22,6 +22,8 @@ FROM (
     JOIN mf_user ut ON ut.user_id = ru.user_id
     WHERE f_get_isleaf_role(ru.role_id) = 1
       AND ut.login_name IS NOT NULL
+      and ut.is_enable = '1'
+      and ut.status_id ='01'
       AND ut.dept_id IN (
           SELECT station_id
           FROM mf_station

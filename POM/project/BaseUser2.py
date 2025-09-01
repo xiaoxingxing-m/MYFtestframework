@@ -22,10 +22,6 @@ class User:
     #         # 直接返回第一个用户的用户名
     #         return all_use[0][0]
 
-
-
-
-
     @staticmethod
     @time_decorator
     def all_role_user():
@@ -37,7 +33,7 @@ class User:
         users_list = []
         for i in c:
             # 创建一个新的字典
-            user_dict = {'单位ID': i[0], 'user_id':i[1],'用户名':i[2],'角色': i[3], '登录名': i[4]}
+            user_dict = {'单位ID': i[0], 'user_id': i[1], '用户名': i[2], '角色': i[3], '登录名': i[4]}
             users_list.append(user_dict)
         # 将整个列表写入 JSON 文件
         file_path = r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_json1.json'
@@ -46,7 +42,7 @@ class User:
             print(r"人员初始化完毕，用户数据已保存为 JSON 文件：{file_path}")
 
     @staticmethod
-    # 获取单位名,单位ID，部门名，部门ID
+    # 获取用户的单位名,单位ID，部门名，部门ID
     def user_station(log_name):
         sql = f'''
                 select
@@ -61,13 +57,14 @@ class User:
                 on st2.station_id = ur.dept_id
                 where login_name =:log_name
                 '''
-        par ={'log_name':log_name}
+        par = {'log_name': log_name}
         with connect_oracle_new(sql, parameterization=par) as results:
-            results1= results
+            results1 = results
             if not results:
                 return '您输入的用户不存在'
             else:
-                result = {'单位':results1[0][0],'单位ID':results1[0][1],'部门':results1[0][2],'部门ID':results1[0][3]}
+                result = {'单位': results1[0][0], '单位ID': results1[0][1], '部门': results1[0][2],
+                          '部门ID': results1[0][3]}
                 return result
 
     # 查看这个用户都什么角色
@@ -94,22 +91,27 @@ class User:
 
     @staticmethod
     @time_decorator
-    # 在用户json文件中根据部门ID和角色，查找用户
+    # 在用户json文件中根据部门ID和角色，查找用户，结果只返回一个登录名
     def find_user(dept_id, role, log_name=None):
         data = load_json(r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_json1.json')
-        matching_users = []
-        for user in data:
-            if log_name:
+        if log_name:
+            for user in data:
                 if user['单位ID'] == dept_id and user['角色'] == role and user['登录名'] == log_name:
                     return user['登录名']
-            else:
-                if user['单位ID'] == dept_id and user['角色'] == role:
-                    matching_users.append(user['登录名'])
-        return matching_users[0] if matching_users else print("未找到匹配的用户")
+        else:
+            # Looking for any user matching criteria
+            matching_users = [
+                user['登录名'] for user in data
+                if user['单位ID'] == dept_id and user['角色'] == role
+            ]
+            if matching_users:
+                return matching_users[0]
+        raise ValueError("未找到匹配的用户")
+
 
 # user= User("040S",'分公司领导').user_role('张国彪')
 # print(user)
-# print(User.all_role_user())
+print(User.all_role_user())
 # print(User.user_station('zhangwei'))
 # print(User.user_role('梁建桐'))
-print(User.find_user('0402001','操作工','苏金龙'))
+# print(User.find_user('0402001', '操作工', '苏金龙'))

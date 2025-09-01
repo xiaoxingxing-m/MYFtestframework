@@ -14,7 +14,6 @@ class LoginPageNew:
     ipt_password = (By.XPATH, '//*[@id="j_password$text"]')
     # 点击登录按钮
     btn_login = (By.XPATH, '//*[@id="btnLogin"]')
-
     # 退出按钮
     btn_logout = (By.XPATH, '//li[@id="btn-logout"]')
 
@@ -51,10 +50,8 @@ class LoginPageNew:
         # user_name = find_user(dept_id=dept_id, role=role, log_name=log_name)
         user_name = User.find_user(dept_id=dept_id, role=role, log_name=log_name)
         print(f'部门ID：{dept_id}，角色：{role}，用户：{user_name}')
-        # print(f'当前登录用户密码为:{psd}')
         if user_name:
             self.login(user_name, psd=psd)
-            return user_name
         else:
             logging.error(f"当前角色{role}下没有用户")
             raise f"当前的角色没有用户"

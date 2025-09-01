@@ -8,7 +8,7 @@ from POM.Base.Base_page_operation import BasePageOperation
 from POM.Base.edit_page_operation2 import EditPageNew
 from POM.Base.query_page_operation2 import QueryPageNew
 from POM.Miracle_Page.log import LoginPageNew
-from POM.project.BaseUser import User
+from POM.project.BaseUser2 import User
 from commons.utils import load_json, connect_oracle
 from conftest import login_driver_new
 
@@ -21,11 +21,11 @@ from conftest import login_driver_new
 class TestScrap:
     json_path = r'JSON\JSON_page\封存设备报废\主表.json'
     json_path2 = r'JSON\JSON_page\封存设备报废\子表\设备列表.json'
-    user_name = None
+
     @staticmethod
     def enter_module(driver_fixture, dept_id, role, log_name=None):
         login = LoginPageNew(driver_fixture)
-        user_name=login.json_login(dept_id, role, log_name)
+        login.json_login(dept_id, role, log_name)
         time.sleep(1)
         page = BasePageOperation(driver_fixture)
         page.switch_to_module_iframe('设备基础管理,封存设备报废')
@@ -123,7 +123,8 @@ class TestScrap:
         edit_page = EditPageNew(login_driver_new, TestScrap.json_path)
         read_field = edit_page.get_only_read_text('申请类型', '申请人', '审批状态', '申请部门', '申请分公司')
         assert '报废' == read_field['申请类型']
-        assert TestScrap.user_name == read_field['申请人']
+        user_name = User.find_user("040S", "分公司设备管理员")
+        assert user_name == read_field['申请人']
         assert '待提交' == read_field['审批状态']
         assert '分公司设备管理级' == read_field['申请部门']
         assert '包头分公司' == read_field['申请分公司']

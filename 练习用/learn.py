@@ -1,5 +1,8 @@
-from commons.utils import connect_oracle_parameterization
-sql = "select count(*) from wo_ptool t where exists (select 1 from wo_workorder where istask =:istask and wo_num = t.wo_num and asset_id= :asset_id )"
-parameterization = {'istask':'0','asset_id':"FF159C1835ED401584A2D900FDD4D6CE"}
-
-# print(next(connect_oracle_parameterization(sql, parameterization)))
+# import requests
+#
+# response = requests.post(
+#     "http://172.16.80.36:8088/job/GD-erms/build?token=erms-82783353",
+#     auth=('jenkins', '11628109e30388a1c53c3a013a46c7e2e8')
+# )
+# print("Status Code:", response.status_code)
+# 收到 201 状态码是 Jenkins API 触发的成功响应，表示您的脚本已正确配置并成功触发了构建任务

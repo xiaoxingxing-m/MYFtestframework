@@ -258,7 +258,6 @@ def all_attributes(element):
         element
     )
 
-
 # 模拟鼠标双击
 def dispatchEvent(login_driver_new, element):
     login_driver_new.execute_script("""
