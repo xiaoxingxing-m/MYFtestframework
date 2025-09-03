@@ -8,8 +8,10 @@ import openpyxl
 import requests
 from selenium import webdriver
 from selenium.webdriver import Chrome, Firefox, Ie, Edge, Safari, ActionChains
-
 from commons.decorator import time_decorator
+
+with open('config.json') as f:
+    config = json.load(f)
 
 
 # 获取对应的浏览器驱动
@@ -52,29 +54,6 @@ def load_cookies(driver):
         print("目前页面没有可以使用的cookie信息，需要正常登录获取cookie保持在使用")
 
 
-'''
-def import_file(self, loc: str, folder, file):
-    e1 = self.find_e(By.XPATH, loc)
-    ActionChains(self.new_driver).click(e1).perform()
-    folder = folder  # 文件夹地址
-    file1 = file  # 文件名
-    win1 = pywinauto.Desktop()
-    # 选择文件上传的窗口 窗口句柄默认为‘打开’
-    bow1 = win1['打开']
-    # 选择文件地址输入框，点击激活
-    bow1["Toolbar3"].click()
-    # 键盘输入上传文件的路径
-    send_keys(folder)
-    # 键盘输入回车，打开该路径
-    send_keys("{VK_RETURN}")
-    # 选中文件名输入框，输入文件名
-    bow1["文件名(&N):Edit"].type_keys(file)
-    # 点击打开
-    bow1["打开(&O)"].click()
-    # time.sleep(3)
-'''
-
-
 # 用例执行之后删除生成的没用文件
 def del_useless_files():
     # 指定目录
@@ -103,8 +82,10 @@ def connect_oracle(sql):
     # 调用 close() 会导致新的异常。
     connection = None
     cursor = None
+    oracle_connect = config["oracle_connect"]
     try:
-        connection = cx_Oracle.connect("ptai/Aa#123456@172.16.80.101:1521/ptai")
+        # connection = cx_Oracle.connect("ptai/Aa#123456@172.16.80.101:1521/ptai")
+        connection = cx_Oracle.connect(oracle_connect)
         # 创建游标对象
         cursor = connection.cursor()
         # 执行查询
@@ -123,36 +104,14 @@ def connect_oracle(sql):
             connection.close()  # 确保连接关闭
 
 
-# # 参数化连接数据库，参数sql_statement为sql语句，返回值cursor.fetchall()
-# @contextmanager
-# def connect_oracle_parameterization(sql_statement, parameterization):
-#     connection = None
-#     cursor = None
-#     try:
-#         connection = cx_Oracle.connect("ptai/Aa#123456@172.16.80.101:1521/ptai")
-#         # 创建游标对象
-#         cursor = connection.cursor()
-#         # 执行查询
-#         cursor.execute(sql_statement, **parameterization)
-#         # 返回查询结果
-#         yield cursor.fetchall()
-#     except Exception as e:
-#         print(f"Error: {e}")
-#         # 根据需求，可以选择重新抛出异常，而不是返回 None
-#         yield []
-#     finally:
-#         if cursor is not None:
-#             cursor.close()  # 确保游标关闭
-#         if connection is not None:
-#             connection.close()  # 确保连接关闭
-
-
 @contextmanager
 def connect_oracle_new(sql_statement, parameterization=None):
     connection = None
     cursor = None
+    oracle_connect = config["oracle_connect"]
     try:
-        connection = cx_Oracle.connect("ptai/Aa#123456@172.16.80.101:1521/ptai")
+        # connection = cx_Oracle.connect("ptai/Aa#123456@172.16.80.101:1521/ptai")
+        connection = cx_Oracle.connect(oracle_connect)
         # 创建游标对象
         cursor = connection.cursor()
         # 执行查询
@@ -211,22 +170,6 @@ def load_json(file_path):
 
 
 @time_decorator
-# 将数据库查询出来的人员，创建为用户json文件
-# def create_user_json():
-#     from POM.project.BaseUser import User
-#     c = (User.all_role_user())
-#     users_list = []
-#     for i in c:
-#         # 创建一个新的字典
-#         user_dict = {'单位ID': i[0], '角色': i[1], '登录名': i[2]}
-#         users_list.append(user_dict)
-#     # 将整个列表写入 JSON 文件
-#     file_path = r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_json.json'
-#     with open(file_path, 'w', encoding='utf-8') as file:
-#         json.dump(users_list, file, ensure_ascii=False, indent=4)
-#         print(r"人员初始化完毕，用户数据已保存为 JSON 文件：{file_path}")
-
-@time_decorator
 # 获取用户ID{"umkq4SVHCiAI3X1I": {"用户名": "刘宏","登录名": "刘宏"}}
 # 适用于人员有多角色
 def get_user_id():
@@ -240,7 +183,7 @@ def get_user_id():
             for item in results
         }
         # 写入 JSON 文件（注意路径处理）
-        file_path = r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_id.json'  # 使用原始字符串
+        file_path = r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_id1.json'  # 使用原始字符串
         with open(file_path, 'w', encoding='utf-8') as file:
             file.write(json.dumps(result, ensure_ascii=False, indent=4))  # ensure_ascii=False 支持中文
 
@@ -257,6 +200,7 @@ def all_attributes(element):
         "return attr;",
         element
     )
+
 
 # 模拟鼠标双击
 def dispatchEvent(login_driver_new, element):
@@ -282,6 +226,7 @@ def base64_api():
     else:
         # ！！！！！！！注意：返回 人工不足等 错误情况 请加逻辑处理防止脚本卡死 继续重新 识别
         return result["message"]
+
 
 # # 获取需求内容   将需求文档写在excel中，第一列为角色名，第二列为模块名
 # def requirement_document_excel(excel_catalogue):
@@ -379,3 +324,64 @@ def base64_api():
 #             if user['单位ID'] == dept_id and user['角色'] == role:
 #                 matching_users.append(user['登录名'])
 #     return matching_users[0] if matching_users else print("未找到匹配的用户")
+
+# @time_decorator
+# 将数据库查询出来的人员，创建为用户json文件
+# def create_user_json():
+#     from POM.project.BaseUser import User
+#     c = (User.all_role_user())
+#     users_list = []
+#     for i in c:
+#         # 创建一个新的字典
+#         user_dict = {'单位ID': i[0], '角色': i[1], '登录名': i[2]}
+#         users_list.append(user_dict)
+#     # 将整个列表写入 JSON 文件
+#     file_path = r'D:\pycharm\MYFtestframework\JSON\USER_JSON\user_json.json'
+#     with open(file_path, 'w', encoding='utf-8') as file:
+#         json.dump(users_list, file, ensure_ascii=False, indent=4)
+#         print(r"人员初始化完毕，用户数据已保存为 JSON 文件：{file_path}")
+
+
+# # 参数化连接数据库，参数sql_statement为sql语句，返回值cursor.fetchall()
+# @contextmanager
+# def connect_oracle_parameterization(sql_statement, parameterization):
+#     connection = None
+#     cursor = None
+#     try:
+#         connection = cx_Oracle.connect("ptai/Aa#123456@172.16.80.101:1521/ptai")
+#         # 创建游标对象
+#         cursor = connection.cursor()
+#         # 执行查询
+#         cursor.execute(sql_statement, **parameterization)
+#         # 返回查询结果
+#         yield cursor.fetchall()
+#     except Exception as e:
+#         print(f"Error: {e}")
+#         # 根据需求，可以选择重新抛出异常，而不是返回 None
+#         yield []
+#     finally:
+#         if cursor is not None:
+#             cursor.close()  # 确保游标关闭
+#         if connection is not None:
+#             connection.close()  # 确保连接关闭
+'''
+def import_file(self, loc: str, folder, file):
+    e1 = self.find_e(By.XPATH, loc)
+    ActionChains(self.new_driver).click(e1).perform()
+    folder = folder  # 文件夹地址
+    file1 = file  # 文件名
+    win1 = pywinauto.Desktop()
+    # 选择文件上传的窗口 窗口句柄默认为‘打开’
+    bow1 = win1['打开']
+    # 选择文件地址输入框，点击激活
+    bow1["Toolbar3"].click()
+    # 键盘输入上传文件的路径
+    send_keys(folder)
+    # 键盘输入回车，打开该路径
+    send_keys("{VK_RETURN}")
+    # 选中文件名输入框，输入文件名
+    bow1["文件名(&N):Edit"].type_keys(file)
+    # 点击打开
+    bow1["打开(&O)"].click()
+    # time.sleep(3)
+'''

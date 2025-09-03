@@ -1,0 +1,5 @@
+{
+  "test_url": "http://172.16.80.101:8090/ptai/login.do",
+  "oracle_connect": "ptai/Aa#123456@172.16.80.101:1521/ptai",
+  "path": "D:\\pycharm\\MYFtestframework\\"
+}

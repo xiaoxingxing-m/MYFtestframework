@@ -111,7 +111,7 @@ class User:
 
 # user= User("040S",'分公司领导').user_role('张国彪')
 # print(user)
-print(User.all_role_user())
+# print(User.all_role_user())
 # print(User.user_station('zhangwei'))
 # print(User.user_role('梁建桐'))
 # print(User.find_user('0402001', '操作工', '苏金龙'))

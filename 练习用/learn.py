@@ -6,3 +6,8 @@
 # )
 # print("Status Code:", response.status_code)
 # 收到 201 状态码是 Jenkins API 触发的成功响应，表示您的脚本已正确配置并成功触发了构建任务
+import json
+
+with open('..\config.json') as f:
+    config = json.load(f)
+print( config['test_url'])

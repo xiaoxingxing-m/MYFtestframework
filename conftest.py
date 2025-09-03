@@ -1,10 +1,14 @@
 import logging
 from datetime import datetime
-
+import json
 import pytest
 from selenium import webdriver
 from selenium.common import WebDriverException
 # 通过fixture实现前后置的处理
+
+with open('config.json') as f:
+    config = json.load(f)
+# print( config)
 @pytest.fixture
 def driver():
     return webdriver.Chrome()
@@ -12,7 +16,8 @@ def driver():
 @pytest.fixture
 def login_driver():
     driver = webdriver.Chrome()
-    driver.get("http://172.16.80.101:8090/ptai/login.do")
+    # driver.get("http://172.16.80.101:8090/ptai/login.do")
+    driver.get(config['test_url'])
     driver.maximize_window()
     # return new_driver
     yield driver  # ⚠️ 关键：分割 setup 和 teardown
@@ -22,7 +27,8 @@ def login_driver():
 @pytest.fixture
 def login_driver_new():
     driver = None
-    url = "http://172.16.80.101:8090/ptai/login.do"
+    # url = "http://172.16.80.101:8090/ptai/login.do"
+    url = config['test_url']
     try:
         driver = webdriver.Chrome()
         driver.get(url)
