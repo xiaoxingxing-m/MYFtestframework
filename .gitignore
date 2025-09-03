@@ -15,4 +15,10 @@ __pycache__/
 # 忽略 pytest 缓存目录（正确写法）
 pytest_cache/
 
+# 忽略 report 目录及其所有内容
+report/
+
+
+
+
 

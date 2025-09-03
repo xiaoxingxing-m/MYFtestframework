@@ -1,7 +1,0 @@
-[32mINFO    [0m root:conftest.py:49 ✅ 成功打开：http://172.16.80.101:8090/ptai/login.do
-[32mINFO    [0m root:mini_tips.py:26 成功获取到mini-tips_element元素
-[32mINFO    [0m root:mini_tips.py:27 mini-tips_element属性：mini-tips mini-tips-danger
-[32mINFO    [0m root:mini_tips.py:28 返回switch_to.default_content
-[32mINFO    [0m root:mini_tips.py:29 开始页面解析
-[32mINFO    [0m root:mini_tips.py:31 完成页面解析
-[32mINFO    [0m root:decorator.py:13 Function：get_reminder_msg took 0.0240 seconds to execute

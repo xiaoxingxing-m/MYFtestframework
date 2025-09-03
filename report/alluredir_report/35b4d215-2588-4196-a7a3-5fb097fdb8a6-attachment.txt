@@ -1,3 +1,0 @@
-[32mINFO    [0m root:decorator.py:13 Function：find_user took 0.0073 seconds to execute
-[32mINFO    [0m root:main_fit.py:112 当前 mf.menuStyle 的值: None
-[31m[1mERROR   [0m root:Base_find_element.py:41 🚀🚀❌❌超时，无法定位到 //*[@id="user-text"] 元素

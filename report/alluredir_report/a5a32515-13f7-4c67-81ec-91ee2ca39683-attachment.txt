@@ -1,3 +1,0 @@
-[32mINFO    [0m root:decorator.py:13 Function：find_user took 0.0050 seconds to execute
-[32mINFO    [0m root:main_fit.py:112 当前 mf.menuStyle 的值: bt-left
-[32mINFO    [0m root:main_fit.py:126 当前页面的menu_style为bt-left
